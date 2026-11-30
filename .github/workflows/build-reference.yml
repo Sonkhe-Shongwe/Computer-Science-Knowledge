@@ -37,7 +37,8 @@ jobs:
           from pathlib import Path
           r=json.loads(Path("Design-System/Quality-Assurance/production-request.json").read_text())
           topic=Path(r["path"])
-          evidence=topic/"build-evidence.json"
+          suffix="-"+r["revision"] if r.get("revision") else ""
+          evidence=topic/("build-evidence"+suffix+".json")
           e=json.loads(evidence.read_text())
           subprocess.run(["git","add","--",*e["files_sha256"],str(evidence)],check=True)
           PY
