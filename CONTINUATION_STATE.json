@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 QA accepted",
+    "P06": "active: Y2-01 QA accepted; Y2-02 source authored",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -85,8 +85,14 @@
   "active_reference": {
     "id": "Y2-02",
     "title": "Data Structures",
-    "status": "next planned; source not yet authored"
+    "path": "02-Second-Year/Data-Structures/",
+    "source": "02-Second-Year/Data-Structures/build.py",
+    "expected_slides": 12,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "source authored; cloud build unverified",
+    "evidence": "02-Second-Year/Data-Structures/build-evidence.json"
   },
-  "next_action": "Author Y2-02 under RC2/D14 and D15, publish source and coverage, trigger cloud build and verify all outputs. Preserve the frozen first-year tree.",
+  "next_action": "Verify Y2-02 cloud workflow, D15 frozen-path guard, all 14 published hashes and 12 full-page renders. Correct issues only outside the frozen first-year tree, record QA acceptance, then advance to Y2-03 Algorithms and Complexity. Avoid concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md"
 }

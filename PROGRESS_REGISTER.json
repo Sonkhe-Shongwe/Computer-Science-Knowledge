@@ -183,10 +183,11 @@
     {
       "id": "Y2-02",
       "title": "Data Structures",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "02-Second-Year/Data-Structures/"
     },
     {
       "id": "Y2-03",
