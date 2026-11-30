@@ -117,10 +117,11 @@
     {
       "id": "Y1-06",
       "title": "Mathematics and Statistics",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "01-First-Year/Mathematics-and-Statistics/"
     },
     {
       "id": "Y1-07",
