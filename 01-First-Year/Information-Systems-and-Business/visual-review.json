@@ -1,0 +1,46 @@
+{
+  "id": "Y1-05",
+  "publication_commit": "9cbeb59576b0cf96532cf86496d21999ec18ae72",
+  "run_id": "46473896118",
+  "reviewed_pages": 10,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "12/12 matched",
+  "structural": "pass; 10 slides/pages, 291 native shapes",
+  "text_parity": "10/10 per-slide non-whitespace character multisets",
+  "example_tests": "Not applicable: qualitative original business scenarios",
+  "spacing": "pass; all ten full-resolution pages inspected, consistent margins and gutters, no visible clipping or collisions",
+  "technical_caveats": [
+    "System categories overlap and integration diagram is conceptual.",
+    "TPS, MIS, DSS and BI expansions supplied in topic README; slide 5 uses abbreviations.",
+    "Ethical principles are not legal compliance advice. No exhaustive IS2020 mapping or native Windows PowerPoint test claimed."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Reviewed definitions and examples; simplified system categories and requirements distinction."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All Y1-05 indexed concepts represented."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All ten individual renders inspected without collisions."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Clear tables and process flows; some abbreviations expanded only in README."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Consistent practical order fulfilment, acquisition, governance and change examples."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted under D14; not individually owner-approved"
+}
