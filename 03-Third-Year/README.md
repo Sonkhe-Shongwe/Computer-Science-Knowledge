@@ -5,7 +5,7 @@
 - Y3-03 | [Advanced Databases and Distributed Data](Advanced-Databases-and-Distributed-Data/README.md) (V1 QA accepted, 14 slides)
 - Y3-04 | [Concurrent and Distributed Computing](Concurrent-and-Distributed-Computing/README.md) (V1 QA accepted, 14 slides)
 - Y3-05 | [Testing and Software Quality](Testing-and-Software-Quality/README.md) (V1 QA accepted, 12 slides)
-- Y3-06 | [Cybersecurity and Privacy](Cybersecurity-and-Privacy/README.md) (in production; 12 planned slides)
+- Y3-06 | [Cybersecurity and Privacy](Cybersecurity-and-Privacy/README.md) (V1 QA accepted, 12 slides)
 - Y3-07 | Cloud Computing and DevOps (planned)
 - Y3-08 | Data Analytics and Business Intelligence (planned)
 - Y3-09 | Data Engineering (planned)

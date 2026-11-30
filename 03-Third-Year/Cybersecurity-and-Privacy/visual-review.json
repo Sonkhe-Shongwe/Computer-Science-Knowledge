@@ -1,0 +1,81 @@
+{
+  "id": "Y3-06",
+  "revision": "v1",
+  "publication_commit": "e8bf46e36ed8efff2ab4b1d41b6651ff0162e2a4",
+  "source_commit": "9d21753942ffc8bcb3b10c0c75cd85dbdbd9ed1a",
+  "run_id": "46515880558",
+  "run_conclusion": "success",
+  "reviewed_pages": 12,
+  "inspection_method": "All 12 full-page published renders directly inspected.",
+  "readback_sha256": "14/14 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Cybersecurity-and-Privacy/Cybersecurity-and-Privacy.pptx": "27e56181d5b501006853d4950cc27df1d8f4f3751fa30b03d4feed59c5b6e109",
+    "03-Third-Year/Cybersecurity-and-Privacy/Cybersecurity-and-Privacy.pdf": "5440be5f5256feffefe1034adfe5e36bf17a0ab5f4d068f0fc6c001312fb239f",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-01.png": "7c59e7a4203b36b265b85930988e0c14a442d597a6d168f65a77643e8cc5c66a",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-02.png": "fcea27c059705027ed469ea4f75359c3d2ca90b0b2853ba11ff0218619563b66",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-03.png": "b4556e6f1fded80c1ffd7216d671861c456dce1c7627b75496d062446dd2a47b",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-04.png": "3db295808861070bf2ec70ef3f8ee128ff6efe30ab495fc1719bfba425d9247b",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-05.png": "328b9c68d0bb16c1a0d57c1d53f4cd5221d76215e7003e7f0e6424b95cc7b825",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-06.png": "3852bec63bfd363ac2a2c16f505c85848b679d8778ca58ee457c08c70f8f0e4e",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-07.png": "d04cadee282fbe10356c7f673cbbbbea55e09e47d5f3c6c68e608dd42783300c",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-08.png": "056305f17dd5180fcd863158bbfae4f1b670d29d57f5e25919522504326a1f83",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-09.png": "fdadeaf6013a0d3f47aca0a80f87567404cf5e992d9fd8ff2a70423d7955b7fa",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-10.png": "2e00c07961d0d2eb66a12f420c9139b175e021fe57271075f0e416db01304264",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-11.png": "6b6f17c96b70a1507af9d79bd8dabec31ab9cc8f73738da030aeed2dd52f95d6",
+    "03-Third-Year/Cybersecurity-and-Privacy/Review/page-12.png": "534688261dbdd45b7b79daab03593fd1cfa8379bca1e3b3ee4863225e08b06a5"
+  },
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 322,
+    "sha256": {
+      "pptx": "27e56181d5b501006853d4950cc27df1d8f4f3751fa30b03d4feed59c5b6e109",
+      "pdf": "5440be5f5256feffefe1034adfe5e36bf17a0ab5f4d068f0fc6c001312fb239f"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 CI per-slide Unicode NFKC non-whitespace character multisets; not semantic equivalence",
+  "example_tests": "Displayed parameterised SQLite query: three assertions passed; HTML text escaping example passed. No security certification.\n/tmp/cs-reference-l7akatfi/Cybersecurity-and-Privacy.pptx 12 322",
+  "findings": [
+    "All master-index topics covered; parameter binding, output encoding, CSRF controls and least privilege accurately scoped.",
+    "Displayed parameterised SQLite query passed three assertions in CI; supplemental HTML escaping assertion passed. No live penetration test or security certification.",
+    "Slide 6 password KDF wraps near the next heading; slide 7 scope wraps but remains legible. No clipping or material collision.",
+    "Cryptography explanation is introductory; hash integrity requires trusted digest, signatures require trusted public keys, and authenticated encryption/TLS depend on correct configuration. Privacy principles are not jurisdiction-specific compliance guidance."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Accurate defensive principles at reference depth, simplified cryptographic trust assumptions."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All requested topics present."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Clear diagrams and layouts; modest clearance in two-line KDF text."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Legible throughout; minor local spacing."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical secure design decisions and tested query."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI example and structural checks not independently rerun; published bytes independently verified.",
+    "No penetration testing, complete cryptographic protocol or legal compliance verification."
+  ]
+}

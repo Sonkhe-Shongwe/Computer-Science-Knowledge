@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-05 accepted; Y3-06 source prepared",
+    "P07": "active: Y3-01 through Y3-06 QA accepted; 5 third-year references remain",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,23 +77,13 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 22,
-  "published_decks": 22,
-  "qa_accepted_decks": 22,
+  "verified_decks": 23,
+  "published_decks": 23,
+  "qa_accepted_decks": 23,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 282,
-  "active_reference": {
-    "id": "Y3-06",
-    "title": "Cybersecurity and Privacy",
-    "path": "03-Third-Year/Cybersecurity-and-Privacy/",
-    "source": "03-Third-Year/Cybersecurity-and-Privacy/build.py",
-    "expected_slides": 12,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Cybersecurity-and-Privacy/build-evidence.json",
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
-  },
-  "next_action": "Trigger Y3-06 Cybersecurity-and-Privacy, 12 slides; verify run, 14 asset hashes and all 12 renders before acceptance. No concurrent main writes.",
+  "accepted_slides": 294,
+  "active_reference": null,
+  "next_action": "Prepare Y3-07 Cloud Computing and DevOps using approved RC2; publish source and state before triggering production request; preserve D15.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,19 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y3-05",
+    "id": "Y3-06",
     "revision": "v1",
-    "publication_commit": "79a2bee9720d67016d23a3112e542314e0ad983e",
-    "run_id": "46514866727",
-    "evidence": "03-Third-Year/Testing-and-Software-Quality/visual-review.json"
+    "publication_commit": "e8bf46e36ed8efff2ab4b1d41b6651ff0162e2a4",
+    "run_id": "46515880558",
+    "evidence": "03-Third-Year/Cybersecurity-and-Privacy/visual-review.json"
   },
   "latest_reconciliation": {
-    "verified_head": "79a2bee9720d67016d23a3112e542314e0ad983e",
+    "verified_head": "e8bf46e36ed8efff2ab4b1d41b6651ff0162e2a4",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
-    "run_id": "46514866727",
-    "review": "03-Third-Year/Testing-and-Software-Quality/visual-review.json",
-    "accepted_reference_families": 22,
-    "accepted_slides": 282,
+    "run_id": "46515880558",
+    "review": "03-Third-Year/Cybersecurity-and-Privacy/visual-review.json",
+    "accepted_reference_families": 23,
+    "accepted_slides": 294,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
   }
 }

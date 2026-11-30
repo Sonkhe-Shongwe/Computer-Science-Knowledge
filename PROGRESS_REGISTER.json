@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 22,
+  "published": 23,
   "owner_approved": 1,
   "references": [
     {
@@ -713,15 +713,26 @@
     {
       "id": "Y3-06",
       "title": "Cybersecurity and Privacy",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Cybersecurity-and-Privacy/",
       "framework": "1.0-rc2",
       "expected_slides": 12,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 QA accepted",
+      "qa_accepted": true,
+      "revision": "v1",
+      "publication_commit": "e8bf46e36ed8efff2ab4b1d41b6651ff0162e2a4",
+      "run_id": "46515880558",
+      "slides": 12,
+      "sha256": {
+        "pptx": "27e56181d5b501006853d4950cc27df1d8f4f3751fa30b03d4feed59c5b6e109",
+        "pdf": "5440be5f5256feffefe1034adfe5e36bf17a0ab5f4d068f0fc6c001312fb239f"
+      },
+      "build_evidence": "03-Third-Year/Cybersecurity-and-Privacy/build-evidence.json",
+      "evidence": "03-Third-Year/Cybersecurity-and-Privacy/visual-review.json",
+      "publication_verification": "14/14 independent SHA-256 matches; 12 full-page renders directly inspected"
     },
     {
       "id": "Y3-07",
@@ -765,8 +776,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 22,
-  "accepted_slides": 282,
+  "qa_accepted": 23,
+  "accepted_slides": 294,
   "locked_years": [
     {
       "decision": "D15",
