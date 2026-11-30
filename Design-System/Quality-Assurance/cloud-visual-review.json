@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "publication_commit": "b4d8edf5027a950e1f51d83bac4c3c7b36662660",
+  "run_id": "46457096697",
+  "reviewed_asset": "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png",
+  "git_blob": "06925d3b6a2889e94eff6818e58949825559d8d4",
+  "method": "Inspected cloud-generated overview image retrieved directly from the immutable publication commit through GitHub connector.",
+  "slides_overview_inspected": 12,
+  "preview_full_pages_inspected": 0,
+  "pilot_full_pages_inspected": 0,
+  "findings": [
+    "Consistent page hierarchy, colour and diagram placement across overview; all 12 slides visible.",
+    "Three-column slides are relatively dense. Verify labels, use/trade-off separation and interview strips at normal viewing size before acceptance."
+  ],
+  "status": "partial visual review; full visual QA pending",
+  "blocker": "Container cannot resolve raw.githubusercontent.com; web retrieval of exact public PDFs failed. Connector returns binary base64 but direct PDF rendering bridge is unavailable. Overview PNG can be inspected; it cannot establish full-resolution PDF review.",
+  "owner_approved": false,
+  "next_action": "Retrieve exact cloud preview and benchmark PDFs through a supported file bridge or have owner attach both downloaded GitHub PDFs; verify their SHA-256 against cloud publication manifest, inspect all 18 pages at normal size, record findings and obtain explicit benchmark approval."
+}
