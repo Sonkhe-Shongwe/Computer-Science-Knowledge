@@ -1,0 +1,20 @@
+{
+  "id": "Y1-06",
+  "version": "v1",
+  "publication_commit": "66d081859f5ea29474c6c496e38b92fccad27a5d",
+  "run_id": "46474977125",
+  "reviewed_pages": 13,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "15/15 matched",
+  "structural": "pass; 13 slides/pages, 420 native shapes",
+  "text_parity": "13/13 non-whitespace character multisets",
+  "example_tests": "Representative linear algebra, optimisation and statistics checks passed",
+  "visual_result": "revision required",
+  "findings": [
+    "Slide 3 curve and tangent intersect graph labels; relocate labels to empty plot regions.",
+    "Slide 5 takeaway wraps below its coloured strip; shorten.",
+    "Slide 2 matrix row alignment can be improved by removing inline A label.",
+    "Refine cosine similarity non-zero-vector assumption, conditional frequency label, approximate interval coverage and null hypothesis example; use an actual least-squares fitted line on slide 13."
+  ],
+  "status": "Not QA accepted; preserve original and verify v2"
+}
