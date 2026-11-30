@@ -1,5 +1,5 @@
 # Curriculum coverage audit | 2026-11-30
-Scope: area-level comparison to CS2023, not a full knowledge-unit, hour, competency or UNISA syllabus audit. All 17 areas now have explicit planned homes. No additional reference families required. Content implementation remains pending.
+Scope: area-level comparison to CS2023, not a full knowledge-unit, hour, competency or UNISA syllabus audit. All 17 areas now have explicit planned homes. No additional reference families required. This is the historical area-level scope audit; implementation status is maintained in PROGRESS_REGISTER.json. First year is complete and frozen under D15.
 Sources: [CS2023 knowledge areas](https://csed.acm.org/knowledge-areas/), [CS2023 final report](https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm). IS-oriented supplement: [ACM/AIS IS2020 competency model](https://acm.org/binaries/content/assets/education/curricula-recommendations/is2020.pdf); not a complete IS2020 mapping.
 | CS2023 area | Reference IDs |
 |---|---|

@@ -1,6 +1,6 @@
 # Master curriculum
 
-Proposed three-year professional progression; not a verified UNISA module mapping. Each row is a reference family, not a mandatory single presentation. Split only if genuinely necessary. Status: planned unless verified in continuation state.
+Proposed three-year professional progression; not a verified UNISA module mapping. Each row is a reference family, not a mandatory single presentation. Split only if genuinely necessary. Live status and accepted version metadata are in PROGRESS_REGISTER.json and CONTINUATION_STATE.json. First year is complete and frozen under D15; this index defines scope, not permission to edit.
 
 ## 01-First-Year
 

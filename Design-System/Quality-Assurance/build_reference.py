@@ -22,6 +22,17 @@ state=json.loads((ROOT/"CONTINUATION_STATE.json").read_text())
 if not state["production_readiness"]["benchmark_owner_approved"]:
     raise SystemExit("Owner benchmark approval required")
 rid=req["id"]; rel=req["path"]; stem=req["stem"]; count=req["slides"]
+# D15: reject frozen reference requests and any drift from the baseline tree.
+def verify_frozen_paths():
+    for lock in state.get("locked_years", []):
+        path=lock["path"].rstrip("/")
+        if rel==path or rel.startswith(path+"/") or (path=="01-First-Year" and rid.startswith("Y1-")):
+            raise SystemExit("Frozen reference path: "+path)
+        actual=subprocess.check_output(["git","rev-parse","HEAD:"+path],cwd=ROOT,text=True).strip()
+        dirty=subprocess.check_output(["git","status","--porcelain","--untracked-files=all","--",path],cwd=ROOT,text=True)
+        if actual!=lock["git_tree_sha"] or dirty:
+            raise SystemExit("Frozen path integrity check failed: "+path)
+verify_frozen_paths()
 if not re.fullmatch(r"Y[123]-\d{2}",rid) or not re.fullmatch(r"0[123]-(First|Second|Third)-Year/[A-Za-z0-9-]+",rel) or not re.fullmatch(r"[A-Za-z0-9-]+",stem):
     raise SystemExit("Invalid request path/id")
 if int(rel[1])!=int(rid[1]) or not 1<=count<=20:
@@ -71,6 +82,7 @@ with tempfile.TemporaryDirectory(prefix="cs-reference-") as tmp:
             evidence["text_parity"].append(i)
             p=work/f"page-{i:02d}.png";page.get_pixmap(dpi=120,alpha=False).save(p)
             outputs[review/p.name]=p
+    verify_frozen_paths()
     for dest,src in outputs.items():
         evidence["files_sha256"][dest.relative_to(ROOT).as_posix()]=sha(src)
     for dest,src in outputs.items():
