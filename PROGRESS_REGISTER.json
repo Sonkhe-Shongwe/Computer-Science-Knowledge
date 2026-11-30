@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 10,
+  "published": 11,
   "owner_approved": 1,
   "references": [
     {
@@ -250,15 +250,25 @@
     {
       "id": "Y2-03",
       "title": "Algorithms and Complexity",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Algorithms-and-Complexity/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 13
+      "production_detail": "Published and QA accepted",
+      "expected_slides": 13,
+      "publication_commit": "8e21522b1bc3955b5b6730bcc78640912c88c8ee",
+      "run_id": "46491379653",
+      "slides": 13,
+      "build_evidence": "02-Second-Year/Algorithms-and-Complexity/build-evidence.json",
+      "publication_verification": "15/15 independent asset hashes matched; 13/13 visual checks passed",
+      "sha256": {
+        "pptx": "b838a572b104879450c09a54779de0c8f1adbca3f008257a81e9e833b006276e",
+        "pdf": "4bdf07e8f8acd647ee1fa406f8ee99ac5d5f4c04467a6550564402b0ab434316"
+      },
+      "evidence": "02-Second-Year/Algorithms-and-Complexity/visual-review.json"
     },
     {
       "id": "Y2-04",
@@ -457,8 +467,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 10,
-  "accepted_slides": 116,
+  "qa_accepted": 11,
+  "accepted_slides": 129,
   "locked_years": [
     {
       "decision": "D15",

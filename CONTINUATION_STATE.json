@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 and Y2-02 QA accepted; Y2-03 in production",
+    "P06": "active: Y2-01 through Y2-03 QA accepted; Y2-04 next",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -77,23 +77,18 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 10,
-  "published_decks": 10,
-  "qa_accepted_decks": 10,
+  "verified_decks": 11,
+  "published_decks": 11,
+  "qa_accepted_decks": 11,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 116,
+  "accepted_slides": 129,
   "active_reference": {
-    "id": "Y2-03",
-    "title": "Algorithms and Complexity",
-    "path": "02-Second-Year/Algorithms-and-Complexity/",
-    "source": "02-Second-Year/Algorithms-and-Complexity/build.py",
-    "expected_slides": 13,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; source authored; cloud build pending",
-    "evidence": "02-Second-Year/Algorithms-and-Complexity/build-evidence.json"
+    "id": "Y2-04",
+    "title": "Relational Database Design",
+    "path": "02-Second-Year/Relational-Database-Design/",
+    "status": "planned; next authorised reference"
   },
-  "next_action": "Trigger Y2-03 production request if not already committed (stem Algorithms-and-Complexity, 13 slides); verify run, frozen tree, 15 asset hashes and 13 renders before acceptance and Y2-04. No concurrent main writes.",
+  "next_action": "Author Y2-04 source and coverage README under approved RC2, set exact register status 'in production', verify frozen tree, then trigger request; validate before moving Y2-05.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,10 +99,9 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y2-02",
-    "revision": "v3",
-    "publication_commit": "05eb4bbedf00fbc8b542c17ce346b163684436e5",
-    "run_id": "46489554038",
-    "evidence": "02-Second-Year/Data-Structures/visual-review-v3.json"
+    "id": "Y2-03",
+    "publication_commit": "8e21522b1bc3955b5b6730bcc78640912c88c8ee",
+    "run_id": "46491379653",
+    "evidence": "02-Second-Year/Algorithms-and-Complexity/visual-review.json"
   }
 }

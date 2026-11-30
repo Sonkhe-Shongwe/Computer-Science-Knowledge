@@ -1,0 +1,59 @@
+{
+  "id": "Y2-03",
+  "publication_commit": "8e21522b1bc3955b5b6730bcc78640912c88c8ee",
+  "source_commit": "ba4bf6f6928f4d5dcae248142a7bd8a1938e860d",
+  "run_id": "46491379653",
+  "reviewed_pages": 13,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "15/15 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 437,
+    "sha256": {
+      "pptx": "b838a572b104879450c09a54779de0c8f1adbca3f008257a81e9e833b006276e",
+      "pdf": "4bdf07e8f8acd647ee1fa406f8ee99ac5d5f4c04467a6550564402b0ab434316"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "13/13 character multisets; order-independent",
+  "example_tests": "Representative binary search, sorting, recursion, graph, greedy, DP and backtracking checks passed; 13 slides",
+  "spacing": "Pass: all 13 individual full-size PNGs directly inspected; no visible clipping, unintended overlap or takeaway overflow. Slide 3 O(log n) wraps but is readable; merge sort diagram abstracts singleton subdivisions.",
+  "technical_caveats": [
+    "Complexity bounds assume standard implementations and unit-cost arithmetic unless otherwise specified; assumptions and lazy-heap Dijkstra bounds documented in README.",
+    "Traversal order assumes displayed neighbour order. Python recursion is subject to runtime recursion limits.",
+    "Backtracking search may be factorial; example illustrates distinct permutations. Tests are representative, not general proofs.",
+    "Native Windows PowerPoint rendering untested."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct worked values, search/sort bounds, paths, recurrence and interval choices; simplified models and implementation assumptions."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "Every indexed topic represented."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "13 direct full-page inspections passed."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Clear hierarchy; minor split mathematical expression on slide 3."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Explicit trade-offs, contracts and practical selection cues."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9"
+}
