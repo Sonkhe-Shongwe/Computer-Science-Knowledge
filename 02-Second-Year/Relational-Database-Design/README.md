@@ -1,5 +1,5 @@
 # Y2-04 | Relational Database Design
-Status: V1 published; V2 in production under D14; first year frozen under D15. Approved RC2 framework; 12 slides.
+Status: V2 QA accepted under D14; first year frozen under D15. Approved RC2 framework; 12 slides.
 ## Coverage
 | Slides | Concepts |
 |---|---|
@@ -13,3 +13,6 @@ Reference basis: [Database Design, 2nd edition (BCcampus)](https://opentextbc.ca
 
 ## V1 review and V2 revision
 Run 46492787029 passed structural and example checks. All 14 asset hashes matched independently and all 12 renders were directly inspected. Slide 3 cardinality label touches an entity border, requiring a wider gap and label repositioning. V2 also clarifies candidate versus foreign keys and explicitly states the 2NF condition. [V1 PDF](Relational-Database-Design.pdf) | [V1 PPTX](Relational-Database-Design.pptx) | [Build evidence](build-evidence.json) | [Visual review](visual-review.json). Original outputs preserved; acceptance pending.
+
+## V2 acceptance
+Run 46493459232 passed. Independent hashes: 14/14. Changed slides 2, 3, 8 directly inspected; nine identical renders matched prior inspected hashes. [Accepted PDF](Relational-Database-Design-v2.pdf) | [Accepted PPTX](Relational-Database-Design-v2.pptx) | [Build evidence](build-evidence-v2.json) | [Visual review](visual-review-v2.json).

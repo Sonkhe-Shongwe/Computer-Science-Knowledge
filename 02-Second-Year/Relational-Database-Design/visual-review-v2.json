@@ -1,0 +1,63 @@
+{
+  "id": "Y2-04",
+  "revision": "v2",
+  "publication_commit": "5e9c0b2b63005b655e753568cbd933edf29bc0be",
+  "source_commit": "eca3ecdd8c2f9bf3f073f7f8587cf82107427e1f",
+  "run_id": "46493459232",
+  "reviewed_pages": 12,
+  "inspection_method": "Slides 2, 3 and 8 directly inspected at full size; nine remaining renders independently matched prior inspected V1 hashes.",
+  "readback_sha256": "14/14 independently matched; known-answer SHA-256 test passed",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 376,
+    "sha256": {
+      "pptx": "0202dd2c68fead0015b2312e705957d042a1b0a7339332b12b09bc33416f91ad",
+      "pdf": "8976cb67f5de29b4a98755d8b25ddba8217c83934db7a730d57a5bf458150ef8"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 character multisets, order-independent",
+  "example_tests": "SQLite key, foreign key, domain and join reconstruction checks passed; 12 slides",
+  "findings": [
+    "Slide 2 distinguishes row identity and reference keys.",
+    "Slide 3 both multiplicity labels clear of entity borders and correctly positioned.",
+    "Slide 8 correctly defines 2NF; subtitle fits.",
+    "Nine unchanged renders retain V1 inspection results; no critical issue."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct definitions and examples under documented business assumptions; SQL dialect limitations documented."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts included."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All renders pass; corrected ERD labels clear."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Several table entries wrap within their allotted rows."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical grain, integrity, decomposition and validation cues."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Representative SQLite tests not general proofs of losslessness."
+  ]
+}

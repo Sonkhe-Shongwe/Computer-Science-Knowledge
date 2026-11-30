@@ -273,14 +273,14 @@
     {
       "id": "Y2-04",
       "title": "Relational Database Design",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Relational-Database-Design/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "V1 published, independently verified; V2 corrects slide 3 cardinality label and clarifies slides 2 and 8",
+      "production_detail": "V2 accepted; V1 preserved",
       "expected_slides": 12,
       "revision": "v2",
       "v1": {
@@ -294,7 +294,16 @@
         "visual_review": "02-Second-Year/Relational-Database-Design/visual-review.json",
         "status": "revision required"
       },
-      "evidence": "02-Second-Year/Relational-Database-Design/visual-review.json"
+      "evidence": "02-Second-Year/Relational-Database-Design/visual-review-v2.json",
+      "publication_commit": "5e9c0b2b63005b655e753568cbd933edf29bc0be",
+      "run_id": "46493459232",
+      "slides": 12,
+      "build_evidence": "02-Second-Year/Relational-Database-Design/build-evidence-v2.json",
+      "publication_verification": "14/14 independent asset hashes matched; 12/12 visual checks passed",
+      "sha256": {
+        "pptx": "0202dd2c68fead0015b2312e705957d042a1b0a7339332b12b09bc33416f91ad",
+        "pdf": "8976cb67f5de29b4a98755d8b25ddba8217c83934db7a730d57a5bf458150ef8"
+      }
     },
     {
       "id": "Y2-05",
@@ -485,8 +494,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 11,
-  "accepted_slides": 129,
+  "qa_accepted": 12,
+  "accepted_slides": 141,
   "locked_years": [
     {
       "decision": "D15",
