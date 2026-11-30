@@ -1,0 +1,55 @@
+{
+  "id": "Y2-05",
+  "framework": "1.0-rc2",
+  "source_commit": "821ec803bc04f4c4bd2429aa5b04f86ed37b7626",
+  "run_id": "46494967767",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 297,
+    "sha256": {
+      "pptx": "b63909ae07b4f276dba568a7a6aaa8aa44a3a5cb77c40bacad30a8b709695033",
+      "pdf": "d41a7f55c9da95033522a813fbf5675e9ea28dfa54665fcf63986e7725a4e7e9"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "SQLite CRUD, filtering, joins, grouping, subquery, CTE, window, NULL, set, view and parameter binding checks passed; 13 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "files_sha256": {
+    "02-Second-Year/SQL-and-Querying/SQL-and-Querying.pptx": "b63909ae07b4f276dba568a7a6aaa8aa44a3a5cb77c40bacad30a8b709695033",
+    "02-Second-Year/SQL-and-Querying/SQL-and-Querying.pdf": "d41a7f55c9da95033522a813fbf5675e9ea28dfa54665fcf63986e7725a4e7e9",
+    "02-Second-Year/SQL-and-Querying/Review/page-01.png": "a7a08e85f2689d64f1a6d275f4d759633ebb1d39f09b0e99061c9af4befb0c32",
+    "02-Second-Year/SQL-and-Querying/Review/page-02.png": "feb79df80740c531073090bdeefccfd603a8e37a357ed1090c6a5dde96d37f8c",
+    "02-Second-Year/SQL-and-Querying/Review/page-03.png": "926799d6518a7a7ae84aab388f550c772ec38241c683f1d32f7eaffec7a12840",
+    "02-Second-Year/SQL-and-Querying/Review/page-04.png": "6a586e95976a1dd54576c186211dee22a41f54ce99fc078a68f2d8f9829c4464",
+    "02-Second-Year/SQL-and-Querying/Review/page-05.png": "c8651f63d74e579befaf630bfcd3a51dec76e2ddf083fa5000a284db44f798bc",
+    "02-Second-Year/SQL-and-Querying/Review/page-06.png": "0bfe70491e8651ee3706ac0df3291f34f36fc1b5f173b7f5dc0891f1690b9318",
+    "02-Second-Year/SQL-and-Querying/Review/page-07.png": "bc66683bddae594d09206a66ce0c8b7b9c8a5c53d5cbb3f6cf1e0e406c540ccf",
+    "02-Second-Year/SQL-and-Querying/Review/page-08.png": "a3c999f152fd8cd36acec676b126d2d73ccc18c5eb31e3a6688fb8c9d85f8f8f",
+    "02-Second-Year/SQL-and-Querying/Review/page-09.png": "daedc1aabc8066f6bf366b651be5860137611d84b0453dd31f86a0b77e0b77bb",
+    "02-Second-Year/SQL-and-Querying/Review/page-10.png": "155a601ce5ba47d484b95bb67b1e005b04a94c4414bd10379581c260c3b5c48f",
+    "02-Second-Year/SQL-and-Querying/Review/page-11.png": "b2af62f87c6202fb97b5e0961a7509b8cc9b8c8f91c42b2bee913669e0b87f28",
+    "02-Second-Year/SQL-and-Querying/Review/page-12.png": "a73c9b6fc8d187a358a2c14904df907cf65a4135e69460fa6851fd7c9fcdf7ab",
+    "02-Second-Year/SQL-and-Querying/Review/page-13.png": "277875276e33b24007c5cb3456dd1b6f42079bc9a41b47fa070f713a3af7c03c"
+  }
+}
