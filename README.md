@@ -7,6 +7,7 @@ A visual quick-reference library for graduates: comprehensive across the reposit
 - [Second Year](02-Second-Year/README.md)
 - [Third Year](03-Third-Year/README.md)
 - [Master index](MASTER_INDEX.md)
+- [Visual design framework](Design-System/README.md)
 - [Reference standards](DOCUMENTATION_STANDARD.md)
 - [Agent instructions](AGENTS.md)
 - [Continuation state](CONTINUATION_STATE.json)
