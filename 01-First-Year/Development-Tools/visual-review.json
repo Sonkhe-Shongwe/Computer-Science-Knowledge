@@ -1,0 +1,57 @@
+{
+  "id": "Y1-07",
+  "publication_commit": "be8f627a26bb466df863a002196b00ed3de07e90",
+  "run_id": "46477761437",
+  "reviewed_pages": 11,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "13/13 matched",
+  "structural": {
+    "pptx_slides": 11,
+    "pdf_pages": 11,
+    "native_shapes": 303,
+    "sha256": {
+      "pptx": "c9d90af5343b1800626c0df931fc1b53d429283c4d88f98fc9ab210ce7c869b0",
+      "pdf": "82279d90aff4f99d1df7ff2a62963f4eaf0d14e15942ba78c5e1ccef7faea9d4"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "11/11 per-slide non-whitespace character multisets",
+  "example_tests": "Representative Bash pipeline, exit-status and Git merge tests passed; 11 slides",
+  "spacing": "pass; all pages directly inspected, no visible clipping or unintended overlap; adequate whitespace",
+  "technical_caveats": [
+    "Linux/Bash examples; paths and placeholders assume documented context.",
+    "Git chronology arrows are schematic, not commit-parent reference direction; main pointer correctly points to merge commit.",
+    "Build tools and package installation illustrated, not executed; Python venv isolates packages rather than all system dependencies.",
+    "Licence summaries are introductory and do not change repository licence. Native Windows PowerPoint untested."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Representative Bash and Git tests passed; simplified descriptions and scope caveats documented."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed development tools concepts included."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 11 individual pages reviewed without collisions."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear diagrams, commands, tables and separation."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical collaboration, build and hygiene guidance."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14"
+}
