@@ -6,13 +6,13 @@
     "P02": "28 proposed reference families published and read-back verified",
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
-    "P05": "active: Y1-01 through Y1-03 QA accepted; Y1-04 source authored",
+    "P05": "active: Y1-01 through Y1-04 QA accepted",
     "P06": "planned after P05",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Verify Y1-04 workflow, all published hashes and 12 full-page renders. Correct any defects and record technical acceptance under D14; then advance to Y1-05 Information Systems and Business. Preserve original outputs and avoid concurrent main writes.",
+  "next_action": "Author Y1-05 under RC2/D14, publish coverage and source, then trigger reusable cloud workflow. Verify all outputs before advancing.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -37,8 +37,8 @@
     "exceptions_require_approval": true,
     "visual_spacing": "Mandatory comfortable spacing, intentional whitespace, no crowded content clusters; assess at normal viewing size under Design-System/DESIGN_STANDARD.md."
   },
-  "verified_decks": 4,
-  "published_decks": 4,
+  "verified_decks": 5,
+  "published_decks": 5,
   "notes": "One distinct reference published as a structurally validated cloud candidate. Original local binary hashes remain historical. No manual upload required. Avoid concurrent main writes during publishing; future production workflow should guard against non-fast-forward conflicts without force push.",
   "design_system": {
     "version": "1.0-rc1",
@@ -146,15 +146,9 @@
     "decision": "D13"
   },
   "active_reference": {
-    "id": "Y1-04",
-    "title": "Computer Systems Fundamentals",
-    "path": "01-First-Year/Computer-Systems-Fundamentals/",
-    "source": "01-First-Year/Computer-Systems-Fundamentals/build.py",
-    "expected_slides": 12,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "source authored; cloud build unverified",
-    "evidence": "01-First-Year/Computer-Systems-Fundamentals/build-evidence.json"
+    "id": "Y1-05",
+    "title": "Information Systems and Business",
+    "status": "next planned; source not yet authored"
   },
   "production_authority": {
     "decision": "D14",
@@ -162,6 +156,6 @@
     "scope": "Generate, validate, correct and publish all curriculum references; advance after technical acceptance",
     "exception_gates_preserved": true
   },
-  "qa_accepted_decks": 4,
+  "qa_accepted_decks": 5,
   "explicit_owner_approved_decks": 1
 }
