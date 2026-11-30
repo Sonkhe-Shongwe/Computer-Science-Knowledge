@@ -14,3 +14,5 @@
 - D11 Cloud build #1 failed only at non-fast-forward push while main advanced; build #2 (run 46457096697) published all five candidate binaries, independently hash verified. Preserve evidence and avoid concurrent main writes during publishing. Cloud visual review and explicit benchmark approval remain open; the proven benchmark workflow is not yet a general production workflow.
 
 - D12 Owner explicitly prioritises comfortable spacing, uncluttered compositions and intentional whitespace across all presentations. Do not fill space unnecessarily or squeeze information into crowded clusters. Apply mandatory spacing/whitespace acceptance checks from the design standard. This is a design preference decision, not explicit approval of the current RC1 benchmark.
+
+- D13 Owner explicitly approved RC2 on 2026-11-30 and authorised continuation into production. Approved benchmark publication fe28c531014f78dbf8993ed6821aa476858ad569; run 46461929443. Approval covers the visual framework and benchmark, not automatic acceptance of future references. Retain D12 and RC2 review refinements. Proceed Y1-01 first.
