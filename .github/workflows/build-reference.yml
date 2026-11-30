@@ -1,0 +1,45 @@
+name: Build knowledge reference
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Design-System/Quality-Assurance/production-request.json'
+permissions:
+  contents: write
+concurrency:
+  group: knowledge-benchmark-main
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Install free build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-impress fonts-liberation python3-venv
+          python3 -m venv "$RUNNER_TEMP/cs-venv"
+          "$RUNNER_TEMP/cs-venv/bin/python" -m pip install -r Design-System/requirements.txt
+      - name: Generate and validate active reference
+        run: |
+          "$RUNNER_TEMP/cs-venv/bin/python" Design-System/Quality-Assurance/build_reference.py
+      - name: Publish validated candidate and review evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          r=json.loads(Path("Design-System/Quality-Assurance/production-request.json").read_text())
+          topic=Path(r["path"])
+          evidence=topic/"build-evidence.json"
+          e=json.loads(evidence.read_text())
+          subprocess.run(["git","add","--",*e["files_sha256"],str(evidence)],check=True)
+          PY
+          git commit -m 'Publish structurally validated knowledge reference candidate'
+          git push origin HEAD:main
