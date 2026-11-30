@@ -1,0 +1,53 @@
+{
+  "id": "Y2-07",
+  "framework": "1.0-rc2",
+  "source_commit": "67cd624d96cf785e6ca3aa7de99f003b00773d8d",
+  "run_id": "46498654930",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 340,
+    "sha256": {
+      "pptx": "1ddbb1332063fa85fe434dbe7f228b435c54641d951f594fe9cc429fb50ed097",
+      "pdf": "f6d1c26964b19f14d7f41c49205c2163adb9019cea51ddaaebb58089118a6949"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Dependency injection and recording notifier assertions passed; 12 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "02-Second-Year/Software-Engineering-Foundations/Software-Engineering-Foundations.pptx": "1ddbb1332063fa85fe434dbe7f228b435c54641d951f594fe9cc429fb50ed097",
+    "02-Second-Year/Software-Engineering-Foundations/Software-Engineering-Foundations.pdf": "f6d1c26964b19f14d7f41c49205c2163adb9019cea51ddaaebb58089118a6949",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-01.png": "1f02092264501206e25fb75bab5b075a28103c334c843a51f4f6b0b3cf21b284",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-02.png": "7e88d62470d924af0cd8174d42ad60977ff1bca1ddc6cfdb68ee442846dea1d9",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-03.png": "26e66f8f7a798dc33b2a8cf050b385efb391a5a76e99016d4adf8b92835d5d45",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-04.png": "a89b070e3cc5770ce3edd74e935dea716bc2d169930d293addf96e4b32ddeb3d",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-05.png": "d29e8b5586b6f9ba2b08c540ccf39140567d32788c5577555ac59bf41ec13e74",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-06.png": "3bc4d6912130214bc2c8e182aa01c0e2e59fb6e4ecc80da95724e49895763cdc",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-07.png": "ba77fcb730986c5665bd0ee0b3f3183fdfe572d61c558c92d0c55604cba369ba",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-08.png": "9641caacaf69e1a21901e1179f38a843ccdd6b47366a343e0ad03c793da2ce05",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-09.png": "28c17fd769a697c564ef197ec307d17b7dc0886fcd058e4cda4a13d2d1d10313",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-10.png": "17689226f4ee681227085a881f04e00b837103b4456ff28a5207b3c000d10360",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-11.png": "f85be241ca953a072387b3eeb6d8ef78b1aeba816e7d92dcd1028f390796b332",
+    "02-Second-Year/Software-Engineering-Foundations/Review/page-12.png": "c5c1d78cdfa1634ee85e72d80f5aaa7f7be573b89b1db256e2c478aa63e16203"
+  }
+}
