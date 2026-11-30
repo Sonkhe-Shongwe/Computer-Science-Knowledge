@@ -331,14 +331,14 @@
     {
       "id": "Y2-06",
       "title": "Systems Analysis and Design",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Systems-Analysis-and-Design/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "V1 and V2 preserved; V2 spacing passed; V3 uses approved RC2 flat helper for native UML shapes",
+      "production_detail": "V3 accepted; V1 and V2 preserved",
       "expected_slides": 13,
       "revision": "v3",
       "v1": {
@@ -352,7 +352,7 @@
         "visual_review": "02-Second-Year/Systems-Analysis-and-Design/visual-review.json",
         "status": "revision required"
       },
-      "evidence": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v2.json",
+      "evidence": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v3.json",
       "v2": {
         "publication_commit": "3d4db5d56d627d27e76fa0e5a75a0305647a1850",
         "run_id": "46496883478",
@@ -363,6 +363,15 @@
         },
         "visual_review": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v2.json",
         "status": "revision required"
+      },
+      "publication_commit": "199fbabe5bddd90d707e6881d2bcde1da0011ede",
+      "run_id": "46497673388",
+      "slides": 13,
+      "build_evidence": "02-Second-Year/Systems-Analysis-and-Design/build-evidence-v3.json",
+      "publication_verification": "15/15 independent asset hashes matched; 13/13 visual checks passed",
+      "sha256": {
+        "pptx": "8b24b79c1b2bd8b247e4632bf3d8834317b1b5d991afdef2c2d0fbc76988bb85",
+        "pdf": "884c38a9541ab6b06fd11c298cfb1d4b4c46e1c216d0b4429cde52c1f38788f2"
       }
     },
     {
@@ -538,8 +547,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 13,
-  "accepted_slides": 154,
+  "qa_accepted": 14,
+  "accepted_slides": 167,
   "locked_years": [
     {
       "decision": "D15",

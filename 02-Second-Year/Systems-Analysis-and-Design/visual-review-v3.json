@@ -1,0 +1,61 @@
+{
+  "id": "Y2-06",
+  "revision": "v3",
+  "publication_commit": "199fbabe5bddd90d707e6881d2bcde1da0011ede",
+  "source_commit": "2e19ae44415ee999a171610db49905eab0401bdf",
+  "run_id": "46497673388",
+  "reviewed_pages": 13,
+  "inspection_method": "Slides 4 and 7 directly inspected; eleven remaining renders independently matched prior reviewed V2 hashes.",
+  "readback_sha256": "15/15 independently matched; known-answer SHA-256 test passed",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 414,
+    "sha256": {
+      "pptx": "8b24b79c1b2bd8b247e4632bf3d8834317b1b5d991afdef2c2d0fbc76988bb85",
+      "pdf": "884c38a9541ab6b06fd11c298cfb1d4b4c46e1c216d0b4429cde52c1f38788f2"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "13/13 character multisets, order-independent",
+  "example_tests": "Trace completeness and sequential reservation scenario checks passed; 13 slides; no live load or usability test",
+  "findings": [
+    "Slides 4 and 7 now flat and readable; inherited shadows removed. Connector endpoints, guard labels and final nodes clear.",
+    "Eleven unchanged pages retain earlier visual findings; class diagram clearance and validation title corrections preserved."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct conceptual models within documented assumptions; simplified UML and illustrative quality target."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts included."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 13 verified renders pass visual gates."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear diagrams and readable text."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Consistent case and practical traceability and validation cues."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "No real concurrency, load, usability or accessibility tests."
+  ]
+}

@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-05 QA accepted; Y2-06 v2 published, v3 in production",
+    "P06": "active: Y2-01 through Y2-06 QA accepted; Y2-07 next",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -77,31 +77,18 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 13,
+  "verified_decks": 14,
   "published_decks": 14,
-  "qa_accepted_decks": 13,
+  "qa_accepted_decks": 14,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 154,
+  "accepted_slides": 167,
   "active_reference": {
-    "id": "Y2-06",
-    "title": "Systems Analysis and Design",
-    "path": "02-Second-Year/Systems-Analysis-and-Design/",
-    "source": "02-Second-Year/Systems-Analysis-and-Design/build_v3.py",
-    "expected_slides": 13,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; v2 reviewed, v3 removes local flat override",
-    "evidence": "02-Second-Year/Systems-Analysis-and-Design/build-evidence-v3.json",
-    "revision": "v3",
-    "previous_revision": {
-      "revision": "v2",
-      "publication_commit": "3d4db5d56d627d27e76fa0e5a75a0305647a1850",
-      "run_id": "46496883478",
-      "review": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v2.json",
-      "status": "revision required"
-    }
+    "id": "Y2-07",
+    "title": "Software Engineering Foundations",
+    "path": "02-Second-Year/Software-Engineering-Foundations/",
+    "status": "planned; next authorised reference"
   },
-  "next_action": "Trigger Y2-06 v3 request if not committed (stem Systems-Analysis-and-Design-v3, revision v3, 13 slides); verify run, frozen tree, 15 asset hashes, changed renders (expect slides 4 and 7), reuse only independently hash-matched prior inspections. Accept only if gates pass, then Y2-07. No concurrent main writes.",
+  "next_action": "Author Y2-07 source and coverage README under RC2, set exact register status 'in production', verify frozen tree, trigger build, validate before Y2-08.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -112,9 +99,10 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y2-05",
-    "publication_commit": "b2b420a382e9af1aef636e2ea2f9c1aee2c3acdd",
-    "run_id": "46494967767",
-    "evidence": "02-Second-Year/SQL-and-Querying/visual-review.json"
+    "id": "Y2-06",
+    "revision": "v3",
+    "publication_commit": "199fbabe5bddd90d707e6881d2bcde1da0011ede",
+    "run_id": "46497673388",
+    "evidence": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v3.json"
   }
 }

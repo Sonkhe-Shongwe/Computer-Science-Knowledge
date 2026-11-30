@@ -1,5 +1,5 @@
 # Y2-06 | Systems Analysis and Design
-Status: V1 and V2 published; V3 in production under D14; first year frozen under D15. Approved RC2 framework; 13 slides.
+Status: V3 QA accepted under D14; first year frozen under D15. Approved RC2 framework; 13 slides.
 ## Coverage
 | Slides | Concepts |
 |---|---|
@@ -15,3 +15,6 @@ Run 46496016614 passed structural and example checks; all 15 hashes independentl
 
 ## V2 review and V3 revision
 Run 46496883478 passed. All 15 hashes independently matched; slides 7, 8 and 13 directly inspected, 10 unchanged renders matched prior reviewed hashes. Spacing and title corrections pass. The renderer retained inherited shadows; V3 removes the local flat helper override and uses the approved framework's effect-clearing helper. [V2 PDF](Systems-Analysis-and-Design-v2.pdf) | [V2 PPTX](Systems-Analysis-and-Design-v2.pptx) | [V2 build](build-evidence-v2.json) | [V2 visual review](visual-review-v2.json). Both prior versions preserved; acceptance pending.
+
+## V3 acceptance
+Run 46497673388 passed. Independent hashes: 15/15. Slides 4 and 7 directly inspected; eleven unchanged renders matched prior inspected hashes. Flat shapes and spacing pass. [Accepted PDF](Systems-Analysis-and-Design-v3.pdf) | [Accepted PPTX](Systems-Analysis-and-Design-v3.pptx) | [Build evidence](build-evidence-v3.json) | [Visual review](visual-review-v3.json).
