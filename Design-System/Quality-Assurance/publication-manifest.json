@@ -20,7 +20,7 @@
     "text_parity": true,
     "pixel_exact_pages_at_72dpi": 12
   },
-  "source_published": false,
+  "source_published": true,
   "binaries_published": false,
   "files_sha256": {
     "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png": "23ea0da44a4e4b603979946fc45f76b41fdc63190e4f4945386b3723b042d5d3",
@@ -35,5 +35,25 @@
     "Design-System/Templates/CS-Design-System-Preview.pdf": "46d087d4c8617f882269006a9decbd0e82144bb9bac6b56853c07592aebe252d",
     "Design-System/Templates/CS-Design-System-Preview.pptx": "3bf25c1f0e1288bd3f01741f1625a33aabfc8be344d403e28f3fd5e6899268d1",
     "Design-System/requirements.txt": "dc82630c31e946ccb6b85d3efe037fef6253232c8a2281f213ffb9029f89e5f9"
+  },
+  "source_git_blob_sha1_verified": {
+    "03-Third-Year/Design-Patterns/build_design_patterns.py": "fd6ab166eb34e038ce0c7d9c74a4af4b5ee8d8be",
+    "Design-System/Design-Tokens/tokens.json": "8800c3bfe3af9ba895011cdb9c702d8dfa8c3dea",
+    "Design-System/Generator/demo.py": "284a634f9f151d1744bbd160c7520df57b56e01f",
+    "Design-System/Generator/export.py": "bc0ed419fe612c5b55aff0e0a84ef3e991b12996",
+    "Design-System/Generator/framework.py": "ca38d03dbbd04de495f3b7b080678aeccb745d94",
+    "Design-System/Quality-Assurance/validate.py": "3a96d03ed78f6da842d3f5b100894ad309734a4f",
+    "Design-System/requirements.txt": "7547912b1a9d8eaf786ac3fbedfb77a60d40953e"
+  },
+  "remaining_binary_archive": {
+    "filename": "CS-Knowledge-Remaining-Binaries.zip",
+    "sha256": "15537cc02911713868b2a6b643f77e75e7525c22277c7bb36270bc27c6b62825",
+    "files": [
+      "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png",
+      "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf",
+      "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pptx",
+      "Design-System/Templates/CS-Design-System-Preview.pdf",
+      "Design-System/Templates/CS-Design-System-Preview.pptx"
+    ]
   }
 }
