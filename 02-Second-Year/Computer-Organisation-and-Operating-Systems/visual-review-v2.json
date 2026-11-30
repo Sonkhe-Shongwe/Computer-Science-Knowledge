@@ -1,0 +1,63 @@
+{
+  "id": "Y2-08",
+  "revision": "v2",
+  "publication_commit": "1f8a0fd0c8398da934e81b8a58063cd9590b86f8",
+  "source_commit": "cac0cf7c5c16bd85d9340e46c411e89993b2459f",
+  "run_id": "46501269320",
+  "reviewed_pages": 15,
+  "inspection_method": "Slides 2, 5 and 12 directly inspected at full size; twelve remaining renders independently matched previously inspected V1 hashes.",
+  "readback_sha256": "17/17 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 443,
+    "sha256": {
+      "pptx": "2bb0b61be7b6ddefd3b650262f60c5ffd2ab963cac7866080ea0d7573d75e607",
+      "pdf": "f2ed74668ea1b877eca07031e966381827636c077d5c9638b305c6b5cbf2acad"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "15/15 character multisets, order-independent",
+  "example_tests": "Native x86-64 assembly, round robin, paging arithmetic, file API and mutex assertions passed; 15 slides",
+  "findings": [
+    "Slide 2 addressing examples clear; register-indirect and RIP-relative terminology correct for GNU Intel syntax.",
+    "Slide 5 diagram gutter widened to 0.45 inches; transitions and labels legible.",
+    "Slide 12 complete counter setup and predicate rechecking wording; code fits comfortably.",
+    "Twelve unchanged renders retain prior visual findings."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Accurate examples under documented ABI, scheduling and OS assumptions; models simplified."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed areas covered."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All verified renders pass."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear revised code, table and diagram."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Native assembly, scheduling and OS trade-offs."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Other architectures and ABIs untested; representative examples do not prove universal thread safety or scheduling guarantees."
+  ]
+}

@@ -1,5 +1,5 @@
 # Y2-08 | Computer Organisation and Operating Systems
-Status: V1 published; V2 in production under D14; first year frozen under D15. Approved RC2 framework; 15 slides.
+Status: V2 QA accepted under D14; first year frozen under D15. Approved RC2 framework; 15 slides.
 ## Coverage
 | Slides | Concepts |
 |---|---|
@@ -17,3 +17,6 @@ Terminology: ABI = application binary interface; ISA = instruction set architect
 
 ## V1 review and V2 revision
 Run 46499997756 passed native assembly, scheduling, paging, file API, mutex and structural checks. All 17 hashes independently matched and all 15 renders directly inspected. V2 widens slide 5 diagram clearance, clarifies and extends addressing modes on slide 2, and makes slide 12 counter snippet self-contained. [V1 PDF](Computer-Organisation-and-Operating-Systems.pdf) | [V1 PPTX](Computer-Organisation-and-Operating-Systems.pptx) | [Build evidence](build-evidence.json) | [Visual review](visual-review.json). Original outputs preserved; V2 acceptance pending.
+
+## V2 acceptance
+Run 46501269320 passed. Independent hashes: 17/17. Slides 2, 5 and 12 directly inspected; twelve unchanged renders matched previously inspected hashes. [Accepted PDF](Computer-Organisation-and-Operating-Systems-v2.pdf) | [Accepted PPTX](Computer-Organisation-and-Operating-Systems-v2.pptx) | [Build evidence](build-evidence-v2.json) | [Visual review](visual-review-v2.json).
