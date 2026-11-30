@@ -27,7 +27,7 @@ def table(s,headers,rows,xs,ws,step=.82,size=18):
 
 s=page("Concept anatomy","Terminal, shell and commands","A terminal provides an interface; a shell interprets commands.")
 code(s,M,2.26,5.74,3.56,"pwd\nls -la\ncd src\nmkdir reports\ncp data.csv reports/")
-block(s,6.89,2.32,5.78,"Paths","Absolute paths start at the root; relative paths start at the working directory.")
+block(s,6.89,2.32,5.78,"Paths","Linux absolute paths start at /; relative paths resolve from the current directory.")
 block(s,6.89,3.57,5.78,"Command structure","Command name, options and arguments; quote paths containing spaces.")
 block(s,6.89,4.82,5.78,"Help","Use man, help or --help as supported by the tool.","teal",18)
 cue(s,"Examples assume Bash on Linux; PowerShell and Windows paths differ.")
@@ -68,11 +68,11 @@ s=page("Architecture map","Branching and merging","A branch is a movable referen
 # Graph uses directed ancestry from older to newer for teaching.
 for x,y,t,ac in [(1.13,3.22,"A","blue"),(3.25,3.22,"B","blue"),(5.45,3.22,"C","blue"),(8.05,3.22,"M","teal"),(5.45,4.65,"D","amber"),(10.55,3.22,"main","ink")]:
     box(s,x,y,1.30,.65,t,ac)
-for a,b,c,d in [(2.43,3.545,3.25,3.545),(4.55,3.545,5.45,3.545),(6.75,3.545,8.05,3.545),(4.55,3.545,5.45,4.975),(6.75,4.975,8.05,3.545),(9.35,3.545,10.55,3.545)]:line(s,a,b,c,d,"muted",True)
+for a,b,c,d in [(2.43,3.545,3.25,3.545),(4.55,3.545,5.45,3.545),(6.75,3.545,8.05,3.545),(4.55,3.545,5.45,4.975),(6.75,4.975,8.05,3.545),(10.55,3.545,9.35,3.545)]:line(s,a,b,c,d,"muted",True)
 txt(s,5.45,2.73,2.8,.30,"Main development",17,"blue",True)
-txt(s,1.13,5.55,12,.40,"Feature commit D and main commit C are combined in merge commit M.",18,"muted")
+txt(s,1.13,5.55,12,.40,"History flows left to right; main points to merge commit M.",18,"muted")
 txt(s,5.45,4.22,2.30,.30,"Feature branch",17,"amber",True)
-cue(s,"A fast-forward merge moves a branch pointer without creating a merge commit.")
+cue(s,"A fast-forward merge moves the branch pointer; no merge commit is needed.")
 
 s=page("Decision reference","Collaborate without losing work","Keep local and remote histories aligned; review changes before publishing.")
 table(s,["ACTION","COMMAND","WHAT IT DOES"],[
