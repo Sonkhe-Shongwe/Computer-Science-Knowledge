@@ -1,0 +1,44 @@
+{
+  "id": "Y1-02",
+  "version": "v2",
+  "publication_commit": "eb575bb693b4ca1f233a1e684900f4cbb09517f4",
+  "run_id": "46469294424",
+  "reviewed_pages": 9,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "11/11 matched",
+  "structural": "pass; 9 slides and pages; 254 native shapes",
+  "text_parity": "9/9 non-whitespace character multisets; not order-sensitive",
+  "example_tests": "Boundary and invariant example checks passed",
+  "spacing": "pass; all nine headers on one line above divider, no visible clipping or crowded clusters",
+  "corrections": "Explicit fee threshold and integer precondition; loop invariant, maintenance and decreasing variant clarified.",
+  "limitations": "Flowchart is a simplified decision fragment; examples assume integer cents and list prefix slicing. Native Windows PowerPoint not tested. Tests illustrative, not formal proof for every input.",
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Reviewed fee rule and loop reasoning; proof is concise and assumes documented pseudocode semantics."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts represented."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All nine individual renders inspected; header correction confirmed."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear gutters, code blocks, diagrams and footer separation."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Order scenario and practical correctness/testing cues."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14; not individually owner-approved"
+}
