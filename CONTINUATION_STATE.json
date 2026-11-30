@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-10 QA accepted; Y3-11 remains",
+    "P07": "active: Y3-01 through Y3-10 accepted; Y3-11 source prepared",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -82,8 +82,18 @@
   "qa_accepted_decks": 27,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 350,
-  "active_reference": null,
-  "next_action": "Prepare Y3-11 Professional Engineering and Ethics under approved RC2 and D14; preserve D15; publish source and state before production request. P08 remains pending.",
+  "active_reference": {
+    "id": "Y3-11",
+    "title": "Professional Engineering and Ethics",
+    "path": "03-Third-Year/Professional-Engineering-and-Ethics/",
+    "source": "03-Third-Year/Professional-Engineering-and-Ethics/build.py",
+    "expected_slides": 15,
+    "status": "source prepared; cloud generation and QA pending",
+    "evidence": "03-Third-Year/Professional-Engineering-and-Ethics/build-evidence.json",
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json"
+  },
+  "next_action": "Trigger Y3-11 Professional-Engineering-and-Ethics, 15 slides; verify run, 17 asset hashes and all 15 renders before acceptance. No concurrent main writes. P08 final acceptance pending.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
