@@ -1,7 +1,6 @@
 {
-  "id": "Y3-02",
-  "path": "03-Third-Year/Software-Architecture-and-System-Design",
-  "stem": "Software-Architecture-and-System-Design-v2",
-  "slides": 15,
-  "revision": "v2"
+  "id": "Y3-03",
+  "path": "03-Third-Year/Advanced-Databases-and-Distributed-Data",
+  "stem": "Advanced-Databases-and-Distributed-Data",
+  "slides": 14
 }
