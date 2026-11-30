@@ -85,8 +85,8 @@ table("Memory determines language power","More expressive machines can represent
 "A pushdown automaton adds a stack; a Turing machine has unbounded tape.")
 s=page("Architecture map","Turing machines model computation","A finite control reads and writes symbols on an unbounded tape.")
 txt(s,M,2.40,6.20,.33,"FINITE CONTROL / STATE q",15,"blue",True)
-box(s,2.67,2.89,2.00,.64,"q","teal",22)
-line(s,3.67,3.53,3.67,4.06,"muted",True)
+box(s,3.22,2.89,2.00,.64,"q","teal",22)
+line(s,4.22,3.53,4.22,4.06,"muted",True)
 for i,v in enumerate(["□","0","1","1","□","□"]):
     box(s,M+i*1.03,4.06,.96,.68,v,"teal" if i==3 else "blue",21)
 txt(s,M,5.35,6.20,.40,"Read symbol, write symbol, move head.",17,"muted")
@@ -102,7 +102,7 @@ table("Decidability and the halting problem","Computability asks whether an algo
 table("P, NP and NP-completeness","Complexity classes here concern decision problems and polynomial input-size bounds.",
 ["CLASS","DEFINITION","EXAMPLE"],[
 ("P","Decidable in polynomial time","Graph reachability"),
-("NP","Yes certificates verifiable in polynomial time","Boolean satisfiability (SAT)"),
+("NP","Polynomial-size yes certificates; polynomial verification","Boolean satisfiability (SAT)"),
 ("NP-hard","Every NP problem reduces to it","May be outside NP"),
 ("NP-complete","Both in NP and NP-hard","SAT")],
 "P is contained in NP; whether P equals NP remains unresolved.")
