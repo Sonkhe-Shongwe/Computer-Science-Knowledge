@@ -1,0 +1,81 @@
+{
+  "id": "Y3-09",
+  "revision": "v1",
+  "publication_commit": "1e729722365832522daa8ce08b5ed8010a10a9e7",
+  "source_commit": "0c68373c552bac28796033d52b414ed8d523713f",
+  "run_id": "46519624651",
+  "run_conclusion": "success",
+  "reviewed_pages": 12,
+  "inspection_method": "All 12 full-page published renders directly inspected.",
+  "readback_sha256": "14/14 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Data-Engineering/Data-Engineering.pptx": "0400d5319a9d2ed2d63b25bec6615a15480fff96de70513391a0d1e0b8ba4a7c",
+    "03-Third-Year/Data-Engineering/Data-Engineering.pdf": "06f5d3fb335f55375b594fb5871ac6a36ae66c52d7f9529e284a952adbea89c0",
+    "03-Third-Year/Data-Engineering/Review/page-01.png": "8f3346b4f0180072e61532e2a3f9e1e18efdcc81727e8a1f692712f5de192438",
+    "03-Third-Year/Data-Engineering/Review/page-02.png": "3c8c0bf1bab208d01886e15b5cf8dbd736f4bf8ffdc01fe87f44237e31b8886e",
+    "03-Third-Year/Data-Engineering/Review/page-03.png": "aba04ec2e570624198c54c6e7935181ca5605a17024b290b70910bcff07de92d",
+    "03-Third-Year/Data-Engineering/Review/page-04.png": "db3c6b85043f4644ca7601ca6b12d0edfbf067fa4a1af43d6af45a046b76855a",
+    "03-Third-Year/Data-Engineering/Review/page-05.png": "c1b08b223615fb698ca189412a78e9fe95fb80bb03d6bae703125c212ed92c9c",
+    "03-Third-Year/Data-Engineering/Review/page-06.png": "664f0eef3ff4c50b4ea19b29b8881c7a530e9d3b570cf4b62d62da83dd428af8",
+    "03-Third-Year/Data-Engineering/Review/page-07.png": "858b0064fb6e97af06622990c65e317ff1d3b2e038f5de3afdae1a34121105a7",
+    "03-Third-Year/Data-Engineering/Review/page-08.png": "4258be41c6394cc66aa4cb4c1f6fa5f4c889d3021d09b608823c14600089e96a",
+    "03-Third-Year/Data-Engineering/Review/page-09.png": "40e4fdb0f9d62f7f109357618c718ff5f909308b4ae991de7f37618f750359eb",
+    "03-Third-Year/Data-Engineering/Review/page-10.png": "90f1871780c9966cfa74ca8fa52df02b2086806ac1c52780c4c9e6efbf7aab4e",
+    "03-Third-Year/Data-Engineering/Review/page-11.png": "fbf3451a3fc70674531706de3591c2c3e27e6f3afba3adeb5a453aa556521a08",
+    "03-Third-Year/Data-Engineering/Review/page-12.png": "1d12a3e09dcc1c0d36d08fa197f3b0796cea6569baeab7a8975ee5bf6ce01b58"
+  },
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 342,
+    "sha256": {
+      "pptx": "0400d5319a9d2ed2d63b25bec6615a15480fff96de70513391a0d1e0b8ba4a7c",
+      "pdf": "06f5d3fb335f55375b594fb5871ac6a36ae66c52d7f9529e284a952adbea89c0"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 CI per-slide Unicode NFKC non-whitespace character multisets; not semantic equivalence",
+  "example_tests": "Displayed SQLite upsert: replay, older version and new key assertions passed. No distributed delivery guarantee.\n/tmp/cs-reference-2ho358yk/Data-Engineering.pptx 12 342",
+  "findings": [
+    "All master-index topics covered; ETL/ELT sequences correctly distinguished; warehouse/lake/lakehouse descriptions introductory.",
+    "Displayed SQLite upsert and fixture checked in source; CI assertions establish retained latest version after replay and older input, plus insertion of a new key. Two explicit assertions cover these scenarios; no distributed exactly-once guarantee.",
+    "CDC on slide 5 means change data capture; abbreviation not expanded in deck. Versioned upsert assumes a stable key and immutable updates per version; deletes are explicitly excluded.",
+    "Slide 8 DAG clean and audit tasks share the raw snapshot; publishing requires both to pass. Arrowheads converge at publish boundary but no misleading collision. All 12 slides legible, adequate margins and whitespace, no clipping or blocking issues."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct core principles and SQL with introductory architecture distinctions."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All master-index topics present."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Clear layouts; converging DAG arrows could use separate ports."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Legible throughout; CDC abbreviation unexplained."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Runnable example and reliability, quality and governance decisions."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI example and structural checks not independently rerun; published bytes independently verified.",
+    "No real distributed pipeline, delete handling in SQL example, or performance benchmark."
+  ]
+}
