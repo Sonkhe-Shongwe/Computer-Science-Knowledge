@@ -1,7 +1,7 @@
 # 01 First Year
 
 - Y1-01 | [Programming Fundamentals](Programming-Fundamentals/README.md) (published and QA accepted)
-- Y1-02 | [Computational Thinking](Computational-Thinking/README.md) (v1 published; v2 correction pending)
+- Y1-02 | [Computational Thinking](Computational-Thinking/README.md) (v2 published and QA accepted)
 - Y1-03 | Discrete Mathematics and Logic (planned)
 - Y1-04 | Computer Systems Fundamentals (planned)
 - Y1-05 | Information Systems and Business (planned)
