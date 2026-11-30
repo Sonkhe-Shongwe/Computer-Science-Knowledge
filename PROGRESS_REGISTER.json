@@ -164,8 +164,10 @@
           "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
           "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
         },
-        "visual_review_pending": true
-      }
+        "visual_review_pending": true,
+        "structural_validation": "passed"
+      },
+      "sha256_scope": "Historical local RC1 binaries; current published hashes in cloud_publication.sha256."
     },
     {
       "id": "Y3-02",
@@ -247,5 +249,6 @@
       "published": false,
       "owner_approved": false
     }
-  ]
+  ],
+  "status_scope": "Distinct reference families, not artifact versions. Published does not imply cloud visual review or owner approval."
 }
