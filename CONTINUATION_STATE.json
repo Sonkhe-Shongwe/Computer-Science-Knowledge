@@ -9,9 +9,10 @@
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
-    "P08": "pending"
+    "P08": "pending",
+    "P04.1": "Curriculum area-level audit, hardened continuity and workflow completed; portable asset rebuild passed. Asset publication and explicit owner benchmark approval pending."
   },
-  "next_action": "Owner reviews the redesigned Design Patterns RC1 PDF and confirms benchmark approval. Upload RC1 PPTX/PDF and design framework source when supported, verify files; then proceed to Y1-01 Programming Fundamentals. No bulk generation before approval.",
+  "next_action": "Owner merges Design-System and 03-Third-Year folders from CS-Knowledge-Production-Assets.zip into local repository, commits and pushes main; verify all asset paths and hashes against publication-manifest.json, then record explicit redesigned RC1 benchmark approval. Begin Y1-01 Programming Fundamentals only after both gates clear.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -67,5 +68,20 @@
       "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
     },
     "limitations": "Conceptual not formal UML; Liberation fallback; LibreOffice/Poppler renderer, not native Windows PowerPoint."
+  },
+  "production_readiness": {
+    "curriculum_area_mapping": "17/17 planned homes; not exhaustive CS2023/UNISA mapping",
+    "continuity_docs": "published; read-back pending",
+    "portable_rebuild": "passed 18/18 PDF pages pixel-identical at 72 dpi, exact extracted text parity, structural errors zero",
+    "archive": "CS-Knowledge-Production-Assets.zip",
+    "manifest": "Design-System/Quality-Assurance/publication-manifest.json",
+    "archive_sha256": "5c1a583bbcd755ffa10242b64880b3ae339db76d2e9ee13fd292170257dc3630",
+    "asset_publication_verified": false,
+    "benchmark_owner_approved": false,
+    "remaining": [
+      "owner-local asset upload and hash verification",
+      "explicit RC1 benchmark approval"
+    ],
+    "next_reference": "Y1-01"
   }
 }
