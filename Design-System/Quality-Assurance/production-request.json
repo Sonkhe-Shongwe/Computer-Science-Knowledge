@@ -1,7 +1,6 @@
 {
-  "id": "Y2-04",
-  "path": "02-Second-Year/Relational-Database-Design",
-  "stem": "Relational-Database-Design-v2",
-  "slides": 12,
-  "revision": "v2"
+  "id": "Y2-05",
+  "path": "02-Second-Year/SQL-and-Querying",
+  "stem": "SQL-and-Querying",
+  "slides": 13
 }
