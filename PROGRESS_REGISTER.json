@@ -143,10 +143,11 @@
     {
       "id": "Y1-07",
       "title": "Development Tools",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "01-First-Year/Development-Tools/"
     },
     {
       "id": "Y2-01",
