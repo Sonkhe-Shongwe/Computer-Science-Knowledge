@@ -16,3 +16,5 @@ Whitespace is intentional, not wasted space. Prioritise visual breathing room ov
 Technical correctness, adequate concept coverage, visual clarity, concise content, workplace/interview value. Inspect every render at normal viewing size; reject misleading diagrams, collisions, clipped text, missing essential content or unreadable output. Match PPTX/PDF page count and verify editable objects. Source research: Mayer multimedia learning principles; Microsoft PowerPoint accessibility guidance; IBM Carbon design system; C4 model diagram guidance; ByteByteGo engineering guides. These are inspirations rather than copied designs.
 
 RC2 is the owner-approved visual benchmark (D13). Flat shapes, clear connector labels, adaptable text block heights, and adequate footer/table clearance are expected. One or two detailed concepts per slide where appropriate; no universal hard count if a comparison or overview remains clear.
+
+Keep the top reference metadata on one line, safely above the header divider. Use a shortened topic label where needed; never let wrapping collide with the divider.
