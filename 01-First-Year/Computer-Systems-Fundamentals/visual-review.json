@@ -1,0 +1,46 @@
+{
+  "id": "Y1-04",
+  "publication_commit": "608f4fc7ae319b522b9cb67f36dbeebd6a8ed083",
+  "run_id": "46472852356",
+  "reviewed_pages": 12,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "14/14 matched",
+  "structural": "pass; 12 slides/pages, 381 native shapes",
+  "text_parity": "12/12 per-slide non-whitespace character multisets; not order-sensitive",
+  "example_tests": "Binary, encoding, floating-point, gate and CPU-time examples passed",
+  "spacing": "pass; all pages individually inspected; no visible clipping or unintended overlaps. Slide 6 note is close to the truth table but readable and separated from takeaway strip. Slide 8 final node extends marginally beyond standard right margin but remains safely inside canvas.",
+  "technical_caveats": [
+    "CPU diagrams are conceptual rather than complete datapaths; arrows indicate selected relationships, not every operand or control flow.",
+    "CPU-time formula assumes average CPI and constant clock; unsigned wrap example assumes 8-bit modular arithmetic.",
+    "Binary32 field illustration is schematic, not proportionate. RGB example assumes 8 bits per channel. Native Windows PowerPoint rendering untested."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Representative arithmetic and encoding verified; intentionally simplified processor and I/O models."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed Y1-04 topics included."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "All renders inspected; minor margin and table-note spacing refinements possible."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear hierarchy, diagrams and table labels."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Memory, overflow, encoding and performance decision cues."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14; not individually owner-approved"
+}
