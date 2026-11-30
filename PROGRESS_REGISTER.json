@@ -862,8 +862,29 @@
       "path": "03-Third-Year/Professional-Engineering-and-Ethics/",
       "framework": "1.0-rc2",
       "expected_slides": 15,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 header clearance failure diagnosed; V2 shortened label prepared",
+      "qa_accepted": false,
+      "revision": "v2",
+      "failed_attempt": {
+        "id": "Y3-11",
+        "revision": "v1",
+        "source_commit": "6c130676fc24313159ff14ff94b1e9eca99be17f",
+        "run_id": "46522575438",
+        "job_id": "142215007961",
+        "conclusion": "failure",
+        "stage": "Generate and validate active reference",
+        "error": "RuntimeError: Slide 1 metadata touches header divider: PRACTICE",
+        "diagnosis": "Topic label exceeded RC2 metadata width and wrapped; builder rejected text touching header divider.",
+        "observed": {
+          "pptx_slides": 15,
+          "native_shapes": 422,
+          "example_arithmetic": "passed",
+          "pdf_conversion": "passed",
+          "publication": "skipped"
+        },
+        "correction": "Shorten metadata to Y3-11 / ETHICS in build_v2.py; retain original source and all QA gates; no other content changes.",
+        "limitations": "Unpublished V1 temporary files not available for independent hash or visual checks; no acceptance credit."
+      }
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",

@@ -1,6 +1,6 @@
 # Y3-11 | Professional Engineering and Ethics
 
-Status: source prepared; cloud generation and QA pending. Approved RC2; D14 routine production; D15 freeze preserved.
+Status: V1 generation failed header clearance; V2 correction prepared. Approved RC2; D14 routine production; D15 freeze preserved.
 
 ## Coverage
 15 slides: responsibility (1), documentation (2), code review (3), communication and collaboration (4), estimation (5), risk (6), decision records (7), human-computer interaction (8), accessibility (9), intellectual property and licensing (10–11), sustainability (12), societal impact (13), ethical decisions (14), delivery checklist (15). Synthetic estimate and risk register; the three-point estimate arithmetic is asserted in CI. Accessibility and licensing content is introductory, not a conformance audit or legal advice. No licence is selected or changed for this repository.
@@ -16,3 +16,6 @@ Status: source prepared; cloud generation and QA pending. Approved RC2; D14 rout
 - Green Software Foundation principles: https://principles.green/
 
 Original examples and conceptual workflows. No legal, accessibility or sustainability certification. Native Windows rendering untested. [Source](build.py).
+
+## Failed V1 and recovery
+[Failure evidence](build-failure-v1.json); run 46522575438, job 142215007961. Generation and PDF conversion succeeded, but metadata PRACTICE touched the header divider. No binaries were published. [V2 source](build_v2.py) shortens the header to Y3-11 / ETHICS, preserving content and the mandatory validator. Original V1 source remains unchanged.

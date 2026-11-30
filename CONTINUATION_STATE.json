@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-10 accepted; Y3-11 source prepared",
+    "P07": "active: 27/28 accepted; Y3-11 V1 failed header clearance; V2 correction prepared",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -86,14 +86,35 @@
     "id": "Y3-11",
     "title": "Professional Engineering and Ethics",
     "path": "03-Third-Year/Professional-Engineering-and-Ethics/",
-    "source": "03-Third-Year/Professional-Engineering-and-Ethics/build.py",
+    "source": "03-Third-Year/Professional-Engineering-and-Ethics/build_v2.py",
     "expected_slides": 15,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Professional-Engineering-and-Ethics/build-evidence.json",
+    "status": "V1 failed header validation; V2 source prepared",
+    "evidence": "03-Third-Year/Professional-Engineering-and-Ethics/build-evidence-v2.json",
     "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "revision": "v2",
+    "failed_attempt": {
+      "id": "Y3-11",
+      "revision": "v1",
+      "source_commit": "6c130676fc24313159ff14ff94b1e9eca99be17f",
+      "run_id": "46522575438",
+      "job_id": "142215007961",
+      "conclusion": "failure",
+      "stage": "Generate and validate active reference",
+      "error": "RuntimeError: Slide 1 metadata touches header divider: PRACTICE",
+      "diagnosis": "Topic label exceeded RC2 metadata width and wrapped; builder rejected text touching header divider.",
+      "observed": {
+        "pptx_slides": 15,
+        "native_shapes": 422,
+        "example_arithmetic": "passed",
+        "pdf_conversion": "passed",
+        "publication": "skipped"
+      },
+      "correction": "Shorten metadata to Y3-11 / ETHICS in build_v2.py; retain original source and all QA gates; no other content changes.",
+      "limitations": "Unpublished V1 temporary files not available for independent hash or visual checks; no acceptance credit."
+    }
   },
-  "next_action": "Trigger Y3-11 Professional-Engineering-and-Ethics, 15 slides; verify run, 17 asset hashes and all 15 renders before acceptance. No concurrent main writes. P08 final acceptance pending.",
+  "next_action": "Trigger Y3-11 V2, 15 slides, stem Professional-Engineering-and-Ethics-v2; verify run, 17 asset hashes and all 15 renders before acceptance; P08 pending. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
