@@ -1,0 +1,63 @@
+{
+  "id": "Y3-10",
+  "framework": "1.0-rc2",
+  "source_commit": "925edab2cdf54ea43d793aa2fcd7763224ea22d2",
+  "run_id": "46520785796",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 17,
+    "pdf_pages": 17,
+    "native_shapes": 485,
+    "sha256": {
+      "pptx": "1332ee0a597adb7feb5631868f77ea4e93c92dcf1893f7a7d5d7277c1176fff6",
+      "pdf": "ed9134874dd041bcd6bd1d0f425ff0200b6f07585396b37634076bde72a8865d"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Displayed classification arithmetic: four assertions passed; path-cost example passed. No trained model or benchmark.\n/tmp/cs-reference-nz8xntak/Artificial-Intelligence-and-Machine-Learning.pptx 17 485",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "files_sha256": {
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Artificial-Intelligence-and-Machine-Learning.pptx": "1332ee0a597adb7feb5631868f77ea4e93c92dcf1893f7a7d5d7277c1176fff6",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Artificial-Intelligence-and-Machine-Learning.pdf": "ed9134874dd041bcd6bd1d0f425ff0200b6f07585396b37634076bde72a8865d",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-01.png": "9393b581efc268f8ed61e2b1c0936f25f2e53d274b3e26aa77ebd4e2f59b0676",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-02.png": "71001605ae29ee5a48dd1b6bd32548b5be25e703bf68bd79921dfcc62be19c9d",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-03.png": "8413d60d2b8d3daeeb4e148d6802cd85e7de6f3e7a975fd991a04d376c4f2814",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-04.png": "a32709ca05a95e6cb183d357bb1f900cf680b597932e062b39c1b4934071831c",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-05.png": "dbf81e80edf54de36cb9b9a98610b873dc0d99f4e471bda34de29012ae13581e",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-06.png": "dc34dfe4a80da6f59b12481f77b325254eb0a3151f36e5cbfaf9cc5ef40947a7",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-07.png": "791195d8b8f386cc1d007b9e645a4380ea6b407d467194c13712369dc5f7725d",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-08.png": "9209038bef0ad9558d3051b61fb10133e66852241194a71524655bbf13025dd5",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-09.png": "31acfe7e963250cc6f9611a1e283895833dd90dd825518959a007721b5c88959",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-10.png": "bc18029fa701569b15b9b6b5852a286f5fe5541da41b7541268bf585b01b097a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-11.png": "eaeabef815514d7ac6066ad4fe947d7ead7e6c0e63ccb988dabefe1543d79204",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-12.png": "228ca3257be10694cd211a7bb23fc7e7549daf306c332af65ceab4089ca8d15a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-13.png": "3e399eb5b43328ded3bbcdbdfe357626128ea4eee1d16c52dc80956f865d41e1",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-14.png": "d7d0183d21c35baa2ea400fa093ff8f27e1c60a22a6e7cf20dae6ab9a2c9881f",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-15.png": "ac64786908402d8b2243bc12b70356dcb1838cdd5096b20835c258a753779f2b",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-16.png": "3c6772ba622faaa2daf487835f376397609673901eae89f7eb23868819341a5c",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review/page-17.png": "4bb608ba6a5e0d65bb38ca732eb5a4ec4b8eb46308657247b3f74fd0d3cf41e4"
+  }
+}
