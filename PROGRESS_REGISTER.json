@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 5,
+  "published": 6,
   "owner_approved": 1,
   "references": [
     {
@@ -98,11 +98,21 @@
     {
       "id": "Y1-05",
       "title": "Information Systems and Business",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "01-First-Year/Information-Systems-and-Business/"
+      "path": "01-First-Year/Information-Systems-and-Business/",
+      "qa_accepted": true,
+      "slides": 10,
+      "framework": "1.0-rc2",
+      "publication_commit": "9cbeb59576b0cf96532cf86496d21999ec18ae72",
+      "run_id": "46473896118",
+      "evidence": "01-First-Year/Information-Systems-and-Business/visual-review.json",
+      "sha256": {
+        "pptx": "11d422281367abe78fc2248392166dd17f23832f3ece6faf9b7db56733ac36db",
+        "pdf": "022a2f1925bc672414d7eda0549c76437d35d98ff939f27a2142c913af06cdba"
+      }
     },
     {
       "id": "Y1-06",
@@ -328,5 +338,5 @@
     }
   ],
   "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
-  "qa_accepted": 5
+  "qa_accepted": 6
 }
