@@ -1,0 +1,35 @@
+name: Render cloud benchmark review
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/render-cloud-review.yml'
+permissions:
+  contents: write
+concurrency:
+  group: knowledge-benchmark-main
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Install PDF renderer
+        run: |
+          python3 -m venv "$RUNNER_TEMP/review-venv"
+          "$RUNNER_TEMP/review-venv/bin/python" -m pip install PyMuPDF==1.26.7
+      - name: Render exact published PDF pages
+        run: |
+          "$RUNNER_TEMP/review-venv/bin/python" Design-System/Quality-Assurance/render_cloud_review.py
+      - name: Publish review evidence only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- Design-System/Quality-Assurance/Cloud-Review
+          git commit -m 'Publish full-resolution benchmark QA renders'
+          git push origin HEAD:main
