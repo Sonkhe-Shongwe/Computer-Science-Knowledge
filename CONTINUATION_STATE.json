@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": "Computer-Science-Knowledge",
+  "phase": {
+    "P01": "foundation files prepared",
+    "P02": "proposed curriculum indexed",
+    "P03": "draft design standard",
+    "P04": "pilot pending",
+    "P05": "blocked pending pilot approval",
+    "P06": "blocked pending pilot approval",
+    "P07": "blocked pending pilot approval",
+    "P08": "pending"
+  },
+  "next_action": "Verify foundation commit, produce and render-check Design Patterns PPTX and PDF, then request owner review before bulk production.",
+  "pilot": {
+    "id": "Y3-01",
+    "path": "03-Third-Year/Design-Patterns/",
+    "owner_approved": false
+  },
+  "constraints": {
+    "cost_ZAR": 0,
+    "formats": [
+      "pptx",
+      "pdf"
+    ],
+    "slide_ceiling": 20,
+    "exceptions_require_approval": true
+  },
+  "verified_decks": 0,
+  "published_decks": 0,
+  "notes": "No academic deck claimed complete. Year mapping is provisional."
+}
