@@ -9,4 +9,4 @@
 - Y2-07 | [Software Engineering Foundations](Software-Engineering-Foundations/README.md) (published and QA accepted)
 - Y2-08 | [Computer Organisation and Operating Systems](Computer-Organisation-and-Operating-Systems/README.md) (v2 published and QA accepted)
 - Y2-09 | [Networking and Web Fundamentals](Networking-and-Web-Fundamentals/README.md) (published and QA accepted)
-- Y2-10 | Formal Logic and Theory of Computation (planned)
+- Y2-10 | [Formal Logic and Theory of Computation](Formal-Logic-and-Theory-of-Computation/README.md) (in production)
