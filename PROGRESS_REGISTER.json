@@ -144,7 +144,7 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "RC1 published and fully visually reviewed; spacing corrections required; RC2 source prepared, build pending",
+      "status": "RC2 published, structural and visual design review passed with documented refinements; owner approval pending",
       "local_verified": true,
       "published": true,
       "owner_approved": false,
@@ -173,8 +173,18 @@
       "rc2": {
         "source": "03-Third-Year/Design-Patterns/build_design_patterns_rc2.py",
         "expected_slides": 15,
-        "status": "source published; build unverified"
-      }
+        "status": "published; 15 pages visually reviewed; owner approval pending",
+        "slides": 15,
+        "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
+        "run_id": "46461929443",
+        "sha256": {
+          "pptx": "d56e9afaa7a61a3c44ec0225db8567c602746e8cb2b12ac5dc24398d7d7aa54e",
+          "pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
+        },
+        "review_evidence": "Design-System/Quality-Assurance/rc2-visual-review.json",
+        "owner_approved": false
+      },
+      "current_candidate": "1.0-rc2"
     },
     {
       "id": "Y3-02",
