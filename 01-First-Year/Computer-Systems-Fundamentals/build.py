@@ -93,7 +93,7 @@ line(s,5.91,3.75,5.91,4.54,"muted",True)
 block(s,8.15,2.34,4.52,"Control","Coordinates instruction execution.",size=18)
 block(s,8.15,3.56,4.52,"ALU","Performs arithmetic and logic.",size=18)
 block(s,8.15,4.78,4.52,"Registers","Small, fast CPU state and operands.","teal",18)
-cue(s,"The program counter (PC) tracks the instruction position; real CPUs are more complex.")
+cue(s,"The PC tracks the instruction address; real CPUs have more execution units.")
 
 s=page("Process and lifecycle","The instruction cycle","Fetch, decode and execute is a conceptual model of instruction processing.")
 for i,(a,b) in enumerate([("Fetch","Read instruction"),("Decode","Identify operation"),("Execute","Compute or access"),("Complete","Commit result")]):
@@ -101,7 +101,7 @@ for i,(a,b) in enumerate([("Fetch","Read instruction"),("Decode","Identify opera
     txt(s,x,2.30,2.75,.48,str(i+1).zfill(2),28,"blue",True)
     node(s,x,2.95,2.75,1.39,a,b,"teal" if i==3 else "blue")
     if i<3:line(s,x+2.75,3.64,x+3.12,3.64,"muted",True)
-block(s,M,4.81,5.75,"Example","ADD R1, R2: read operands, add, write result.",size=18)
+block(s,M,4.81,5.75,"Example","Conceptual ADD: read operands, add, write result.",size=18)
 block(s,6.89,4.81,5.78,"Reality","Pipelined CPUs overlap stages; branches change the instruction stream.","teal",18)
 cue(s,"The instruction set architecture defines visible operations; implementation can vary.")
 
@@ -136,7 +136,7 @@ s=page("Decision reference","Performance and energy","Measure the workload rathe
 table(s,["METRIC","WHAT IT MEASURES","WHY IT MATTERS"],[
 ("Latency","Time for one operation","Response time"),
 ("Throughput","Work completed per unit time","Batch or service capacity"),
-("CPU time","Instruction count x CPI / clock rate","Compute cost"),
+("CPU time","Instructions x cycles/instruction / Hz","Compute cost"),
 ("Energy","Average power x elapsed time","Battery life and operating cost")],
 [M,3.62,8.52],[2.86,4.70,4.15],step=.82,size=18)
 cue(s,"Clock speed alone is not performance; memory, I/O and parallelism can dominate.","Interview")
