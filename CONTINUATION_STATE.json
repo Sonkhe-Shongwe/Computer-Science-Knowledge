@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-03 QA accepted; Y2-04 next",
+    "P06": "active: Y2-01 through Y2-03 QA accepted; Y2-04 in production",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -86,9 +86,14 @@
     "id": "Y2-04",
     "title": "Relational Database Design",
     "path": "02-Second-Year/Relational-Database-Design/",
-    "status": "planned; next authorised reference"
+    "source": "02-Second-Year/Relational-Database-Design/build.py",
+    "expected_slides": 12,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "in production; source authored; cloud build pending",
+    "evidence": "02-Second-Year/Relational-Database-Design/build-evidence.json"
   },
-  "next_action": "Author Y2-04 source and coverage README under approved RC2, set exact register status 'in production', verify frozen tree, then trigger request; validate before moving Y2-05.",
+  "next_action": "Trigger Y2-04 production request if not already committed (stem Relational-Database-Design, 12 slides); verify run, frozen tree, 14 asset hashes and 12 renders before acceptance and Y2-05. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
