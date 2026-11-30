@@ -1,0 +1,55 @@
+{
+  "id": "Y2-03",
+  "framework": "1.0-rc2",
+  "source_commit": "ba4bf6f6928f4d5dcae248142a7bd8a1938e860d",
+  "run_id": "46491379653",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 437,
+    "sha256": {
+      "pptx": "b838a572b104879450c09a54779de0c8f1adbca3f008257a81e9e833b006276e",
+      "pdf": "4bdf07e8f8acd647ee1fa406f8ee99ac5d5f4c04467a6550564402b0ab434316"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Representative binary search, sorting, recursion, graph, greedy, DP and backtracking checks passed; 13 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "files_sha256": {
+    "02-Second-Year/Algorithms-and-Complexity/Algorithms-and-Complexity.pptx": "b838a572b104879450c09a54779de0c8f1adbca3f008257a81e9e833b006276e",
+    "02-Second-Year/Algorithms-and-Complexity/Algorithms-and-Complexity.pdf": "4bdf07e8f8acd647ee1fa406f8ee99ac5d5f4c04467a6550564402b0ab434316",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-01.png": "a64f7502443619e4707a48b10583e0a53ffffdb6938c37eb7254a6fdf34637b9",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-02.png": "2d673d81ce309430cd35d9b67df81f75743be9df8adb9d89fe4c67fa2a7e4924",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-03.png": "dcb8d53e4dd40470b0c18848f225d6e222b1e62b86d87cb28bc3de83aaf18054",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-04.png": "1f850c9083117c5b80236217e078a9631c85b9390aa548bca4dea4ed04c95592",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-05.png": "e520ddc945c0c90493ac4dbf70fc8b74e578195eeff50b23ef684417cc25127b",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-06.png": "2c865cadfe780c3367d77a14ad4415c970e962f08240ed0b1498d6a5a17434c3",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-07.png": "636112723f82a6fd711f5548b0a5656158879afbd054857e1a53ca1a819ddf98",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-08.png": "cd6273592c4d5f1efaf22410f1d40113f244eb8a8d87f619baf3eb73d423f27c",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-09.png": "cc52ed159ae1263020b6a54fa209c68d7e013490918ef8de7e91ca318b8a7c64",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-10.png": "129e5db49959abcc4c8c0dd3fee73ef3b6d15b085b3e62370e93faabe6356f0e",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-11.png": "eacebfc4e6b802d24be65d280ec1ba7a49fe5ae35fcce1412fdf076565b73e4b",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-12.png": "0843fa91f2a67405022e83fbc75d109a6fd6e86edadcd02882534f3f4394a208",
+    "02-Second-Year/Algorithms-and-Complexity/Review/page-13.png": "7b255d1086aa7614d22434a573f2f36248bd103efb8a72bd55a590f32e0e25aa"
+  }
+}
