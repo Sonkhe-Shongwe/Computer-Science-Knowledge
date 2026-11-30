@@ -1,6 +1,7 @@
 {
   "id": "Y3-02",
   "path": "03-Third-Year/Software-Architecture-and-System-Design",
-  "stem": "Software-Architecture-and-System-Design",
-  "slides": 15
+  "stem": "Software-Architecture-and-System-Design-v2",
+  "slides": 15,
+  "revision": "v2"
 }
