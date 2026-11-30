@@ -1,0 +1,47 @@
+{
+  "id": "Y1-02",
+  "framework": "1.0-rc2",
+  "source_commit": "af22aa71182a381c5025a30429fde683c7b39c7e",
+  "run_id": "46469294424",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 9,
+    "pdf_pages": 9,
+    "native_shapes": 254,
+    "sha256": {
+      "pptx": "00aa80bedc74be3e81240a5d7fec37bfd7165f8ec2c8a5ff7efa41c9891e8d0f",
+      "pdf": "dea622a7a4b1af3108f9688a87eeff4d41fcc57b5912d2c688569ad90c69846a"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Boundary and invariant example checks passed; 9 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "files_sha256": {
+    "01-First-Year/Computational-Thinking/Computational-Thinking-v2.pptx": "00aa80bedc74be3e81240a5d7fec37bfd7165f8ec2c8a5ff7efa41c9891e8d0f",
+    "01-First-Year/Computational-Thinking/Computational-Thinking-v2.pdf": "dea622a7a4b1af3108f9688a87eeff4d41fcc57b5912d2c688569ad90c69846a",
+    "01-First-Year/Computational-Thinking/Review-v2/page-01.png": "39267d5f250afefd12799c9380c381f88d8df4686be7b47a385d8c36fba3ac54",
+    "01-First-Year/Computational-Thinking/Review-v2/page-02.png": "d5c0b22ad18e51001fa5dce8215b475230199690736ff80d8138e61208ce2ce9",
+    "01-First-Year/Computational-Thinking/Review-v2/page-03.png": "ecff53a998d1bbdc0c71240273dba2f9e443cd9996697c49eac7b679c793bf7a",
+    "01-First-Year/Computational-Thinking/Review-v2/page-04.png": "7f4062c52ae7c497b265a47b51e3a624770663bc4e018dcbcaeee056ba402783",
+    "01-First-Year/Computational-Thinking/Review-v2/page-05.png": "d6efa0d9a9ba946a1a2fb961a9d1f37cbb4d028428150683affa6fc41abd0dda",
+    "01-First-Year/Computational-Thinking/Review-v2/page-06.png": "31cccc19edb2b21af67c889fc043ed7a85e4e221af3754ee63139fe63f7efb3d",
+    "01-First-Year/Computational-Thinking/Review-v2/page-07.png": "5cbef76c6e8b6311ab94f78d5fcd9819326ecc187f311e0b376a923120fe9a27",
+    "01-First-Year/Computational-Thinking/Review-v2/page-08.png": "298ae92460f9f93a15d206887f8ed6fa2497b21fbf841327ce28b98e0e21b224",
+    "01-First-Year/Computational-Thinking/Review-v2/page-09.png": "3a75c7537e81ec95c3ee93faf6ab36a27b3c940c04a8faaca1d996b1a7b006d1"
+  }
+}
