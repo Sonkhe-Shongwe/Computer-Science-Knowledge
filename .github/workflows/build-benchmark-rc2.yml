@@ -1,0 +1,37 @@
+name: Build benchmark RC2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-benchmark-rc2.yml'
+permissions:
+  contents: write
+concurrency:
+  group: knowledge-benchmark-main
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Install free build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-impress fonts-liberation python3-venv
+          python3 -m venv "$RUNNER_TEMP/cs-venv"
+          "$RUNNER_TEMP/cs-venv/bin/python" -m pip install -r Design-System/requirements.txt
+      - name: Build, validate and render RC2
+        run: |
+          "$RUNNER_TEMP/cs-venv/bin/python" Design-System/Quality-Assurance/build_rc2.py
+      - name: Publish versioned candidates and review evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- Design-System/Templates/CS-Design-System-Preview-RC2.pdf Design-System/Templates/CS-Design-System-Preview-RC2.pptx 03-Third-Year/Design-Patterns/Design-Patterns-RC2.pdf 03-Third-Year/Design-Patterns/Design-Patterns-RC2.pptx Design-System/Quality-Assurance/Cloud-Review-RC2 Design-System/Quality-Assurance/rc2-build.json
+          git commit -m 'Publish RC2 benchmark candidates and page review renders'
+          git push origin HEAD:main
