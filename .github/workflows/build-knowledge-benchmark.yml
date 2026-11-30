@@ -1,0 +1,40 @@
+name: Build knowledge benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-knowledge-benchmark.yml'
+permissions:
+  contents: write
+concurrency:
+  group: knowledge-benchmark-main
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out trusted main source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Install free build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-impress fonts-liberation python3-venv
+          python3 -m venv "$RUNNER_TEMP/cs-venv"
+          "$RUNNER_TEMP/cs-venv/bin/python" -m pip install -r Design-System/requirements.txt
+      - name: Generate and structurally validate benchmark candidates
+        run: |
+          "$RUNNER_TEMP/cs-venv/bin/python" Design-System/Generator/build_benchmark_ci.py --publish-candidates
+      - name: Publish only generated candidates and build evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- Design-System/Templates/CS-Design-System-Preview.pdf Design-System/Templates/CS-Design-System-Preview.pptx 03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf 03-Third-Year/Design-Patterns/Design-Patterns-RC1.pptx 03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png Design-System/Quality-Assurance/ci-benchmark-build.json
+          git diff --cached --stat
+          git commit -m 'Publish structurally validated RC1 benchmark rebuild candidates'
+          git push origin HEAD:main
