@@ -1,6 +1,7 @@
 {
   "id": "Y2-10",
   "path": "02-Second-Year/Formal-Logic-and-Theory-of-Computation",
-  "stem": "Formal-Logic-and-Theory-of-Computation",
-  "slides": 15
+  "stem": "Formal-Logic-and-Theory-of-Computation-v2",
+  "slides": 15,
+  "revision": "v2"
 }
