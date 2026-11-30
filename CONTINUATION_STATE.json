@@ -10,9 +10,9 @@
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending",
-    "P04.1": "Curriculum, documentation, workflow, portable rebuild and all seven required source paths verified; five binary assets and explicit benchmark approval pending"
+    "P04.1": "Source and continuation infrastructure verified; public GitHub Actions cloud rebuild configured, execution/publication/visual review and owner approval pending."
   },
-  "next_action": "Owner extracts CS-Knowledge-Remaining-Binaries.zip into local repository, commits and pushes main; verify five binary paths and SHA-256 against publication-manifest.json; record explicit redesigned RC1 benchmark approval. Then begin Y1-01. All seven required text source paths are already verified.",
+  "next_action": "Inspect Actions workflow Build knowledge benchmark and ci-benchmark-build.json on main. If no push-triggered run starts, owner manually runs workflow on main. If failed inspect logs, fix or retry safely. Verify five generated paths and cloud evidence hashes (do not overwrite original local hashes), review rendered candidates, obtain explicit RC1 benchmark approval, then begin Y1-01. Original binary ZIP remains fallback.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -81,13 +81,23 @@
     "asset_publication_verified": false,
     "benchmark_owner_approved": false,
     "remaining": [
-      "upload five original binary assets and verify their hashes",
+      "verify successful cloud build and published candidate hashes; review all rendered pages for cloud version",
       "explicit RC1 benchmark approval"
     ],
     "next_reference": "Y1-01",
     "source_publication_verified": true,
     "source_paths_verified": 7,
     "remaining_binary_archive": "CS-Knowledge-Remaining-Binaries.zip",
-    "remaining_binary_archive_sha256": "15537cc02911713868b2a6b643f77e75e7525c22277c7bb36270bc27c6b62825"
+    "remaining_binary_archive_sha256": "15537cc02911713868b2a6b643f77e75e7525c22277c7bb36270bc27c6b62825",
+    "cloud_build": {
+      "workflow": ".github/workflows/build-knowledge-benchmark.yml",
+      "builder": "Design-System/Generator/build_benchmark_ci.py",
+      "evidence": "Design-System/Quality-Assurance/ci-benchmark-build.json",
+      "repository_visibility_verified": "public",
+      "runner": "ubuntu-24.04",
+      "status": "workflow configured and committed; execution and publication not verified",
+      "first_workflow_commit": "05204476f6474291fd3dcf7ccf28cec402e007e4",
+      "owner_approval": false
+    }
   }
 }
