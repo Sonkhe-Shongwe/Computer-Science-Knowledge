@@ -1,0 +1,48 @@
+{
+  "id": "Y1-01",
+  "publication_commit": "bda81878581fd5df5521944d7122dd4f24d15649",
+  "run_id": "46464411790",
+  "reviewed_pages": 12,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "14/14 matched",
+  "structural": "pass; 12 slides and 12 PDF pages; 324 native editable shapes",
+  "text_parity": "12/12 non-whitespace character multisets; not order-sensitive",
+  "example_tests": "representative Python assertions passed",
+  "spacing": "pass; no visible clipping or crowded clusters; clear separation of code, diagrams and footer",
+  "coverage": "all Y1-01 planned topics represented; deeper compilation and systems topics deferred to their indexed families",
+  "technical_caveats": [
+    "Factorial example assumes non-negative integer, as specified in README; slide subtitle says non-negative n.",
+    "Python scope summary is introductory; C++ snippets not compiled.",
+    "Floating-point price examples are illustrative; slide 1 explicitly recommends exact decimal/fixed-point money."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Concepts and representative Python tests consistent; illustrative C++ uncompiled and factorial precondition only fully explicit in README."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All planned Y1-01 concepts mapped to pages."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 12 renders inspected; no visible unintended overlaps or clipping."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear code, comparison and diagram spacing; consistent typography."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical scenarios and answer cues across all pages."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "limitations": "Native Windows PowerPoint rendering untested; source links listed in topic README; no exhaustive language conformance verification."
+}
