@@ -27,18 +27,27 @@
     {
       "id": "Y1-02",
       "title": "Computational Thinking",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "01-First-Year/Computational-Thinking/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "revision": "v2",
       "v1": {
         "publication_commit": "6c3f2657fd447e281edc564c20a4406bd80ddb1d",
         "run_id": "46465389698",
         "visual_review": "01-First-Year/Computational-Thinking/visual-review.json",
         "status": "revision required"
+      },
+      "slides": 9,
+      "framework": "1.0-rc2",
+      "publication_commit": "eb575bb693b4ca1f233a1e684900f4cbb09517f4",
+      "run_id": "46469294424",
+      "evidence": "01-First-Year/Computational-Thinking/visual-review-v2.json",
+      "sha256": {
+        "pptx": "00aa80bedc74be3e81240a5d7fec37bfd7165f8ec2c8a5ff7efa41c9891e8d0f",
+        "pdf": "dea622a7a4b1af3108f9688a87eeff4d41fcc57b5912d2c688569ad90c69846a"
       }
     },
     {
@@ -289,5 +298,5 @@
     }
   ],
   "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
-  "qa_accepted": 2
+  "qa_accepted": 3
 }
