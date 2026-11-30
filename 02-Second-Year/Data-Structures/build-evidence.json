@@ -1,0 +1,53 @@
+{
+  "id": "Y2-02",
+  "framework": "1.0-rc2",
+  "source_commit": "0aae3d063aef30bbe48eddc220f335a270796150",
+  "run_id": "46482021338",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 395,
+    "sha256": {
+      "pptx": "4736c4003c0b32502662d20d2f6f170c250d32a80d500785d6d6eca7ab6da9d7",
+      "pdf": "d34d72e9b97d6be879f05029ff12094e6c3e3dd39dc16d744d3cbdde14b57aa4"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Representative array, stack, deque, hash, heap, tree, trie and graph checks passed; 12 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "02-Second-Year/Data-Structures/Data-Structures.pptx": "4736c4003c0b32502662d20d2f6f170c250d32a80d500785d6d6eca7ab6da9d7",
+    "02-Second-Year/Data-Structures/Data-Structures.pdf": "d34d72e9b97d6be879f05029ff12094e6c3e3dd39dc16d744d3cbdde14b57aa4",
+    "02-Second-Year/Data-Structures/Review/page-01.png": "55714c3723ee38f05484ce75ae3f1879790a5d0d766b063c22fe72057cc4a417",
+    "02-Second-Year/Data-Structures/Review/page-02.png": "c727c97b4c1bf04424d9bbeab3d493e976db765b50a3b08afb0d19862b7a0f84",
+    "02-Second-Year/Data-Structures/Review/page-03.png": "2b3fcbc54991159d4bc214ab1018f822d0a70c66c25d7c902c01122aebcaae7d",
+    "02-Second-Year/Data-Structures/Review/page-04.png": "82e2b706ad20030ac49fc8aef78efad78b22c8e8fbfa4edcfd833207ab3786ed",
+    "02-Second-Year/Data-Structures/Review/page-05.png": "fd84a7268fe8c58d6b1123d1a3be71e6a354d14cc7eb52f8c294684c381dd411",
+    "02-Second-Year/Data-Structures/Review/page-06.png": "e240a033192b6244e740aa9acb92b45618f66966a017355c41067b7582ad2c8d",
+    "02-Second-Year/Data-Structures/Review/page-07.png": "752d9c6720c358820bf26d6bc4651b21929ae4342a84cfb9b263927f62d1d419",
+    "02-Second-Year/Data-Structures/Review/page-08.png": "1cca4fb87b8224dc6734a165eac0223bfd68283a1ce6f5b4adac1bdf692fd7b8",
+    "02-Second-Year/Data-Structures/Review/page-09.png": "84d8b513932b666924e75efde6554caf84d70fa3733763388074bd2d2d076029",
+    "02-Second-Year/Data-Structures/Review/page-10.png": "508dc704ecb8e4eb25ca5b67d33239ff73cba5bfc9d2c7a8dd47c3cd0eb81586",
+    "02-Second-Year/Data-Structures/Review/page-11.png": "b8fd3281758ebaeeb6da63686932fa134c732b710a15a5747903987cb9acf8e1",
+    "02-Second-Year/Data-Structures/Review/page-12.png": "9a7d56aaa355846f84a918c9e160d0641a8388677269d2994a3645c318e216e1"
+  }
+}
