@@ -12,7 +12,7 @@
     "P08": "pending",
     "P04.1": "Cloud generation and binary publication proven; first run failed only at non-fast-forward push; second run successful. Cloud visual review and owner benchmark approval pending."
   },
-  "next_action": "Review cloud PDF renders and record explicit owner benchmark approval. Then begin Y1-01. Do not write to main while a publishing workflow is running; preserve safe non-force publication.",
+  "next_action": "Visually review the published cloud preview and RC1 benchmark PDFs, record evidence and obtain explicit owner benchmark approval. Once the gate clears, extend the proven cloud workflow for Y1-01 Programming Fundamentals and proceed. Do not write to main during publication. No manual upload required for the published benchmark.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -24,7 +24,8 @@
     "sha256": {
       "pptx": "23dacada1ca916793d4a103330f6f5776a283161e76649d549c05c4ae51fc506",
       "pdf": "3a4d8cdeafc7490cc2befaa5c825cc09930d7519b1f9fdc615ef0d28c045f5e3"
-    }
+    },
+    "evidence_scope": "Historical 11-slide original prototype, not current RC1 benchmark."
   },
   "constraints": {
     "cost_ZAR": 0,
@@ -51,7 +52,8 @@
     "source_package_sha256": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
     "font_fallback": "Liberation Sans and Liberation Mono; IBM Plex unavailable",
     "limitations": "LibreOffice/Poppler tested, not Windows PowerPoint; visual QA remains manual; specialist diagram/chart components pending.",
-    "source_files_published": true
+    "source_files_published": true,
+    "visual_review_scope": "Historical local preview; cloud preview visual review pending."
   },
   "pilot_rc1": {
     "id": "Y3-01",
@@ -73,11 +75,13 @@
     "cloud_sha256": {
       "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
       "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
-    }
+    },
+    "visual_review_scope": "Historical local 12-slide RC1 render; cloud benchmark visual review pending.",
+    "sha256_scope": "Historical local RC1; cloud_sha256 holds live published hashes."
   },
   "production_readiness": {
     "curriculum_area_mapping": "17/17 planned homes; not exhaustive CS2023/UNISA mapping",
-    "continuity_docs": "published and read-back verified; register and state cross-checked",
+    "continuity_docs": "Reusable prompt and governing documents synchronised; current and historical publication evidence distinguished.",
     "portable_rebuild": "passed 18/18 PDF pages pixel-identical at 72 dpi, exact extracted text parity, structural errors zero",
     "archive": "CS-Knowledge-Production-Assets.zip",
     "manifest": "Design-System/Quality-Assurance/publication-manifest.json",
@@ -107,7 +111,9 @@
         "run_id": "46456865744",
         "cause": "non-fast-forward push due to concurrent main writes; generation and validation succeeded"
       },
-      "visual_review_pending": true
-    }
+      "visual_review_pending": true,
+      "scope": "Proven benchmark workflow only; future reference automation must be extended and verified."
+    },
+    "continuation_protocol": "Canonical reusable prompt in START_HERE.md; governing authority AGENTS.md, DECISIONS.md; acceptance DOCUMENTATION_STANDARD.md, PRODUCTION_WORKFLOW.md and Design-System/DESIGN_STANDARD.md; status CONTINUATION_STATE.json and PROGRESS_REGISTER.json."
   }
 }
