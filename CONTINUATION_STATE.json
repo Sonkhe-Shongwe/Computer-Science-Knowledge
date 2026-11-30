@@ -6,13 +6,13 @@
     "P02": "28 proposed reference families published and read-back verified",
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
-    "P05": "active: Y1-01 QA accepted; Y1-02 source authored",
+    "P05": "active: Y1-01 accepted; Y1-02 v1 published, visual correction required",
     "P06": "planned after P05",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Verify Y1-02 cloud build, all published hashes, full-page visual QA and technical coverage. Correct issues and record QA acceptance under D14; then advance to Y1-03 without routine owner approval. Avoid concurrent main writes.",
+  "next_action": "Verify Y1-02 v2 workflow and published hashes, inspect all nine full-page renders and confirm header clearance and corrected loop/contract content. Record QA acceptance under D14 before advancing to Y1-03. Preserve v1 and avoid concurrent main writes.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -38,7 +38,7 @@
     "visual_spacing": "Mandatory comfortable spacing, intentional whitespace, no crowded content clusters; assess at normal viewing size under Design-System/DESIGN_STANDARD.md."
   },
   "verified_decks": 2,
-  "published_decks": 2,
+  "published_decks": 3,
   "notes": "One distinct reference published as a structurally validated cloud candidate. Original local binary hashes remain historical. No manual upload required. Avoid concurrent main writes during publishing; future production workflow should guard against non-fast-forward conflicts without force push.",
   "design_system": {
     "version": "1.0-rc1",
@@ -149,12 +149,14 @@
     "id": "Y1-02",
     "title": "Computational Thinking",
     "path": "01-First-Year/Computational-Thinking/",
-    "source": "01-First-Year/Computational-Thinking/build.py",
+    "source": "01-First-Year/Computational-Thinking/build_v2.py",
     "expected_slides": 9,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "source authored; cloud build pending",
-    "evidence": "01-First-Year/Computational-Thinking/build-evidence.json"
+    "status": "v1 inspected and 11/11 hashes verified; v2 correction source ready; cloud build unverified",
+    "evidence": "01-First-Year/Computational-Thinking/build-evidence-v2.json",
+    "revision": "v2",
+    "v1_visual_review": "01-First-Year/Computational-Thinking/visual-review.json"
   },
   "production_authority": {
     "decision": "D14",
