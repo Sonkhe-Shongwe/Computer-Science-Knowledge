@@ -1,0 +1,53 @@
+{
+  "id": "Y2-04",
+  "framework": "1.0-rc2",
+  "source_commit": "eca3ecdd8c2f9bf3f073f7f8587cf82107427e1f",
+  "run_id": "46493459232",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 376,
+    "sha256": {
+      "pptx": "0202dd2c68fead0015b2312e705957d042a1b0a7339332b12b09bc33416f91ad",
+      "pdf": "8976cb67f5de29b4a98755d8b25ddba8217c83934db7a730d57a5bf458150ef8"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "SQLite key, foreign key, domain and join reconstruction checks passed; 12 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "02-Second-Year/Relational-Database-Design/Relational-Database-Design-v2.pptx": "0202dd2c68fead0015b2312e705957d042a1b0a7339332b12b09bc33416f91ad",
+    "02-Second-Year/Relational-Database-Design/Relational-Database-Design-v2.pdf": "8976cb67f5de29b4a98755d8b25ddba8217c83934db7a730d57a5bf458150ef8",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-01.png": "c1d812f1c6c882e87de25b44e0483a924e49f4d1b5808b974a334c0a63805132",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-02.png": "7d8d14708b61e35d7795f948a033efc6a79fc87b40c44e7dfbe19e546be88ceb",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-03.png": "62f848654e0d59faa8068dd1991c63185f71849e4d1a13c15639f8ec3bef78d2",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-04.png": "a788244d4d5147735d402428a60f981efd811da02f4390bc7c63923f08c2188d",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-05.png": "4d8d0a135bfa72fc9cd5f6bc4bb070f444837fda7892062f9128aba5a82af31e",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-06.png": "16ae4372a6fc7ab639ecba72d4a703a6d36b6f82c36643a50e4f44bce308847c",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-07.png": "5500c858a0671397f302787f0c6c2500538b46d85f9fc680910f5ca4881704b8",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-08.png": "b077511a0b65000581d16d9870f197f172d698987bf4745619fa38901472aca6",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-09.png": "0645894ab4bce7bae8f7b2202d7088c381e179d95fa12bd7cc8ea8961b84be71",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-10.png": "49d99dcf194ba35950bf2ccd561f02db87091b49fdb1c5c159794dfcf47eb835",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-11.png": "d2465b8a5b146ad62b4975b2487d3373513ff6ae4267637ce82068118068c8c6",
+    "02-Second-Year/Relational-Database-Design/Review-v2/page-12.png": "9de457a5a1b2aaa2fcd6eff092a21dd2a33b8e4f021ade3c51c1fc71367ceba0"
+  }
+}
