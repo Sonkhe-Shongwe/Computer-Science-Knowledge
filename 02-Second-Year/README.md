@@ -7,6 +7,6 @@
 - Y2-05 | [SQL and Querying](SQL-and-Querying/README.md) (published and QA accepted)
 - Y2-06 | [Systems Analysis and Design](Systems-Analysis-and-Design/README.md) (v3 published and QA accepted)
 - Y2-07 | [Software Engineering Foundations](Software-Engineering-Foundations/README.md) (published and QA accepted)
-- Y2-08 | [Computer Organisation and Operating Systems](Computer-Organisation-and-Operating-Systems/README.md) (in production)
+- Y2-08 | [Computer Organisation and Operating Systems](Computer-Organisation-and-Operating-Systems/README.md) (v1 published; v2 in production; QA pending)
 - Y2-09 | Networking and Web Fundamentals (planned)
 - Y2-10 | Formal Logic and Theory of Computation (planned)

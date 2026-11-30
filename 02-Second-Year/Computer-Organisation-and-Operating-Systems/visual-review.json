@@ -1,0 +1,63 @@
+{
+  "id": "Y2-08",
+  "revision": "v1",
+  "publication_commit": "ea28acc10a5c263cffb9539b8a90bfe2084b4ad7",
+  "source_commit": "62a0a38a94fd7875bc8a9d1f481914bea402fc20",
+  "run_id": "46499997756",
+  "reviewed_pages": 15,
+  "inspection_method": "All 15 individual full-page renders directly inspected.",
+  "readback_sha256": "17/17 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 439,
+    "sha256": {
+      "pptx": "67ab13dd05f4f5a6b4b08b975662d14ef1eee087a49d5b88ae11bb3e2089c84b",
+      "pdf": "7cf6928bd1f23b8ab3fe7a6d8da398a179b4491209522b3bbea3a2dda949626b"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "15/15 character multisets, order-independent",
+  "example_tests": "Native x86-64 assembly, round robin, paging arithmetic, file API and mutex assertions passed; 15 slides",
+  "findings": [
+    "Slide 5 process-state diagram ends at x=7.14 inches, leaving 0.16 inches to side column; widen gutter to 0.45 inches while preserving all state transitions.",
+    "Slide 12 illustrative counter assumes initialised count and imported threading; make snippet self-contained and clarify condition-variable predicate rechecking.",
+    "Slide 2 clarify register-indirect terminology and add RIP-relative example.",
+    "Remaining slides readable; round robin timings, paging calculation and resource-allocation graph checked."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Correct core models and calculations; improve addressing and mutex example precision."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed areas represented."
+    },
+    "visual": {
+      "score": 18,
+      "max": 20,
+      "reason": "Slide 5 narrow diagram-to-text gutter needs correction."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Text legible without visible clipping."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Native assembly and practical OS mechanisms and trade-offs."
+    }
+  },
+  "total": 96,
+  "status": "revision required",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Native assembly is Linux x86-64 System V; other ABI/runtime combinations not tested. Representative tests do not prove scheduling or thread-safety guarantees."
+  ]
+}

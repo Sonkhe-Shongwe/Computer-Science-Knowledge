@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 15,
+  "published": 16,
   "owner_approved": 1,
   "references": [
     {
@@ -402,13 +402,26 @@
       "title": "Computer Organisation and Operating Systems",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Computer-Organisation-and-Operating-Systems/",
       "qa_accepted": false,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 15
+      "production_detail": "V1 published and verified; V2 corrects process-state gutter, addressing modes and mutex snippet",
+      "expected_slides": 15,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "ea28acc10a5c263cffb9539b8a90bfe2084b4ad7",
+        "run_id": "46499997756",
+        "slides": 15,
+        "sha256": {
+          "pptx": "67ab13dd05f4f5a6b4b08b975662d14ef1eee087a49d5b88ae11bb3e2089c84b",
+          "pdf": "7cf6928bd1f23b8ab3fe7a6d8da398a179b4491209522b3bbea3a2dda949626b"
+        },
+        "visual_review": "02-Second-Year/Computer-Organisation-and-Operating-Systems/visual-review.json",
+        "status": "revision required"
+      },
+      "evidence": "02-Second-Year/Computer-Organisation-and-Operating-Systems/visual-review.json"
     },
     {
       "id": "Y2-09",
