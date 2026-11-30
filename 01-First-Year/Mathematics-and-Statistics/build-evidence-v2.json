@@ -1,0 +1,55 @@
+{
+  "id": "Y1-06",
+  "framework": "1.0-rc2",
+  "source_commit": "c644aca52a3d351b0addfe1e23e18882f4dd8cca",
+  "run_id": "46476092114",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 420,
+    "sha256": {
+      "pptx": "561bbfe633f2ca93c92624ca5977f1f48a8bf123d38bcd2945491ece3c9afd17",
+      "pdf": "9b2a2be8cd0cd4d281f1008e4893be4f2e830cdab94931823a06a6df8a803ae3"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Representative linear algebra, optimisation and statistics checks passed; 13 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "files_sha256": {
+    "01-First-Year/Mathematics-and-Statistics/Mathematics-and-Statistics-v2.pptx": "561bbfe633f2ca93c92624ca5977f1f48a8bf123d38bcd2945491ece3c9afd17",
+    "01-First-Year/Mathematics-and-Statistics/Mathematics-and-Statistics-v2.pdf": "9b2a2be8cd0cd4d281f1008e4893be4f2e830cdab94931823a06a6df8a803ae3",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-01.png": "730d1b02bcff4b1fa4b61473627119439a1760f8da3a90c821410bcffd933d73",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-02.png": "4fc2e3187be9359ac8afd0404eac0f1b6010203a38fbfa409b258717b1cd890a",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-03.png": "c62d46137bec7bb91814c1bef7a7d19d56f91c7007e5c3314bd2867ee68bae47",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-04.png": "1992bb719ef3d27e56b0ea2cccbc257e2da93e242f7fed5643558ee0296824b3",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-05.png": "10fb90f06df9a22207de55e05ea9bf15c403cfc6ac96868a978443b5c9d0a9b1",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-06.png": "32b858945abdc2a2a5e66f332c8ef5dae11e95315dd10a2fc0c6cc9723c01091",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-07.png": "2415949b28029b12928abc8aa36bced43e89c8a93fa377ac2d3a99af6e9f5fe5",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-08.png": "b11afe35380210b6b78421180df9dfaabf433d7a1352ee418d14029d89f53287",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-09.png": "7a29513ca333e5166f529c62fb40241bf1fd735128608094b4d119a9488607fe",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-10.png": "f729803c3df1729b1b310830f44f936bd4964e44428ca74df8b521fc15e2ac22",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-11.png": "8951ff6eef639559c134d0d02201f6ebcdf4f6d53a3cfadfff82a4d3dd4b23d3",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-12.png": "59fe42cfb38bf13dc0d3d96a83a3d5b97136b0e5ded24b1ddc7d5c5ad0f2a444",
+    "01-First-Year/Mathematics-and-Statistics/Review-v2/page-13.png": "3e8f4517926035928496afe76ff1df056a1c6fd88d39ab2b6f817f6f9a9462c0"
+  }
+}
