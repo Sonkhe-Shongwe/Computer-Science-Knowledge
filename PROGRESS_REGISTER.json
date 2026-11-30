@@ -98,10 +98,11 @@
     {
       "id": "Y1-05",
       "title": "Information Systems and Business",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "01-First-Year/Information-Systems-and-Business/"
     },
     {
       "id": "Y1-06",
