@@ -4,15 +4,15 @@
   "phase": {
     "P01": "published and read-back verified",
     "P02": "28 proposed reference families published and read-back verified",
-    "P03": "RC1 source and cloud preview binaries published and hash verified; cloud visual review and owner approval pending",
-    "P04": "RC1 benchmark cloud rebuild published and independently hash verified; cloud visual review and owner approval pending",
+    "P03": "RC1 preview published and fully visually reviewed; corrections required; RC2 source prepared",
+    "P04": "RC1 benchmark published and all 12 pages reviewed; D12 visual acceptance failed; RC2 correction source prepared",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending",
-    "P04.1": "Cloud generation and binary publication proven; first run failed only at non-fast-forward push; second run successful. Cloud visual review and owner benchmark approval pending."
+    "P04.1": "Cloud publishing and full-page rendering proven; RC2 build/visual review and explicit approval pending"
   },
-  "next_action": "Verify full-page cloud review workflow and its render manifest. Inspect each of the 18 individual PNG pages, check spacing and legibility at normal size, record visual QA findings and fix failures before requesting explicit RC1 approval. No manual upload required if the cloud review route succeeds.",
+  "next_action": "Inspect RC2 workflow execution and evidence. Verify candidate binaries and all 21 full-page renders against the build manifest; inspect normal-size images for spacing and accuracy; record and correct residual failures. Obtain explicit owner approval of the corrected benchmark before Y1-01. Preserve RC1. Avoid main writes while publishing workflow runs.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -90,8 +90,8 @@
     "asset_publication_verified": true,
     "benchmark_owner_approved": false,
     "remaining": [
-      "retrieve exact published PDFs and visually review all 18 pages at normal viewing size",
-      "explicit RC1 benchmark approval"
+      "verify RC2 cloud build, hashes and all 21 full-page renders; correct residual visual failures",
+      "explicit approval of corrected benchmark"
     ],
     "next_reference": "Y1-01",
     "source_publication_verified": true,
@@ -112,18 +112,28 @@
         "run_id": "46456865744",
         "cause": "non-fast-forward push due to concurrent main writes; generation and validation succeeded"
       },
-      "visual_review_pending": true,
+      "visual_review_pending": false,
       "scope": "Proven benchmark workflow only; future reference automation must be extended and verified.",
       "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json",
-      "visual_review_progress": "12/12 pilot overview thumbnails inspected; 0/18 full-size cloud PDF pages inspected. Full visual QA pending.",
+      "visual_review_progress": "18/18 full-page images inspected; revision required under D12",
       "full_resolution_review_route": {
         "script": "Design-System/Quality-Assurance/render_cloud_review.py",
         "workflow": ".github/workflows/render-cloud-review.yml",
         "manifest": "Design-System/Quality-Assurance/Cloud-Review/render-manifest.json",
-        "status": "render script published; workflow publication/execution not yet verified"
+        "status": "succeeded; 18/18 full-page images inspected"
       }
     },
     "continuation_protocol": "Canonical reusable prompt in START_HERE.md; governing authority AGENTS.md, DECISIONS.md; acceptance DOCUMENTATION_STANDARD.md, PRODUCTION_WORKFLOW.md and Design-System/DESIGN_STANDARD.md; status CONTINUATION_STATE.json and PROGRESS_REGISTER.json.",
-    "spacing_gate": "Owner preference recorded in D12 and enforced by documentation and visual QA procedure; implementation compliance must be verified per rendered slide."
+    "spacing_gate": "Owner preference recorded in D12 and enforced by documentation and visual QA procedure; implementation compliance must be verified per rendered slide.",
+    "rc2": {
+      "version": "1.0-rc2",
+      "workflow": ".github/workflows/build-benchmark-rc2.yml",
+      "builder": "Design-System/Quality-Assurance/build_rc2.py",
+      "evidence": "Design-System/Quality-Assurance/rc2-build.json",
+      "expected_preview_pages": 6,
+      "expected_pilot_pages": 15,
+      "status": "corrected source published; cloud workflow execution unverified",
+      "owner_approved": false
+    }
   }
 }
