@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 8,
+  "published": 9,
   "owner_approved": 1,
   "references": [
     {
@@ -164,9 +164,16 @@
       "title": "Object-Oriented Programming",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "02-Second-Year/Object-Oriented-Programming/"
+      "path": "02-Second-Year/Object-Oriented-Programming/",
+      "qa_accepted": false,
+      "publication_commit": "0f21192213d469ef2bea835b175355fa1397a52f",
+      "run_id": "46478898605",
+      "slides": 11,
+      "framework": "1.0-rc2",
+      "build_evidence": "02-Second-Year/Object-Oriented-Programming/build-evidence.json",
+      "publication_verification": "Build succeeded; listed assets present; independent SHA-256 and full visual review pending"
     },
     {
       "id": "Y2-02",
@@ -243,32 +250,19 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "RC2 approved by owner; published and visually reviewed",
+      "status": "QA accepted; RC2 explicitly owner-approved",
       "local_verified": true,
       "published": true,
       "owner_approved": true,
-      "version": "1.0-rc1",
-      "slides": 12,
+      "version": "1.0-rc2",
+      "slides": 15,
       "coverage": "23 GoF patterns",
       "path": "03-Third-Year/Design-Patterns/",
       "sha256": {
-        "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
-        "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
+        "pptx": "d56e9afaa7a61a3c44ec0225db8567c602746e8cb2b12ac5dc24398d7d7aa54e",
+        "pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
       },
-      "evidence": "portable rebuild: 12/12 pixel-identical pages at 72 dpi, text parity, structural validation passed; original visual review recorded in topic README",
-      "cloud_publication": {
-        "run_id": "46457096697",
-        "commit": "b4d8edf5027a950e1f51d83bac4c3c7b36662660",
-        "sha256": {
-          "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
-          "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
-        },
-        "visual_review_pending": false,
-        "structural_validation": "passed",
-        "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json",
-        "visual_review_result": "revision required"
-      },
-      "sha256_scope": "Historical local RC1 binaries; current published hashes in cloud_publication.sha256.",
+      "evidence": "Design-System/Quality-Assurance/rc2-visual-review.json",
       "rc2": {
         "source": "03-Third-Year/Design-Patterns/build_design_patterns_rc2.py",
         "expected_slides": 15,
@@ -284,7 +278,33 @@
         "owner_approved": true
       },
       "current_candidate": "1.0-rc2",
-      "qa_accepted": true
+      "qa_accepted": true,
+      "historical_rc1": {
+        "version": "1.0-rc1",
+        "slides": 12,
+        "sha256": {
+          "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
+          "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
+        },
+        "evidence": "portable rebuild: 12/12 pixel-identical pages at 72 dpi, text parity, structural validation passed; original visual review recorded in topic README",
+        "sha256_scope": "Original local RC1; cloud RC1 hashes in cloud_publication",
+        "cloud_publication": {
+          "run_id": "46457096697",
+          "commit": "b4d8edf5027a950e1f51d83bac4c3c7b36662660",
+          "sha256": {
+            "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
+            "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+          },
+          "visual_review_pending": false,
+          "structural_validation": "passed",
+          "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json",
+          "visual_review_result": "revision required"
+        }
+      },
+      "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
+      "run_id": "46461929443",
+      "framework": "1.0-rc2",
+      "local_verified_scope": "Historical RC1 local verification; current RC2 independently cloud hash verified"
     },
     {
       "id": "Y3-02",
@@ -367,6 +387,20 @@
       "owner_approved": false
     }
   ],
-  "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
-  "qa_accepted": 8
+  "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
+  "qa_accepted": 8,
+  "accepted_slides": 93,
+  "locked_years": [
+    {
+      "decision": "D15",
+      "path": "01-First-Year/",
+      "status": "frozen",
+      "baseline_commit": "0f21192213d469ef2bea835b175355fa1397a52f",
+      "git_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+      "files": 169,
+      "reference_families": 7,
+      "accepted_slides": 78,
+      "unlock": "Explicit owner authorisation required; no edits, additions, regeneration, renaming or deletion under the frozen path."
+    }
+  ]
 }

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "project": "Computer-Science-Knowledge",
+  "phase": {
+    "P01": "published and read-back verified",
+    "P02": "28 proposed reference families published and read-back verified",
+    "P03": "RC2 framework verified and approved",
+    "P04": "RC2 benchmark verified and explicitly approved",
+    "P05": "complete: all seven first-year references published and QA accepted",
+    "P06": "active: Y2-01 source authored; first year complete",
+    "P07": "planned after P06",
+    "P08": "pending",
+    "P04.1": "complete; owner approval D13"
+  },
+  "next_action": "Verify Y2-01 workflow, compiled C++ tests, all published hashes and 11 full-page renders. Correct defects and record technical acceptance under D14, then advance to Y2-02 Data Structures. Preserve original outputs and avoid concurrent main writes.",
+  "pilot": {
+    "id": "Y3-01",
+    "path": "03-Third-Year/Design-Patterns/",
+    "owner_approved": false,
+    "slides": 11,
+    "classic_patterns": 23,
+    "local_verified": true,
+    "binary_published": false,
+    "sha256": {
+      "pptx": "23dacada1ca916793d4a103330f6f5776a283161e76649d549c05c4ae51fc506",
+      "pdf": "3a4d8cdeafc7490cc2befaa5c825cc09930d7519b1f9fdc615ef0d28c045f5e3"
+    },
+    "evidence_scope": "Historical 11-slide original prototype, not current RC1 benchmark."
+  },
+  "constraints": {
+    "cost_ZAR": 0,
+    "formats": [
+      "pptx",
+      "pdf"
+    ],
+    "slide_ceiling": 20,
+    "exceptions_require_approval": true,
+    "visual_spacing": "Mandatory comfortable spacing, intentional whitespace, no crowded content clusters; assess at normal viewing size under Design-System/DESIGN_STANDARD.md."
+  },
+  "verified_decks": 8,
+  "published_decks": 8,
+  "notes": "One distinct reference published as a structurally validated cloud candidate. Original local binary hashes remain historical. No manual upload required. Avoid concurrent main writes during publishing; future production workflow should guard against non-fast-forward conflicts without force push.",
+  "design_system": {
+    "version": "1.0-rc1",
+    "layouts_tested": 6,
+    "native_editable_objects": 213,
+    "structural_validation": "passed",
+    "visual_review": "all six rendered pages inspected",
+    "specification_published": true,
+    "source_package_published": false,
+    "preview_binaries_published": true,
+    "owner_approved": false,
+    "source_package_sha256": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
+    "font_fallback": "Liberation Sans and Liberation Mono; IBM Plex unavailable",
+    "limitations": "LibreOffice/Poppler tested, not Windows PowerPoint; visual QA remains manual; specialist diagram/chart components pending.",
+    "source_files_published": true,
+    "visual_review_scope": "Historical local preview; cloud preview visual review pending."
+  },
+  "pilot_rc1": {
+    "id": "Y3-01",
+    "path": "03-Third-Year/Design-Patterns/",
+    "version": "1.0-rc1",
+    "slides": 12,
+    "classic_patterns": 23,
+    "native_editable_objects": 535,
+    "structural_errors": 0,
+    "visual_review": "All 12 final pages inspected in rendered montage; label corrections made",
+    "owner_approved": false,
+    "binary_published": true,
+    "sha256": {
+      "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
+      "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
+    },
+    "limitations": "Conceptual not formal UML; Liberation fallback; LibreOffice/Poppler renderer, not native Windows PowerPoint.",
+    "build_source_published": true,
+    "cloud_sha256": {
+      "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
+      "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+    },
+    "visual_review_scope": "Historical local 12-slide RC1 render; cloud benchmark visual review pending.",
+    "sha256_scope": "Historical local RC1; cloud_sha256 holds live published hashes."
+  },
+  "production_readiness": {
+    "curriculum_area_mapping": "17/17 planned homes; not exhaustive CS2023/UNISA mapping",
+    "continuity_docs": "Reusable prompt and governing documents synchronised; current and historical publication evidence distinguished.",
+    "portable_rebuild": "passed 18/18 PDF pages pixel-identical at 72 dpi, exact extracted text parity, structural errors zero",
+    "archive": "CS-Knowledge-Production-Assets.zip",
+    "manifest": "Design-System/Quality-Assurance/publication-manifest.json",
+    "archive_sha256": "5c1a583bbcd755ffa10242b64880b3ae339db76d2e9ee13fd292170257dc3630",
+    "asset_publication_verified": true,
+    "benchmark_owner_approved": true,
+    "remaining": [],
+    "next_reference": "Y1-01",
+    "source_publication_verified": true,
+    "source_paths_verified": 7,
+    "remaining_binary_archive": "CS-Knowledge-Remaining-Binaries.zip",
+    "remaining_binary_archive_sha256": "15537cc02911713868b2a6b643f77e75e7525c22277c7bb36270bc27c6b62825",
+    "cloud_build": {
+      "workflow": ".github/workflows/build-knowledge-benchmark.yml",
+      "builder": "Design-System/Generator/build_benchmark_ci.py",
+      "evidence": "Design-System/Quality-Assurance/ci-benchmark-build.json",
+      "repository_visibility_verified": "public",
+      "runner": "ubuntu-24.04",
+      "status": "run 46457096697 succeeded; five files SHA-256 verified on main",
+      "first_workflow_commit": "05204476f6474291fd3dcf7ccf28cec402e007e4",
+      "owner_approval": false,
+      "publication_commit": "b4d8edf5027a950e1f51d83bac4c3c7b36662660",
+      "first_failure": {
+        "run_id": "46456865744",
+        "cause": "non-fast-forward push due to concurrent main writes; generation and validation succeeded"
+      },
+      "visual_review_pending": false,
+      "scope": "Proven benchmark workflow only; future reference automation must be extended and verified.",
+      "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json",
+      "visual_review_progress": "18/18 full-page images inspected; revision required under D12",
+      "full_resolution_review_route": {
+        "script": "Design-System/Quality-Assurance/render_cloud_review.py",
+        "workflow": ".github/workflows/render-cloud-review.yml",
+        "manifest": "Design-System/Quality-Assurance/Cloud-Review/render-manifest.json",
+        "status": "succeeded; 18/18 full-page images inspected"
+      }
+    },
+    "continuation_protocol": "Canonical reusable prompt in START_HERE.md; governing authority AGENTS.md, DECISIONS.md; acceptance DOCUMENTATION_STANDARD.md, PRODUCTION_WORKFLOW.md and Design-System/DESIGN_STANDARD.md; status CONTINUATION_STATE.json and PROGRESS_REGISTER.json.",
+    "spacing_gate": "Owner preference recorded in D12 and enforced by documentation and visual QA procedure; implementation compliance must be verified per rendered slide.",
+    "rc2": {
+      "version": "1.0-rc2",
+      "workflow": ".github/workflows/build-benchmark-rc2.yml",
+      "builder": "Design-System/Quality-Assurance/build_rc2.py",
+      "evidence": "Design-System/Quality-Assurance/rc2-build.json",
+      "expected_preview_pages": 6,
+      "expected_pilot_pages": 15,
+      "status": "approved",
+      "owner_approved": true,
+      "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
+      "run_id": "46461929443",
+      "sha256_verified": "25/25",
+      "visual_review": "Design-System/Quality-Assurance/rc2-visual-review.json",
+      "preview_pages_reviewed": 6,
+      "pilot_pages_reviewed": 15
+    }
+  },
+  "current_framework": {
+    "version": "1.0-rc2",
+    "source": "Design-System/Generator/framework_rc2.py",
+    "owner_approved": true,
+    "decision": "D13"
+  },
+  "active_reference": {
+    "id": "Y2-01",
+    "title": "Object-Oriented Programming",
+    "path": "02-Second-Year/Object-Oriented-Programming/",
+    "source": "02-Second-Year/Object-Oriented-Programming/build.py",
+    "expected_slides": 11,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "source authored; cloud build unverified",
+    "evidence": "02-Second-Year/Object-Oriented-Programming/build-evidence.json"
+  },
+  "production_authority": {
+    "decision": "D14",
+    "routine_owner_approval_required": false,
+    "scope": "Generate, validate, correct and publish all curriculum references; advance after technical acceptance",
+    "exception_gates_preserved": true
+  },
+  "qa_accepted_decks": 8,
+  "explicit_owner_approved_decks": 1
+}
