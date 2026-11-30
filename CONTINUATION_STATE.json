@@ -12,7 +12,7 @@
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Author and publish Y1-01 Programming Fundamentals via reusable cloud workflow; verify build, publication hashes and full-page visual QA before acceptance.",
+  "next_action": "Verify first Y1-01 production workflow run and build evidence, independently verify published assets and inspect all 12 page renders at normal size. Correct failures and update reference status before moving to Y1-02. Do not commit concurrently with publication.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -144,5 +144,16 @@
     "source": "Design-System/Generator/framework_rc2.py",
     "owner_approved": true,
     "decision": "D13"
+  },
+  "active_reference": {
+    "id": "Y1-01",
+    "title": "Programming Fundamentals",
+    "path": "01-First-Year/Programming-Fundamentals/",
+    "source": "01-First-Year/Programming-Fundamentals/build.py",
+    "expected_slides": 12,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "source and reusable cloud workflow published; first run pending",
+    "evidence": "01-First-Year/Programming-Fundamentals/build-evidence.json"
   }
 }
