@@ -785,10 +785,15 @@
     {
       "id": "Y3-09",
       "title": "Data Engineering",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "03-Third-Year/Data-Engineering/",
+      "framework": "1.0-rc2",
+      "expected_slides": 12,
+      "production_detail": "Source prepared; cloud generation and QA pending",
+      "qa_accepted": false
     },
     {
       "id": "Y3-10",

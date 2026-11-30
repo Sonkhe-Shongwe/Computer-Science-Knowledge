@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-08 QA accepted; 3 third-year references remain",
+    "P07": "active: Y3-01 through Y3-08 accepted; Y3-09 source prepared",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -82,8 +82,18 @@
   "qa_accepted_decks": 25,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 321,
-  "active_reference": null,
-  "next_action": "Prepare Y3-09 Data Engineering using approved RC2; publish source and state before triggering production request; preserve D15.",
+  "active_reference": {
+    "id": "Y3-09",
+    "title": "Data Engineering",
+    "path": "03-Third-Year/Data-Engineering/",
+    "source": "03-Third-Year/Data-Engineering/build.py",
+    "expected_slides": 12,
+    "status": "source prepared; cloud generation and QA pending",
+    "evidence": "03-Third-Year/Data-Engineering/build-evidence.json",
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json"
+  },
+  "next_action": "Trigger Y3-09 Data-Engineering, 12 slides; verify run, 14 asset hashes and all 12 renders before acceptance. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
