@@ -1,0 +1,86 @@
+{
+  "id": "Y3-10",
+  "revision": "v2",
+  "publication_commit": "c9001981a14149332e4c199d8e6329e2ed6dc18c",
+  "source_commit": "9e52a3e4c60f66218186413dfdc95bf4081224bb",
+  "run_id": "46521585742",
+  "run_conclusion": "success",
+  "reviewed_pages": 17,
+  "inspection_method": "Directly inspected changed full-page renders 2, 3 and 13; 14 other published renders independently hash-matched to directly inspected V1 renders.",
+  "readback_sha256": "19/19 independently matched to V2 manifest; SHA-256 abc known-answer test passed; final four files verified in separate call after per-script call limit",
+  "files_sha256": {
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Artificial-Intelligence-and-Machine-Learning-v2.pptx": "7d8550ee970377ce28ca847cc9117db12b5e54963d88c7b5a9ca7904e972802f",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Artificial-Intelligence-and-Machine-Learning-v2.pdf": "8f43b9c14e0c6b4c79fa3f83a72960af8169154ada72dfac475298ed0b22ee7a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-01.png": "9393b581efc268f8ed61e2b1c0936f25f2e53d274b3e26aa77ebd4e2f59b0676",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-02.png": "7f9979a836ceb34ee04bd3f935a50658a6ef041fc51976094bd274fbbf40cbd1",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-03.png": "dc9b085e6eab188d7b7588749438f8bb529b0514585085cfd0f527c7b70bc8d7",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-04.png": "a32709ca05a95e6cb183d357bb1f900cf680b597932e062b39c1b4934071831c",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-05.png": "dbf81e80edf54de36cb9b9a98610b873dc0d99f4e471bda34de29012ae13581e",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-06.png": "dc34dfe4a80da6f59b12481f77b325254eb0a3151f36e5cbfaf9cc5ef40947a7",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-07.png": "791195d8b8f386cc1d007b9e645a4380ea6b407d467194c13712369dc5f7725d",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-08.png": "9209038bef0ad9558d3051b61fb10133e66852241194a71524655bbf13025dd5",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-09.png": "31acfe7e963250cc6f9611a1e283895833dd90dd825518959a007721b5c88959",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-10.png": "bc18029fa701569b15b9b6b5852a286f5fe5541da41b7541268bf585b01b097a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-11.png": "eaeabef815514d7ac6066ad4fe947d7ead7e6c0e63ccb988dabefe1543d79204",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-12.png": "228ca3257be10694cd211a7bb23fc7e7549daf306c332af65ceab4089ca8d15a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-13.png": "d08258ba4ab2ac3ae23c2f6ad75149f7342c6e3b79f8af0072faf0dffb4af09b",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-14.png": "d7d0183d21c35baa2ea400fa093ff8f27e1c60a22a6e7cf20dae6ab9a2c9881f",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-15.png": "ac64786908402d8b2243bc12b70356dcb1838cdd5096b20835c258a753779f2b",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-16.png": "3c6772ba622faaa2daf487835f376397609673901eae89f7eb23868819341a5c",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-17.png": "4bb608ba6a5e0d65bb38ca732eb5a4ec4b8eb46308657247b3f74fd0d3cf41e4"
+  },
+  "structural": {
+    "pptx_slides": 17,
+    "pdf_pages": 17,
+    "native_shapes": 485,
+    "sha256": {
+      "pptx": "7d8550ee970377ce28ca847cc9117db12b5e54963d88c7b5a9ca7904e972802f",
+      "pdf": "8f43b9c14e0c6b4c79fa3f83a72960af8169154ada72dfac475298ed0b22ee7a"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "17/17 CI character multiset checks; not semantic equivalence",
+  "example_tests": "Displayed classification arithmetic: four assertions passed; path-cost example passed. No trained model or benchmark.\n/tmp/cs-reference-1swbm0mx/Artificial-Intelligence-and-Machine-Learning-v2.pptx 17 485",
+  "findings": [
+    "Slide 2 cost labels now clear of nodes and connectors; no blocking collisions remain.",
+    "Slide 3 defines g as cost so far; slide 13 clarifies downhill direction and step-size caveat. Both remain legible.",
+    "14 unchanged renders independently hash-identical to V1 reviewed pages. All master-index topics retained; synthetic confusion matrix and path costs correct.",
+    "Remaining minor caveats: A* guarantees assume standard search conditions; plot on slide 7 schematic, not calibrated; CNN abbreviation not expanded; code slide 17 uses smaller but legible font. No trained model or benchmark."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct example arithmetic and improved search/optimisation qualifications; simplified search guarantees."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All planned topics covered."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Connector labels corrected; conceptual plots and converging neuron connectors."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Readable throughout; smaller code and some modest local clearance."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Useful evaluation and responsible AI decision cues."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI example and structural checks not independently rerun; published bytes independently verified.",
+    "Synthetic arithmetic and conceptual diagrams; no trained model or benchmark."
+  ]
+}

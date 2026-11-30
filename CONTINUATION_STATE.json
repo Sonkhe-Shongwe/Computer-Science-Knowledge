@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-10 V1 verified, V2 correction in production; 2 references remain unaccepted",
+    "P07": "active: Y3-01 through Y3-10 QA accepted; Y3-11 remains",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -79,27 +79,11 @@
   },
   "verified_decks": 27,
   "published_decks": 27,
-  "qa_accepted_decks": 26,
+  "qa_accepted_decks": 27,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 333,
-  "active_reference": {
-    "id": "Y3-10",
-    "title": "Artificial Intelligence and Machine Learning",
-    "path": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/",
-    "source": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build_v2.py",
-    "expected_slides": 17,
-    "status": "V1 verified; V2 source prepared; QA pending",
-    "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build-evidence-v2.json",
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "revision": "v2",
-    "previous_candidate": {
-      "publication_commit": "cb873ef3cae6d11cbc5f4f1e5fdddaa8a833fc3e",
-      "run_id": "46520785796",
-      "review": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review.json"
-    }
-  },
-  "next_action": "Trigger Y3-10 V2 with stem Artificial-Intelligence-and-Machine-Learning-v2, revision v2, 17 slides; verify 19 asset hashes and inspect changed renders; reuse only hash-matched V1 renders. No concurrent main writes.",
+  "accepted_slides": 350,
+  "active_reference": null,
+  "next_action": "Prepare Y3-11 Professional Engineering and Ethics under approved RC2 and D14; preserve D15; publish source and state before production request. P08 remains pending.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -110,19 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y3-09",
-    "revision": "v1",
-    "publication_commit": "1e729722365832522daa8ce08b5ed8010a10a9e7",
-    "run_id": "46519624651",
-    "evidence": "03-Third-Year/Data-Engineering/visual-review.json"
+    "id": "Y3-10",
+    "revision": "v2",
+    "publication_commit": "c9001981a14149332e4c199d8e6329e2ed6dc18c",
+    "run_id": "46521585742",
+    "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review-v2.json"
   },
   "latest_reconciliation": {
-    "verified_head": "1e729722365832522daa8ce08b5ed8010a10a9e7",
+    "verified_head": "c9001981a14149332e4c199d8e6329e2ed6dc18c",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
-    "run_id": "46519624651",
-    "review": "03-Third-Year/Data-Engineering/visual-review.json",
-    "accepted_reference_families": 26,
-    "accepted_slides": 333,
+    "run_id": "46521585742",
+    "review": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review-v2.json",
+    "accepted_reference_families": 27,
+    "accepted_slides": 350,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
   }
 }

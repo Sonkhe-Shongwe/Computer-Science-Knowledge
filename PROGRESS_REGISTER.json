@@ -809,25 +809,25 @@
     {
       "id": "Y3-10",
       "title": "Artificial Intelligence and Machine Learning",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/",
       "framework": "1.0-rc2",
       "expected_slides": 17,
-      "production_detail": "V1 published and reviewed; targeted V2 correction prepared",
-      "qa_accepted": false,
+      "production_detail": "V2 QA accepted; V1 preserved",
+      "qa_accepted": true,
       "revision": "v2",
-      "publication_commit": "cb873ef3cae6d11cbc5f4f1e5fdddaa8a833fc3e",
-      "run_id": "46520785796",
+      "publication_commit": "c9001981a14149332e4c199d8e6329e2ed6dc18c",
+      "run_id": "46521585742",
       "slides": 17,
       "sha256": {
-        "pptx": "1332ee0a597adb7feb5631868f77ea4e93c92dcf1893f7a7d5d7277c1176fff6",
-        "pdf": "ed9134874dd041bcd6bd1d0f425ff0200b6f07585396b37634076bde72a8865d"
+        "pptx": "7d8550ee970377ce28ca847cc9117db12b5e54963d88c7b5a9ca7904e972802f",
+        "pdf": "8f43b9c14e0c6b4c79fa3f83a72960af8169154ada72dfac475298ed0b22ee7a"
       },
-      "build_evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build-evidence.json",
-      "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review.json",
+      "build_evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build-evidence-v2.json",
+      "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review-v2.json",
       "v1": {
         "publication_commit": "cb873ef3cae6d11cbc5f4f1e5fdddaa8a833fc3e",
         "run_id": "46520785796",
@@ -838,6 +838,18 @@
         },
         "visual_review": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review.json",
         "status": "revision required"
+      },
+      "publication_verification": "19/19 independent SHA-256 matches; 3 changed renders directly inspected; 14 hash-identical V1 reviews reused",
+      "v2": {
+        "publication_commit": "c9001981a14149332e4c199d8e6329e2ed6dc18c",
+        "run_id": "46521585742",
+        "slides": 17,
+        "sha256": {
+          "pptx": "7d8550ee970377ce28ca847cc9117db12b5e54963d88c7b5a9ca7904e972802f",
+          "pdf": "8f43b9c14e0c6b4c79fa3f83a72960af8169154ada72dfac475298ed0b22ee7a"
+        },
+        "visual_review": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review-v2.json",
+        "status": "QA accepted"
       }
     },
     {
@@ -850,8 +862,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 26,
-  "accepted_slides": 333,
+  "qa_accepted": 27,
+  "accepted_slides": 350,
   "locked_years": [
     {
       "decision": "D15",
