@@ -144,7 +144,7 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "Cloud binaries published and hash verified; 12-slide overview reviewed, full visual QA and approval pending",
+      "status": "RC1 published and fully visually reviewed; spacing corrections required; RC2 source prepared, build pending",
       "local_verified": true,
       "published": true,
       "owner_approved": false,
@@ -164,11 +164,17 @@
           "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
           "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
         },
-        "visual_review_pending": true,
+        "visual_review_pending": false,
         "structural_validation": "passed",
-        "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json"
+        "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json",
+        "visual_review_result": "revision required"
       },
-      "sha256_scope": "Historical local RC1 binaries; current published hashes in cloud_publication.sha256."
+      "sha256_scope": "Historical local RC1 binaries; current published hashes in cloud_publication.sha256.",
+      "rc2": {
+        "source": "03-Third-Year/Design-Patterns/build_design_patterns_rc2.py",
+        "expected_slides": 15,
+        "status": "source published; build unverified"
+      }
     },
     {
       "id": "Y3-02",
