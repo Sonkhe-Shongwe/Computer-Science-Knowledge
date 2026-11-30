@@ -6,5 +6,6 @@
 - Prioritise workplace application, foundational knowledge, technical reasoning and interview relevance. Avoid decoration, filler, repeated introductions, and unnecessarily separate slides.
 - Diagrams must be labelled, semantically correct and legible. Use native editable shapes when practical. Prefer diagrams for relationships, workflows, architectures and algorithms; tables for comparisons. Code only when it improves understanding.
 - Style: clean neutral background, strong typography, restrained accent, readable contrast; no em dashes; British English.
+- Treat intentional whitespace and consistent spacing as mandatory visual quality requirements. Avoid clutter, compressed content clusters and unnecessary visual elements. Prefer a less dense slide to one that sacrifices legibility; apply the spacing rules in Design-System/DESIGN_STANDARD.md.
 - Check facts, coverage, clarity, visual rendering of all pages, PDF/PPTX slide count parity, and file integrity. Record actual evidence and limitations; distinguish generated, verified, published, and owner-approved.
 - Keep costs at R0. No paid dependencies or services. Preserve original work. Do not force push.
