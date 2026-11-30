@@ -17,7 +17,8 @@
     "Preferred IBM Plex unavailable; validated Liberation font fallback",
     "Automated checks do not prove no collisions or technical correctness",
     "Full UML/chart/algorithm-specific components not yet implemented",
-    "Source package and preview binaries delivered locally, not yet published in repository",
+    "Original local preview binaries were delivered in chat, not published as those exact bytes. Cloud rebuild binaries are published; see ci-benchmark-build.json and publication-manifest.json.",
     "Owner design approval pending"
-  ]
+  ],
+  "evidence_scope": "Historical local RC1 preview validation; not evidence of visual review of the cloud rebuild."
 }
