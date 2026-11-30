@@ -12,7 +12,7 @@
     "P08": "pending",
     "P04.1": "Cloud generation and binary publication proven; first run failed only at non-fast-forward push; second run successful. Cloud visual review and owner benchmark approval pending."
   },
-  "next_action": "Obtain the exact published cloud preview and benchmark PDFs (owner may download from GitHub and attach both in chat if direct retrieval remains unavailable). Verify cloud SHA-256 values, visually inspect all 18 pages at normal viewing size, explicitly check spacing, whitespace and crowded clusters under D12, record evidence, correct any failures, then obtain explicit RC1 benchmark approval before Y1-01. See Design-System/Quality-Assurance/cloud-visual-review.json. No manual upload to GitHub is required.",
+  "next_action": "Verify full-page cloud review workflow and its render manifest. Inspect each of the 18 individual PNG pages, check spacing and legibility at normal size, record visual QA findings and fix failures before requesting explicit RC1 approval. No manual upload required if the cloud review route succeeds.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -115,7 +115,13 @@
       "visual_review_pending": true,
       "scope": "Proven benchmark workflow only; future reference automation must be extended and verified.",
       "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json",
-      "visual_review_progress": "12/12 pilot overview thumbnails inspected; 0/18 full-size cloud PDF pages inspected. Full visual QA pending."
+      "visual_review_progress": "12/12 pilot overview thumbnails inspected; 0/18 full-size cloud PDF pages inspected. Full visual QA pending.",
+      "full_resolution_review_route": {
+        "script": "Design-System/Quality-Assurance/render_cloud_review.py",
+        "workflow": ".github/workflows/render-cloud-review.yml",
+        "manifest": "Design-System/Quality-Assurance/Cloud-Review/render-manifest.json",
+        "status": "render script published; workflow publication/execution not yet verified"
+      }
     },
     "continuation_protocol": "Canonical reusable prompt in START_HERE.md; governing authority AGENTS.md, DECISIONS.md; acceptance DOCUMENTATION_STANDARD.md, PRODUCTION_WORKFLOW.md and Design-System/DESIGN_STANDARD.md; status CONTINUATION_STATE.json and PROGRESS_REGISTER.json.",
     "spacing_gate": "Owner preference recorded in D12 and enforced by documentation and visual QA procedure; implementation compliance must be verified per rendered slide."
