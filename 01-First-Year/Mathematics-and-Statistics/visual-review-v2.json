@@ -1,0 +1,57 @@
+{
+  "id": "Y1-06",
+  "version": "v2",
+  "publication_commit": "9fafc685fdeb7804d29a333ecd3d2221e4439030",
+  "run_id": "46476092114",
+  "reviewed_pages": 13,
+  "inspection_method": "Eight changed full-page renders inspected (1,2,3,5,8,11,12,13); five unchanged renders (4,6,7,9,10) independently hash matched against reviewed v1.",
+  "readback_sha256": "15/15 matched",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 420,
+    "sha256": {
+      "pptx": "561bbfe633f2ca93c92624ca5977f1f48a8bf123d38bcd2945491ece3c9afd17",
+      "pdf": "9b2a2be8cd0cd4d281f1008e4893be4f2e830cdab94931823a06a6df8a803ae3"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "13/13 non-whitespace character multisets; order-independent",
+  "example_tests": "Representative linear algebra, optimisation and statistics checks passed; 13 slides",
+  "spacing": "pass; graph labels clear of curves, takeaway contained, matrix rows aligned; no visible clipping or unintended collisions",
+  "technical_caveats": [
+    "Calculus diagrams use schematic axis scales.",
+    "Confidence interval is a normal approximation; assumptions are in README.",
+    "Examples illustrate rather than exhaust mathematical theory. Regression line is computed by ordinary least squares. Native Windows rendering untested."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Reviewed arithmetic and definitions; statistical model assumptions documented."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed topics included."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 13 renders verified, eight directly inspected and five byte-identical."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear graph labels and spacing after correction."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Analytics, numerical precision and optimisation examples and cautions."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14"
+}
