@@ -1,0 +1,59 @@
+{
+  "id": "Y2-08",
+  "framework": "1.0-rc2",
+  "source_commit": "62a0a38a94fd7875bc8a9d1f481914bea402fc20",
+  "run_id": "46499997756",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 439,
+    "sha256": {
+      "pptx": "67ab13dd05f4f5a6b4b08b975662d14ef1eee087a49d5b88ae11bb3e2089c84b",
+      "pdf": "7cf6928bd1f23b8ab3fe7a6d8da398a179b4491209522b3bbea3a2dda949626b"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Native x86-64 assembly, round robin, paging arithmetic, file API and mutex assertions passed; 15 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "files_sha256": {
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Computer-Organisation-and-Operating-Systems.pptx": "67ab13dd05f4f5a6b4b08b975662d14ef1eee087a49d5b88ae11bb3e2089c84b",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Computer-Organisation-and-Operating-Systems.pdf": "7cf6928bd1f23b8ab3fe7a6d8da398a179b4491209522b3bbea3a2dda949626b",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-01.png": "b8a31021f79a5787a844edd54e9ba02cea5226949ad6fbb63cb9e8d706d93d76",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-02.png": "a5c33b3a5035229862f64ed6e945c97720f86fb783d0c7d96bc42d8ac7afec6c",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-03.png": "bd1bef1f36f67419faca72c07a96079a985981da8221e56a5b33afa289e5f75e",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-04.png": "cc22e9f83b863a6188789094cc6e2ca1574ef3d77a4c2abaf9915a3df774cdec",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-05.png": "c12c65b04698d450e8690971b2c25d30b6f779d8ee3df99490f32ccf7f40b03e",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-06.png": "ab644d1522eb3e384e5160aa1b7e60f38e48a411360f640398fd99bdd590ee95",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-07.png": "e7a0b515bd1cbe26c2f2ff9a1e5e0aae384c19a4e2b37d15cc333d1398dad550",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-08.png": "fae970744f38825ddc942431ffc4cd67d7c6409afbd31827dbdc65cf6d4ed808",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-09.png": "f527e6579dea9e2decbe8808d2756e8df3e09923ec76e8e185a00c694646a2b0",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-10.png": "8475d0158fe353de2195bd4e2bf916718017a2b3e7ee5fab7e2987b5fe498e6f",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-11.png": "495e52b257bb241082fbc5267af1c128900613b4e3d6a53f42a8d70d9deba104",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-12.png": "fd5710fe25a351f9f053a958d8ae6239c68c3e170fafccbbb35bf7d684be1fff",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-13.png": "04ca3180181aff7d976fabbfa76a9b6005421ea7a76079d1b03abec392d6b8bc",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-14.png": "25bdf29809f406ef18473109bc893ec0542ff49bde3520dd00eef598aff6bf6d",
+    "02-Second-Year/Computer-Organisation-and-Operating-Systems/Review/page-15.png": "fd127b28980e98f80759860aecfad7fc3c349e8d97da6e3f4f04a67c04407a33"
+  }
+}
