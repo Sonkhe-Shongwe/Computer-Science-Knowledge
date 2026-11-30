@@ -1,7 +1,6 @@
 {
-  "id": "Y2-08",
-  "path": "02-Second-Year/Computer-Organisation-and-Operating-Systems",
-  "stem": "Computer-Organisation-and-Operating-Systems-v2",
-  "slides": 15,
-  "revision": "v2"
+  "id": "Y2-09",
+  "path": "02-Second-Year/Networking-and-Web-Fundamentals",
+  "stem": "Networking-and-Web-Fundamentals",
+  "slides": 14
 }
