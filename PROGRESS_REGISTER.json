@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "reference_families": 28,
+  "locally_verified": 1,
+  "published": 0,
+  "owner_approved": 0,
+  "references": [
+    {
+      "id": "Y1-01",
+      "title": "Programming Fundamentals",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y1-02",
+      "title": "Computational Thinking",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y1-03",
+      "title": "Discrete Mathematics and Logic",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y1-04",
+      "title": "Computer Systems Fundamentals",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y1-05",
+      "title": "Information Systems and Business",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y1-06",
+      "title": "Mathematics and Statistics",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y1-07",
+      "title": "Development Tools",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-01",
+      "title": "Object-Oriented Programming",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-02",
+      "title": "Data Structures",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-03",
+      "title": "Algorithms and Complexity",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-04",
+      "title": "Relational Database Design",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-05",
+      "title": "SQL and Querying",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-06",
+      "title": "Systems Analysis and Design",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-07",
+      "title": "Software Engineering Foundations",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-08",
+      "title": "Computer Organisation and Operating Systems",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-09",
+      "title": "Networking and Web Fundamentals",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y2-10",
+      "title": "Formal Logic and Theory of Computation",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-01",
+      "title": "Design Patterns",
+      "status": "RC1 locally verified; approval and publication pending",
+      "local_verified": true,
+      "published": false,
+      "owner_approved": false,
+      "version": "1.0-rc1",
+      "slides": 12,
+      "coverage": "23 GoF patterns",
+      "path": "03-Third-Year/Design-Patterns/",
+      "sha256": {
+        "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
+        "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
+      },
+      "evidence": "portable rebuild: 12/12 pixel-identical pages at 72 dpi, text parity, structural validation passed; original visual review recorded in topic README"
+    },
+    {
+      "id": "Y3-02",
+      "title": "Software Architecture and System Design",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-03",
+      "title": "Advanced Databases and Distributed Data",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-04",
+      "title": "Concurrent and Distributed Computing",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-05",
+      "title": "Testing and Software Quality",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-06",
+      "title": "Cybersecurity and Privacy",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-07",
+      "title": "Cloud Computing and DevOps",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-08",
+      "title": "Data Analytics and Business Intelligence",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-09",
+      "title": "Data Engineering",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-10",
+      "title": "Artificial Intelligence and Machine Learning",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    },
+    {
+      "id": "Y3-11",
+      "title": "Professional Engineering and Ethics",
+      "status": "planned",
+      "local_verified": false,
+      "published": false,
+      "owner_approved": false
+    }
+  ]
+}
