@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-04 accepted; Y3-05 source prepared",
+    "P07": "active: Y3-01 through Y3-05 QA accepted; 6 third-year references remain",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,23 +77,13 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 21,
-  "published_decks": 21,
-  "qa_accepted_decks": 21,
+  "verified_decks": 22,
+  "published_decks": 22,
+  "qa_accepted_decks": 22,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 270,
-  "active_reference": {
-    "id": "Y3-05",
-    "title": "Testing and Software Quality",
-    "path": "03-Third-Year/Testing-and-Software-Quality/",
-    "source": "03-Third-Year/Testing-and-Software-Quality/build.py",
-    "expected_slides": 12,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Testing-and-Software-Quality/build-evidence.json",
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
-  },
-  "next_action": "Trigger Y3-05 Testing-and-Software-Quality, 12 slides; verify run, 14 asset hashes and all 12 renders before acceptance. No concurrent main writes.",
+  "accepted_slides": 282,
+  "active_reference": null,
+  "next_action": "Prepare Y3-06 Cybersecurity and Privacy using approved RC2; publish source and state before triggering production request; preserve D15.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,19 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y3-04",
+    "id": "Y3-05",
     "revision": "v1",
-    "publication_commit": "244af8e1bf7d7c8f5d074b14ca01a65ca92afea7",
-    "run_id": "46513604986",
-    "evidence": "03-Third-Year/Concurrent-and-Distributed-Computing/visual-review.json"
+    "publication_commit": "79a2bee9720d67016d23a3112e542314e0ad983e",
+    "run_id": "46514866727",
+    "evidence": "03-Third-Year/Testing-and-Software-Quality/visual-review.json"
   },
   "latest_reconciliation": {
-    "verified_head": "244af8e1bf7d7c8f5d074b14ca01a65ca92afea7",
+    "verified_head": "79a2bee9720d67016d23a3112e542314e0ad983e",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
-    "run_id": "46513604986",
-    "review": "03-Third-Year/Concurrent-and-Distributed-Computing/visual-review.json",
-    "accepted_reference_families": 21,
-    "accepted_slides": 270,
+    "run_id": "46514866727",
+    "review": "03-Third-Year/Testing-and-Software-Quality/visual-review.json",
+    "accepted_reference_families": 22,
+    "accepted_slides": 282,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
   }
 }

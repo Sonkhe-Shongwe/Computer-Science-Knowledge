@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 21,
+  "published": 22,
   "owner_approved": 1,
   "references": [
     {
@@ -689,15 +689,26 @@
     {
       "id": "Y3-05",
       "title": "Testing and Software Quality",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Testing-and-Software-Quality/",
       "framework": "1.0-rc2",
       "expected_slides": 12,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 QA accepted",
+      "qa_accepted": true,
+      "revision": "v1",
+      "publication_commit": "79a2bee9720d67016d23a3112e542314e0ad983e",
+      "run_id": "46514866727",
+      "slides": 12,
+      "sha256": {
+        "pptx": "c2fd75663e5c5518c2d57a230469daeb10d455e701d5d1d257f11d378ee5477e",
+        "pdf": "578d49a2dd2822f2199b5c0c5b2818221d1432d9cf73a8398502d6564298d5ef"
+      },
+      "build_evidence": "03-Third-Year/Testing-and-Software-Quality/build-evidence.json",
+      "evidence": "03-Third-Year/Testing-and-Software-Quality/visual-review.json",
+      "publication_verification": "14/14 independent SHA-256 matches; 12 full-page renders directly inspected"
     },
     {
       "id": "Y3-06",
@@ -749,8 +760,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 21,
-  "accepted_slides": 270,
+  "qa_accepted": 22,
+  "accepted_slides": 282,
   "locked_years": [
     {
       "decision": "D15",

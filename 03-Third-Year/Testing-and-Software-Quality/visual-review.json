@@ -1,0 +1,82 @@
+{
+  "id": "Y3-05",
+  "revision": "v1",
+  "publication_commit": "79a2bee9720d67016d23a3112e542314e0ad983e",
+  "source_commit": "1177bdaae9da0de2fbc4a9f84be63b082b91fe5a",
+  "run_id": "46514866727",
+  "run_conclusion": "success",
+  "reviewed_pages": 12,
+  "inspection_method": "All 12 published full-page renders directly inspected.",
+  "readback_sha256": "14/14 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Testing-and-Software-Quality/Testing-and-Software-Quality.pptx": "c2fd75663e5c5518c2d57a230469daeb10d455e701d5d1d257f11d378ee5477e",
+    "03-Third-Year/Testing-and-Software-Quality/Testing-and-Software-Quality.pdf": "578d49a2dd2822f2199b5c0c5b2818221d1432d9cf73a8398502d6564298d5ef",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-01.png": "4ad249c4b2f7604f9471c5e30797b6f1e78ea6c331fd8425c733052bbaa2bd3a",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-02.png": "4c96041f267d286ea2313c2bff31724876365a2ae2f191123789e120a00becf6",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-03.png": "f6508b60f0c39648d7a282c5815c5f1f60ac42792ba4a01cc1c2dba9123e7f3f",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-04.png": "6a265c32fddb982938410754c1e1770f9bce7c205c90ead9487258bd86aec10c",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-05.png": "f7d63d905fbd7a0042b82a547c81767ab89be74971da29643205d467cdeaec67",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-06.png": "321ff7b8584a4597b12b7ea8b4426f507971b698ccbba19901cd5b85c282f9ad",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-07.png": "58c88a41d0eb84e6c359a2764e082a8d76deb5bf18b7ced661ab3a2cbaca619a",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-08.png": "7ac4285783c7829d797ff019afcb410f58d085f6f5bdf2e52b0059973163a1ec",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-09.png": "76ef8c223581b011b90a5bfd8c41381e5c68df687fe59100e4aa513961476e31",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-10.png": "a229809bb3548aac9b5ece26f0a160cc3885fbe8083be386d0a47d8730a2aa08",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-11.png": "01ffd8ee6be0884489b0f9c678052999917754730b79ac9219c9fa0f360b9a05",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-12.png": "098c387e21676f15d19197725290c39f7b9801c7744c75b87af2bf4cbdac08e5"
+  },
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 320,
+    "sha256": {
+      "pptx": "c2fd75663e5c5518c2d57a230469daeb10d455e701d5d1d257f11d378ee5477e",
+      "pdf": "578d49a2dd2822f2199b5c0c5b2818221d1432d9cf73a8398502d6564298d5ef"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 CI per-slide Unicode NFKC non-whitespace character multisets; not semantic equivalence",
+  "example_tests": "Displayed unittest: 1 passed; six boundary assertions passed. Integer inputs assumed.\n/tmp/cs-reference-9ykehjwp/Testing-and-Software-Quality.pptx 12 320",
+  "findings": [
+    "All master-index topics present. Python test shown on slide 5 executed in CI; six boundary assertions passed; integer input assumed.",
+    "Slide 2 combines system and acceptance in the pyramid; system testing checks integrated system requirements, acceptance checks stakeholder criteria, elaborated on slide 3.",
+    "Slide 7 illustrates branch coverage; statement coverage is executed statements divided by executable statements; branch coverage is exercised branches divided by total branches. Neither guarantees correctness. Explicit formula not included on slide.",
+    "Slide 4 example values are a separate list, not spatially aligned with the partition cards; labels correctly identify expected outcomes. Slide 6 fake definition wraps but has sufficient clearance. All pages legible, no material clipping or collision.",
+    "Slide 10 sample shares are clearly labelled illustrative; no benchmark claim."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Accurate at reference depth; system and acceptance scopes combined in pyramid."
+    },
+    "coverage": {
+      "score": 24,
+      "max": 25,
+      "reason": "All requested topics present; statement coverage less explicitly developed than branch coverage."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Clear layouts; boundary value placement is illustrative rather than a mapped number line."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Legible throughout without clipping."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Runnable test, examples and delivery decisions."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI example and structural checks not independently rerun; published bytes independently verified.",
+    "No real telemetry or profiling benchmark."
+  ]
+}
