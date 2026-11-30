@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-05 QA accepted; Y2-06 in production",
+    "P06": "active: Y2-01 through Y2-05 QA accepted; Y2-06 v1 published, v2 in production",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -78,7 +78,7 @@
     "remaining": []
   },
   "verified_decks": 13,
-  "published_decks": 13,
+  "published_decks": 14,
   "qa_accepted_decks": 13,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 154,
@@ -86,14 +86,22 @@
     "id": "Y2-06",
     "title": "Systems Analysis and Design",
     "path": "02-Second-Year/Systems-Analysis-and-Design/",
-    "source": "02-Second-Year/Systems-Analysis-and-Design/build.py",
+    "source": "02-Second-Year/Systems-Analysis-and-Design/build_v2.py",
     "expected_slides": 13,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; source authored; cloud build pending",
-    "evidence": "02-Second-Year/Systems-Analysis-and-Design/build-evidence.json"
+    "status": "in production; v1 reviewed, v2 source prepared",
+    "evidence": "02-Second-Year/Systems-Analysis-and-Design/build-evidence-v2.json",
+    "revision": "v2",
+    "previous_revision": {
+      "revision": "v1",
+      "publication_commit": "456babcd4bc505a3c2538c6a546b4fdd365bc7d9",
+      "run_id": "46496016614",
+      "review": "02-Second-Year/Systems-Analysis-and-Design/visual-review.json",
+      "status": "revision required"
+    }
   },
-  "next_action": "Trigger Y2-06 request if not already committed (stem Systems-Analysis-and-Design, 13 slides); verify run, frozen tree, 15 asset hashes and 13 renders before acceptance and Y2-07. No concurrent main writes.",
+  "next_action": "Trigger Y2-06 v2 request if not committed (stem Systems-Analysis-and-Design-v2, revision v2, 13 slides); verify run, frozen tree, 15 asset hashes, changed renders, reuse only independently hash-matched inspected images. Accept only if gates pass, then Y2-07. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

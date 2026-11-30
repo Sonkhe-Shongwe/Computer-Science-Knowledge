@@ -1,0 +1,64 @@
+{
+  "id": "Y2-06",
+  "revision": "v1",
+  "publication_commit": "456babcd4bc505a3c2538c6a546b4fdd365bc7d9",
+  "source_commit": "76bd2e8f96991ff60bccdbe8a4f4fa19e73224a0",
+  "run_id": "46496016614",
+  "reviewed_pages": 13,
+  "render_resolution": "1601 x 900",
+  "inspection_method": "All 13 full-page renders directly inspected.",
+  "readback_sha256": "15/15 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 414,
+    "sha256": {
+      "pptx": "72c61ded30170c56934c95ca99a503557ac838e974782eeef52493c39718edf5",
+      "pdf": "66651e9bc45a9a298bd5e6672748135b0ac695765bd92aa78c060beb0036ae79"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "13/13 character multisets, order-independent",
+  "example_tests": "Trace completeness and sequential reservation scenario checks passed; 13 slides; no live load or usability test",
+  "findings": [
+    "Slide 8 class diagram bottom is about 4 pixels from takeaway strip; fails mandatory clearance. Slide 7 final nodes have about 11 pixels clearance; increase spacing.",
+    "Slides 4 and 7 have inherited decorative shadows on raw native shapes; flatten to RC2.",
+    "Slide 13 title implies all validation precedes building, but acceptance testing verifies implemented outcomes; clarify title.",
+    "All other slides readable; UML multiplicities and message order correct within simplified model."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct conceptual models and scenario; validation title could mislead."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed topics represented."
+    },
+    "visual": {
+      "score": 17,
+      "max": 20,
+      "reason": "Insufficient footer clearance and inherited shadows."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Text readable throughout."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Consistent case, trace and validation cues."
+    }
+  },
+  "total": 96,
+  "status": "revision required; visual gate overrides rubric",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "No actual concurrency, load, usability or accessibility tests."
+  ]
+}

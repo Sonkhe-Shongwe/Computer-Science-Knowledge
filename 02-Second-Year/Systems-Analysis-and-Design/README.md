@@ -1,5 +1,5 @@
 # Y2-06 | Systems Analysis and Design
-Status: in production under D14; first year frozen under D15. Approved RC2 framework; 13 slides for broad indexed scope.
+Status: V1 published; V2 in production under D14; first year frozen under D15. Approved RC2 framework; 13 slides.
 ## Coverage
 | Slides | Concepts |
 |---|---|
@@ -9,3 +9,6 @@ Status: in production under D14; first year frozen under D15. Approved RC2 frame
 | 10–13 | Traceability, prototyping, usability, accessible interfaces, validation |
 
 Reference basis: [OMG UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/), [Agile Alliance user stories](https://agilealliance.org/glossary/user-stories/), [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Nielsen Norman Group usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/). Original illustrative campus room booking case, not a deployed system or a report of stakeholder research. UC1 assumes authenticated student and an existing slot; booking is only confirmed if the atomic persistence operation succeeds. The process diagram is a simplified UML activity model with initial and final nodes, guarded branches and an abstract atomic reservation attempt; it omits swimlanes and detailed exception handling. Class diagram models active reservations only, with zero or one active booking per slot; historical cancellations are outside its scope. Sequence messages abstract implementation details and omit activation bars; the store operation is conceptually atomic. The sequential Python example does not implement or prove concurrency safety; real enforcement requires a transactional uniqueness constraint or equivalent. R3 is an illustrative proposed performance target, to be agreed under defined workload and measurement conditions. R4 is a partial accessibility requirement, not a claim of WCAG conformance. No real user tests, load tests or accessibility audits were conducted. Traceability links planned verification; only trace structure and sequential model assertions execute in CI. Native Windows PowerPoint rendering untested.
+
+## V1 review and V2 revision
+Run 46496016614 passed structural and example checks; all 15 hashes independently matched and 13 full-page renders inspected. V2 increases activity and class diagram footer clearance, removes inherited shadows on native UML shapes and clarifies the validation title. [V1 PDF](Systems-Analysis-and-Design.pdf) | [V1 PPTX](Systems-Analysis-and-Design.pptx) | [Build evidence](build-evidence.json) | [Visual review](visual-review.json). Original outputs preserved; acceptance pending.
