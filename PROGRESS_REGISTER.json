@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 12,
+  "published": 13,
   "owner_approved": 1,
   "references": [
     {
@@ -308,15 +308,25 @@
     {
       "id": "Y2-05",
       "title": "SQL and Querying",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/SQL-and-Querying/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 13
+      "production_detail": "Published and QA accepted",
+      "expected_slides": 13,
+      "publication_commit": "b2b420a382e9af1aef636e2ea2f9c1aee2c3acdd",
+      "run_id": "46494967767",
+      "slides": 13,
+      "build_evidence": "02-Second-Year/SQL-and-Querying/build-evidence.json",
+      "publication_verification": "15/15 independent asset hashes matched; 13/13 visual checks passed",
+      "sha256": {
+        "pptx": "b63909ae07b4f276dba568a7a6aaa8aa44a3a5cb77c40bacad30a8b709695033",
+        "pdf": "d41a7f55c9da95033522a813fbf5675e9ea28dfa54665fcf63986e7725a4e7e9"
+      },
+      "evidence": "02-Second-Year/SQL-and-Querying/visual-review.json"
     },
     {
       "id": "Y2-06",
@@ -499,8 +509,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 12,
-  "accepted_slides": 141,
+  "qa_accepted": 13,
+  "accepted_slides": 154,
   "locked_years": [
     {
       "decision": "D15",

@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-04 QA accepted; Y2-05 in production",
+    "P06": "active: Y2-01 through Y2-05 QA accepted; Y2-06 next",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -77,23 +77,18 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 12,
-  "published_decks": 12,
-  "qa_accepted_decks": 12,
+  "verified_decks": 13,
+  "published_decks": 13,
+  "qa_accepted_decks": 13,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 141,
+  "accepted_slides": 154,
   "active_reference": {
-    "id": "Y2-05",
-    "title": "SQL and Querying",
-    "path": "02-Second-Year/SQL-and-Querying/",
-    "source": "02-Second-Year/SQL-and-Querying/build.py",
-    "expected_slides": 13,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; source authored; cloud build pending",
-    "evidence": "02-Second-Year/SQL-and-Querying/build-evidence.json"
+    "id": "Y2-06",
+    "title": "Systems Analysis and Design",
+    "path": "02-Second-Year/Systems-Analysis-and-Design/",
+    "status": "planned; next authorised reference"
   },
-  "next_action": "Trigger Y2-05 request if not already committed (stem SQL-and-Querying, 13 slides); verify run, frozen tree, 15 asset hashes and 13 renders before acceptance and Y2-06. No concurrent main writes.",
+  "next_action": "Author Y2-06 source and coverage README under RC2, set exact register status 'in production', verify frozen tree, trigger build, validate before Y2-07.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,10 +99,9 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y2-04",
-    "revision": "v2",
-    "publication_commit": "5e9c0b2b63005b655e753568cbd933edf29bc0be",
-    "run_id": "46493459232",
-    "evidence": "02-Second-Year/Relational-Database-Design/visual-review-v2.json"
+    "id": "Y2-05",
+    "publication_commit": "b2b420a382e9af1aef636e2ea2f9c1aee2c3acdd",
+    "run_id": "46494967767",
+    "evidence": "02-Second-Year/SQL-and-Querying/visual-review.json"
   }
 }

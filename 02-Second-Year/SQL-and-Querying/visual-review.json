@@ -1,0 +1,63 @@
+{
+  "id": "Y2-05",
+  "publication_commit": "b2b420a382e9af1aef636e2ea2f9c1aee2c3acdd",
+  "source_commit": "821ec803bc04f4c4bd2429aa5b04f86ed37b7626",
+  "run_id": "46494967767",
+  "reviewed_pages": 13,
+  "render_resolution": "1601 x 900",
+  "inspection_method": "13 individual full-page renders directly inspected",
+  "readback_sha256": "15/15 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 297,
+    "sha256": {
+      "pptx": "b63909ae07b4f276dba568a7a6aaa8aa44a3a5cb77c40bacad30a8b709695033",
+      "pdf": "d41a7f55c9da95033522a813fbf5675e9ea28dfa54665fcf63986e7725a4e7e9"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "13/13 character multisets, order-independent",
+  "example_tests": "SQLite CRUD, filtering, joins, grouping, subquery, CTE, window, NULL, set, view and parameter binding checks passed; 13 slides",
+  "findings": [
+    "All code and tables legible; no visible overlap, clipping or footer overflow.",
+    "CRUD, left join, grouping, scalar subquery, CTE, window ranking, NULL count, UNION, view and parameter binding examples consistent with documented scope.",
+    "Grouping result grain applies to surviving groups after HAVING; parameter test adds ORDER BY to the displayed example for deterministic assertion.",
+    "SQL dialect limitations documented; no live SQL Server or MySQL execution."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct examples; simplified logical order and dialect-specific qualifications in README."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed topics covered."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 13 inspected renders clear."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Readable code and consistent spacing."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical grain, NULL, validation and parameterisation guidance."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "SQLite representative tests do not establish cross-engine compatibility or exhaustive security."
+  ]
+}
