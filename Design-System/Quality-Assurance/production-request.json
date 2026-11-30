@@ -1,6 +1,7 @@
 {
   "id": "Y2-04",
   "path": "02-Second-Year/Relational-Database-Design",
-  "stem": "Relational-Database-Design",
-  "slides": 12
+  "stem": "Relational-Database-Design-v2",
+  "slides": 12,
+  "revision": "v2"
 }
