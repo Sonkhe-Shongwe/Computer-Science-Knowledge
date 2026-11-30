@@ -1,0 +1,59 @@
+{
+  "id": "Y2-10",
+  "framework": "1.0-rc2",
+  "source_commit": "e218b2632ac1c81d22f3d46a6286d84943daa25b",
+  "run_id": "46505604680",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 452,
+    "sha256": {
+      "pptx": "a6eba134ad6c6c26463c1035eb9113179a66d4897d1c6ccedf045661e551e197",
+      "pdf": "6cbbb5fe5d031447e875ef95c3221f49f2f13d35775ebc0e63ca6d5f20369e34"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Finite-domain quantifier, exhaustive short DFA/regex, grammar examples, tokenisation, AST compilation and stack execution assertions passed; 15 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "files_sha256": {
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Formal-Logic-and-Theory-of-Computation.pptx": "a6eba134ad6c6c26463c1035eb9113179a66d4897d1c6ccedf045661e551e197",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Formal-Logic-and-Theory-of-Computation.pdf": "6cbbb5fe5d031447e875ef95c3221f49f2f13d35775ebc0e63ca6d5f20369e34",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-01.png": "698f6d63c116c4cc47180c833ae733a2e11d317178be8c50c99e8792cb9887db",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-02.png": "82fd3568d1865b029b076a5ea632797abd264feae7e600e4681c6a8385d2ead5",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-03.png": "078eee5fbedc504fc97ee41211311d87f76d3247860cc1077a9c77cc2ea551f1",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-04.png": "e254ccd7c0b77c4f8de80621671448a8db3c1a3a083c19096320cc5179a31217",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-05.png": "d96758bb19486f31557699d85595af25a2d8727d87f5badff88bc9b673a25e0d",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-06.png": "162d3012f3c95792d6b707cdf2c9ca6d87d0ef2e5abbb9ab2471f3cb94c22885",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-07.png": "ec914d575abcb65391d87f56a6d6c0c66e11f2b206c59fea1e98381744caf128",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-08.png": "a78b51e32bf868046b03dd639c0aa8fbddf6e353cf98886d660d853bd1dafeb7",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-09.png": "bf303e86def00380322ef6c1a9ea00d466ac5fc5cd3ba045af544444d64f88e0",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-10.png": "49fb7e7f917ef955c335c455486ebbe5d9eced85b50e3380aa5f24dfbd3e3a5d",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-11.png": "857d4d6bb30ad0bf6af6a8b0334de9d0e6fe58f7b2af78103b26b358bc2e8898",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-12.png": "67315a769719cf41ba62b58d648db421c688e35cb014246b9b7e9f8fe9526bb8",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-13.png": "295871c24c2dc20f86815deed0907db4f00cf61f8b855abaf475914de8a647b2",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-14.png": "e98bc3fd034884ef7c7c0af8edbbc0ccd5a484f8c6efc25717a857b39683ac9c",
+    "02-Second-Year/Formal-Logic-and-Theory-of-Computation/Review/page-15.png": "13841988ed40c6bf6e9f2d7d7379c43262f954ea04caac414c2ff7bfe0d6a30b"
+  }
+}
