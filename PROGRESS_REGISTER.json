@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 16,
+  "published": 17,
   "owner_approved": 1,
   "references": [
     {
@@ -435,15 +435,25 @@
     {
       "id": "Y2-09",
       "title": "Networking and Web Fundamentals",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Networking-and-Web-Fundamentals/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 14
+      "production_detail": "Published and QA accepted",
+      "expected_slides": 14,
+      "publication_commit": "200ecd404de67904e0d64294a584a53e2b8b83de",
+      "run_id": "46503013039",
+      "slides": 14,
+      "build_evidence": "02-Second-Year/Networking-and-Web-Fundamentals/build-evidence.json",
+      "publication_verification": "16/16 independent asset hashes matched; 14/14 visual checks passed",
+      "sha256": {
+        "pptx": "0f71e4f56dc09fe91dda235925e59acba6c59ea87092588447f5856abdf408cf",
+        "pdf": "1be9bbf25dda91de65c059c25221fa301fe398d39f4efb0da2ea58d0dab9038e"
+      },
+      "evidence": "02-Second-Year/Networking-and-Web-Fundamentals/visual-review.json"
     },
     {
       "id": "Y2-10",
@@ -594,8 +604,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 16,
-  "accepted_slides": 194,
+  "qa_accepted": 17,
+  "accepted_slides": 208,
   "locked_years": [
     {
       "decision": "D15",

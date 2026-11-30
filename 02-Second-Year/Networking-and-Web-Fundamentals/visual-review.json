@@ -1,0 +1,61 @@
+{
+  "id": "Y2-09",
+  "publication_commit": "200ecd404de67904e0d64294a584a53e2b8b83de",
+  "source_commit": "e0e8cc0904e1dbb109d9f8c12a8b44e7fb4115b5",
+  "run_id": "46503013039",
+  "reviewed_pages": 14,
+  "inspection_method": "All 14 individual full-page PNG renders directly inspected.",
+  "readback_sha256": "16/16 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 14,
+    "pdf_pages": 14,
+    "native_shapes": 396,
+    "sha256": {
+      "pptx": "0f71e4f56dc09fe91dda235925e59acba6c59ea87092588447f5856abdf408cf",
+      "pdf": "1be9bbf25dda91de65c059c25221fa301fe398d39f4efb0da2ea58d0dab9038e"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "14/14 character multisets, order-independent",
+  "example_tests": "IPv4 prefix, loopback TCP stream, HTTP status and JSON response assertions passed; 14 slides",
+  "findings": [
+    "All tables, diagrams, code and takeaway strips legible with adequate clearance.",
+    "TCP byte sequence and ACK example consistent; HTTP body length 8 bytes correct; request path diagrams conceptual.",
+    "Slide 9 lists common success statuses rather than an exhaustive mapping. README clarifies PUT creation uses 201 and adds error status examples and acronym expansions."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct conceptual models, protocol distinctions and examples; success status mapping concise and supplemented in README."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed topics represented."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 14 renders inspected and passed."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear diagrams and text."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical protocol and troubleshooting cues."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Loopback tests do not verify external DNS, TLS, browser or mobile deployment."
+  ]
+}
