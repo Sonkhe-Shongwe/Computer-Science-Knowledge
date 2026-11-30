@@ -1,0 +1,53 @@
+{
+  "id": "Y3-05",
+  "framework": "1.0-rc2",
+  "source_commit": "1177bdaae9da0de2fbc4a9f84be63b082b91fe5a",
+  "run_id": "46514866727",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 320,
+    "sha256": {
+      "pptx": "c2fd75663e5c5518c2d57a230469daeb10d455e701d5d1d257f11d378ee5477e",
+      "pdf": "578d49a2dd2822f2199b5c0c5b2818221d1432d9cf73a8398502d6564298d5ef"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Displayed unittest: 1 passed; six boundary assertions passed. Integer inputs assumed.\n/tmp/cs-reference-9ykehjwp/Testing-and-Software-Quality.pptx 12 320",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "03-Third-Year/Testing-and-Software-Quality/Testing-and-Software-Quality.pptx": "c2fd75663e5c5518c2d57a230469daeb10d455e701d5d1d257f11d378ee5477e",
+    "03-Third-Year/Testing-and-Software-Quality/Testing-and-Software-Quality.pdf": "578d49a2dd2822f2199b5c0c5b2818221d1432d9cf73a8398502d6564298d5ef",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-01.png": "4ad249c4b2f7604f9471c5e30797b6f1e78ea6c331fd8425c733052bbaa2bd3a",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-02.png": "4c96041f267d286ea2313c2bff31724876365a2ae2f191123789e120a00becf6",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-03.png": "f6508b60f0c39648d7a282c5815c5f1f60ac42792ba4a01cc1c2dba9123e7f3f",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-04.png": "6a265c32fddb982938410754c1e1770f9bce7c205c90ead9487258bd86aec10c",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-05.png": "f7d63d905fbd7a0042b82a547c81767ab89be74971da29643205d467cdeaec67",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-06.png": "321ff7b8584a4597b12b7ea8b4426f507971b698ccbba19901cd5b85c282f9ad",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-07.png": "58c88a41d0eb84e6c359a2764e082a8d76deb5bf18b7ced661ab3a2cbaca619a",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-08.png": "7ac4285783c7829d797ff019afcb410f58d085f6f5bdf2e52b0059973163a1ec",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-09.png": "76ef8c223581b011b90a5bfd8c41381e5c68df687fe59100e4aa513961476e31",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-10.png": "a229809bb3548aac9b5ece26f0a160cc3885fbe8083be386d0a47d8730a2aa08",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-11.png": "01ffd8ee6be0884489b0f9c678052999917754730b79ac9219c9fa0f360b9a05",
+    "03-Third-Year/Testing-and-Software-Quality/Review/page-12.png": "098c387e21676f15d19197725290c39f7b9801c7744c75b87af2bf4cbdac08e5"
+  }
+}
