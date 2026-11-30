@@ -1,0 +1,59 @@
+{
+  "id": "Y3-08",
+  "framework": "1.0-rc2",
+  "source_commit": "b680bd5ce25ce9907340c3bc23f4e5e9b43e69d5",
+  "run_id": "46517593235",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 443,
+    "sha256": {
+      "pptx": "76b0e662c4c5b8b42c20f4bee763fe927a1c70a3541333c1e8dda5496717fee8",
+      "pdf": "ed19fab7fb43492d87118dce5f5ed7d0655f658981b5d43d912a7999d233507b"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Displayed SQLite aggregate, filtered totals, empty-set semantics and coordinate transform: four assertions passed.\n/tmp/cs-reference-4rmp54_q/Data-Analytics-and-Business-Intelligence.pptx 15 443",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "files_sha256": {
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Data-Analytics-and-Business-Intelligence.pptx": "76b0e662c4c5b8b42c20f4bee763fe927a1c70a3541333c1e8dda5496717fee8",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Data-Analytics-and-Business-Intelligence.pdf": "ed19fab7fb43492d87118dce5f5ed7d0655f658981b5d43d912a7999d233507b",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-01.png": "404af5dccb2f09701ef2732510b62ff7e0268c35f6d5c023612626027ce76523",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-02.png": "50b160a13f70a618b6e2a5b3f9f3813831dba23f3f844172fc90b2deee45da3c",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-03.png": "92ec6febceebb7584284127c8340e0ce356b8ce9d46940dad543785c2fb66f5f",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-04.png": "290dc4d26420372fffdb5fcbc5a52efb61ff01dd37a140471faee2652234faba",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-05.png": "f0f47b52aec177928462a38ca3379ad09c59d97ce551a08ce7b8362e464c9883",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-06.png": "64d80e9f29aebdda10ed1f3aa7b1cdc132197e3476b9aadb24da375118fc8fe1",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-07.png": "1cfff2b752eee8009102178c9abbc9805fb53ad1f6a415aa1ac98d8d15531991",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-08.png": "53334242d0ab52ba91a4722c72782f26d94e9b718f34b16df54a102bc7c5ed4d",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-09.png": "2dd3be2d90f7984b94c039c24d27d927f446defc25c7438bec5f283e2b8194e7",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-10.png": "a21c382f58e4722ef75d0a6fde40023da84ad0969624e8c6969078f5d4eb6d8a",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-11.png": "ea58515d44095c04432241fa4358c12c549de276b6bb6d0edb36c2fefc6b17e4",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-12.png": "4d5061d4154b77615fedb9efdb2261efa452885666a226cd0f58334b7d3f4ce9",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-13.png": "89c54673120543ef1b73a3178fca963954677ee11fc1a45fb5c8cd45a5b0ca43",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-14.png": "a101e7f9f9784682cec4eb47a8f36e0ec4e5015fd3795a5bd40fbbd7da05c8db",
+    "03-Third-Year/Data-Analytics-and-Business-Intelligence/Review/page-15.png": "c7608ebd40d9fe77fdd3f52c61da1be6ac23af546cfeabc341c4b7d87e9e90fb"
+  }
+}
