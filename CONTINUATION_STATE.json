@@ -12,7 +12,7 @@
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Verify first Y1-01 production workflow run and build evidence, independently verify published assets and inspect all 12 page renders at normal size. Correct failures and update reference status before moving to Y1-02. Do not commit concurrently with publication.",
+  "next_action": "Verify Y1-01 publication and all 12 renders, correct failures, record technical acceptance and proceed to Y1-02 without requesting routine owner approval. Preserve exception gates and avoid concurrent main writes.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -153,7 +153,13 @@
     "expected_slides": 12,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "source and reusable cloud workflow published; first run pending",
+    "status": "cloud build evidence published; independent hash and visual QA pending",
     "evidence": "01-First-Year/Programming-Fundamentals/build-evidence.json"
+  },
+  "production_authority": {
+    "decision": "D14",
+    "routine_owner_approval_required": false,
+    "scope": "Generate, validate, correct and publish all curriculum references; advance after technical acceptance",
+    "exception_gates_preserved": true
   }
 }
