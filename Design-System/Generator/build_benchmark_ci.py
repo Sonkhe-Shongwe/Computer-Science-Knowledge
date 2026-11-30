@@ -67,7 +67,15 @@ def main():
     targets = [dest/(stem+ext) for _,_,dest,stem,_,_ in specs for ext in (".pptx",".pdf")]
     targets += [TOPIC/"Design-Patterns-RC1-Overview.png", EVIDENCE]
     if args.publish_candidates and any(path.exists() for path in targets):
-        raise RuntimeError("Refusing to overwrite existing benchmark files; reconcile the publication state first.")
+        if all(path.is_file() for path in targets):
+            existing = json.loads(EVIDENCE.read_text())
+            expected = existing["files_sha256"]
+            if set(expected) == {path.relative_to(ROOT).as_posix() for path in targets if path != EVIDENCE} and all(
+                sha(path) == expected[path.relative_to(ROOT).as_posix()] for path in targets if path != EVIDENCE
+            ):
+                print("Existing CI benchmark files match recorded hashes; no overwrite required.")
+                return
+        raise RuntimeError("Refusing to overwrite existing or incomplete benchmark files; reconcile the publication state first.")
     with tempfile.TemporaryDirectory(prefix="cs-benchmark-") as tmp:
         work = Path(tmp)
         evidence = {
