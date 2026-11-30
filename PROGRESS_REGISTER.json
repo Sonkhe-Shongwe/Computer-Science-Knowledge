@@ -435,10 +435,15 @@
     {
       "id": "Y2-09",
       "title": "Networking and Web Fundamentals",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "02-Second-Year/Networking-and-Web-Fundamentals/",
+      "qa_accepted": false,
+      "framework": "1.0-rc2",
+      "production_detail": "Source authored; cloud build pending",
+      "expected_slides": 14
     },
     {
       "id": "Y2-10",
