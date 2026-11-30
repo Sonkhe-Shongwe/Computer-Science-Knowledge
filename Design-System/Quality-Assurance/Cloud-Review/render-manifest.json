@@ -1,0 +1,101 @@
+{
+  "source_run": "46457096697",
+  "dpi": 120,
+  "purpose": "Full-page visual QA inputs only; not a visual acceptance decision",
+  "files": {
+    "preview-01.png": {
+      "sha256": "04dfbc5aaa955ba3990674b844e880e298b7d8401c9cb2329555d6fe8b08f6ec",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-02.png": {
+      "sha256": "00efd4b9f7e8535d0c4e0df8c292d9a0fc6c3beb6045f95f3f4191b87c5bbb28",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-03.png": {
+      "sha256": "47c3ded18735dd57ddf5a990a8bdbae776fe865815553f05db05c06a8c145bbd",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-04.png": {
+      "sha256": "881786f7ca5f825638cfb14464d62f13290bdc33d2ecabeaae47d98b357e2e7f",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-05.png": {
+      "sha256": "2ff209f77bc14fd1673ec1e0ea054dfd916064b1b8c71441cba5a84864e69419",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-06.png": {
+      "sha256": "09d80cd739c3779e4f18a4dbde5c89a088ad670c95ae3914915a62606a6bee97",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-01.png": {
+      "sha256": "2826b44d8ce04d4b024d106b99807ae28b4e67dfa82186cda5d8b54edc9eec71",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-02.png": {
+      "sha256": "fc514074d8a083d6ba3e46712adc87caf3aaa9bf125830254becec7da5c1826f",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-03.png": {
+      "sha256": "163f298917752e52476f4232ab918a1bc3c1adebb40ca7eda2d90842a696e90a",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-04.png": {
+      "sha256": "2848f38ba381f9480aee1527c3ff1e3fc4095633bf49969516a15a935e481ce2",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-05.png": {
+      "sha256": "c59dbe409e13d12f02dbf3e7a92c2b7d296f92a001aa720eda303accab3972de",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-06.png": {
+      "sha256": "d6b4c0af528b52c52fc9d636449eb2fa7fa38e9dd770f2b4daff0c432097ed80",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-07.png": {
+      "sha256": "40fadf0afdba26e00a4cb26471f13cae283c4a4ec4d4adb1fc0b0cc0af85a476",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-08.png": {
+      "sha256": "40876df3cc0d18c62572344eaebce5a593046e7ef5d063140bd76d65032dad0e",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-09.png": {
+      "sha256": "410ef5e741b9c7e8c82bae00e621902139a72adb808cf7e196d7302fec94c992",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-10.png": {
+      "sha256": "599f6ccd1ce0d4d6adcc4449da62ee4212d0c0978c55b1f7edad55f60e649f73",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-11.png": {
+      "sha256": "94c9ede7fd352502812d12eac747b12b22485b4ff436d3ecd3f31a40d6288e0f",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-12.png": {
+      "sha256": "6b96fe8d3e10fd49d7da48faec31344ee5c7ab8022d142b0c7d7da29450a5b0a",
+      "width": 1601,
+      "height": 900
+    }
+  },
+  "source_pdf_sha256": {
+    "Design-System/Templates/CS-Design-System-Preview.pdf": "c8fd8d12fb4699cdc7b2e364802d5cafe8c5fd7560c3b4213ad0ee9110486391",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+  }
+}
