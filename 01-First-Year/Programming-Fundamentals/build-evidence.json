@@ -1,0 +1,53 @@
+{
+  "id": "Y1-01",
+  "framework": "1.0-rc2",
+  "source_commit": "6524b7a8b9ff50e4cf62d1de511912cfc0f74d4c",
+  "run_id": "46464411790",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 324,
+    "sha256": {
+      "pptx": "7bc3a5a9626209cf6389aafb374112f5063fc11ebfe0382588bdd849bfbf0910",
+      "pdf": "82aa65fa0cd79abe109539f7b4c13a5aa354677296247355d4f1974c88f42eab"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Python example checks passed; 12 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "01-First-Year/Programming-Fundamentals/Programming-Fundamentals.pptx": "7bc3a5a9626209cf6389aafb374112f5063fc11ebfe0382588bdd849bfbf0910",
+    "01-First-Year/Programming-Fundamentals/Programming-Fundamentals.pdf": "82aa65fa0cd79abe109539f7b4c13a5aa354677296247355d4f1974c88f42eab",
+    "01-First-Year/Programming-Fundamentals/Review/page-01.png": "70fedd04a4be0fcecb92e3baf964ef32298f7c5d0fca49fb5073e7d9737e5c90",
+    "01-First-Year/Programming-Fundamentals/Review/page-02.png": "a130ff68996b608e77bc0f410d2d63bc04a893faca0e3ed5d74569a6ea54e798",
+    "01-First-Year/Programming-Fundamentals/Review/page-03.png": "9063122edf78e18414423f6e725b3e7524c0821df770efcf73f2449977d1b5f5",
+    "01-First-Year/Programming-Fundamentals/Review/page-04.png": "ef0302f48aa5f18c9f3374ea5ab9a0889642407e8e511f25a4f7d8313de0751d",
+    "01-First-Year/Programming-Fundamentals/Review/page-05.png": "ffa48529f2c89b6a68bcf1cbc91f79f987811eb5eee04f10729d839df929326c",
+    "01-First-Year/Programming-Fundamentals/Review/page-06.png": "e092f72171e8a05a7b195f90db2a7545ab1feb77431b55692f0763115faaad7f",
+    "01-First-Year/Programming-Fundamentals/Review/page-07.png": "32ee0f55d2a783844d90c5a08479c4fdced9efdc629e9a19ce627aeb2ba51473",
+    "01-First-Year/Programming-Fundamentals/Review/page-08.png": "d9cedf6348582c6cd42160506c6ece15cf79d875e4111f841ee43417727fba4b",
+    "01-First-Year/Programming-Fundamentals/Review/page-09.png": "0e1baac98bd2ded68ecdc2474ea868918e7e6fd86560ae92dc13eb35bedf4490",
+    "01-First-Year/Programming-Fundamentals/Review/page-10.png": "d31a53b4b668948356d0ed855a7af034353f71aeaec68c347d12ba88e372ad34",
+    "01-First-Year/Programming-Fundamentals/Review/page-11.png": "326acaee79736f7c52946a153184b2997257e8c8f3276c8a37c9a6ce06d5fd99",
+    "01-First-Year/Programming-Fundamentals/Review/page-12.png": "a4ff2aded906b228511d658b934d39da73f86ad7c62f78ae3b605e107462df8a"
+  }
+}
