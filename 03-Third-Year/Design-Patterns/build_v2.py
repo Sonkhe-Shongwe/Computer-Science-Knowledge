@@ -113,13 +113,10 @@ def practical(title,subtitle,body,notes,insight):
 
 strategy_code = """def checkout(total, price):
     return price(total)
-
 def standard(total):
     return total
-
 def discount(total):
     return total * 9 // 10
-
 checkout(100, discount)  # 90"""
 practical("Strategy in code","Pass a pricing algorithm through a shared callable contract.",strategy_code,
 [("Context","Checkout invokes a pricing function without selecting its implementation."),
@@ -130,11 +127,9 @@ practical("Strategy in code","Pass a pricing algorithm through a shared callable
 adapter_code = """class Legacy:
     def pay_cents(self, cents):
         return cents
-
 class Adapter:
     def __init__(self, legacy):
         self.legacy = legacy
-
     def pay(self, rands):
         return self.legacy.pay_cents(
             rands * 100)"""
