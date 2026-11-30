@@ -4,14 +4,14 @@
   "phase": {
     "P01": "published and read-back verified",
     "P02": "28 proposed reference families published and read-back verified",
-    "P03": "pilot visual style implemented; owner approval pending",
-    "P04": "11-slide pilot generated locally and render-reviewed; binary publication and owner approval pending",
+    "P03": "RC1 design specification and tokens published; six-layout generator and preview implemented locally and structurally validated; owner approval and source/binary upload pending",
+    "P04": "Original Design Patterns pilot preserved; full RC1 redesign pending",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending"
   },
-  "next_action": "Owner reviews Design Patterns pilot and uploads the two supplied binaries to the pilot directory on main (or authorises a supported upload route). Verify both files and approval before bulk generation. Revise pilot if requested.",
+  "next_action": "Review RC1 aesthetic preview, then rebuild the full Y3-01 Design Patterns reference using the RC1 framework. Upload source package contents and preview binaries to Design-System/ when supported; verify publication and obtain owner approval before bulk production.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -36,5 +36,19 @@
   },
   "verified_decks": 1,
   "published_decks": 0,
-  "notes": "Foundation read-back verified. The pilot is locally generated and visually reviewed, not yet published as binaries or approved. Year mapping is provisional. No additional cost incurred."
+  "notes": "RC1 framework exists locally. Original pilot remains unapproved and not published as binaries. No additional expenditure.",
+  "design_system": {
+    "version": "1.0-rc1",
+    "layouts_tested": 6,
+    "native_editable_objects": 213,
+    "structural_validation": "passed",
+    "visual_review": "all six rendered pages inspected",
+    "specification_published": true,
+    "source_package_published": false,
+    "preview_binaries_published": false,
+    "owner_approved": false,
+    "source_package_sha256": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
+    "font_fallback": "Liberation Sans and Liberation Mono; IBM Plex unavailable",
+    "limitations": "LibreOffice/Poppler tested, not Windows PowerPoint; visual QA remains manual; specialist diagram/chart components pending."
+  }
 }
