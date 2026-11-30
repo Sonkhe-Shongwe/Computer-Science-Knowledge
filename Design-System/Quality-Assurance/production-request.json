@@ -1,7 +1,6 @@
 {
-  "id": "Y3-01",
-  "path": "03-Third-Year/Design-Patterns",
-  "stem": "Design-Patterns-v3",
-  "slides": 19,
-  "revision": "v3"
+  "id": "Y3-02",
+  "path": "03-Third-Year/Software-Architecture-and-System-Design",
+  "stem": "Software-Architecture-and-System-Design",
+  "slides": 15
 }
