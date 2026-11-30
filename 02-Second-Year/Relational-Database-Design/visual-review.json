@@ -1,0 +1,63 @@
+{
+  "id": "Y2-04",
+  "revision": "v1",
+  "publication_commit": "bfd9743221da0b6b5280233232011e6d637069d0",
+  "source_commit": "d01af83f36a419823b21a26f4dd633d940663fa6",
+  "run_id": "46492787029",
+  "reviewed_pages": 12,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "14/14 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 376,
+    "sha256": {
+      "pptx": "a9e01fd89fc522caa938668f50857a697fab09c37164d35e178d98733a9bd29b",
+      "pdf": "bdb367f83fe0d6019d89ce0411425f17fefe0e934aaa39ec30541826fabecfc2"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 character multisets; order-independent",
+  "example_tests": "SQLite key, foreign key, domain and join reconstruction checks passed; 12 slides",
+  "findings": [
+    "Slide 3: multiplicity 1 touches Customer entity border; 0..* needs more separation from Order. Widen association gap and move labels entirely into whitespace.",
+    "Slide 2: subtitle generalises identity to foreign keys; distinguish candidate keys from foreign keys.",
+    "Slide 8: phrase 2NF condition explicitly, so it is not mistaken for a requirement of 1NF.",
+    "All 12 pages directly inspected. Other diagrams, constraint code and tables readable; several rows wrap within their boundaries."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 27,
+      "max": 30,
+      "reason": "Core ERD, dependency and normalisation examples valid; two wording issues require clarification."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts present."
+    },
+    "visual": {
+      "score": 17,
+      "max": 20,
+      "reason": "Cardinality label collides with entity border."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Readable overall; local collision requires revision."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical constraints, grain and validation guidance."
+    }
+  },
+  "total": 93,
+  "status": "revision required; visual gate overrides rubric",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "SQLite tests are representative, not general proofs of losslessness."
+  ]
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 11,
+  "published": 12,
   "owner_approved": 1,
   "references": [
     {
@@ -275,13 +275,26 @@
       "title": "Relational Database Design",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Relational-Database-Design/",
       "qa_accepted": false,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 12
+      "production_detail": "V1 published, independently verified; V2 corrects slide 3 cardinality label and clarifies slides 2 and 8",
+      "expected_slides": 12,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "bfd9743221da0b6b5280233232011e6d637069d0",
+        "run_id": "46492787029",
+        "slides": 12,
+        "sha256": {
+          "pptx": "a9e01fd89fc522caa938668f50857a697fab09c37164d35e178d98733a9bd29b",
+          "pdf": "bdb367f83fe0d6019d89ce0411425f17fefe0e934aaa39ec30541826fabecfc2"
+        },
+        "visual_review": "02-Second-Year/Relational-Database-Design/visual-review.json",
+        "status": "revision required"
+      },
+      "evidence": "02-Second-Year/Relational-Database-Design/visual-review.json"
     },
     {
       "id": "Y2-05",
