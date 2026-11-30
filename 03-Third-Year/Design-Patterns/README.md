@@ -17,3 +17,6 @@ Generated with the local RC1 framework. 12 slides, all 23 GoF pattern names pres
 
 ## Cloud publication update
 Build #2 (run 46457096697) published the RC1 cloud rebuild PPTX/PDF and overview at commit b4d8edf5027a950e1f51d83bac4c3c7b36662660. All five cloud assets independently SHA-256 verified on read-back against Design-System/Quality-Assurance/ci-benchmark-build.json. Original local hashes above are historical; cloud hashes differ. 12 slides, 23 pattern names in both formats, 535 native shapes, zero structural errors. Cloud render visual review and owner approval still pending.
+
+## Current benchmark candidate: RC2
+[PDF](Design-Patterns-RC2.pdf) | [PowerPoint](Design-Patterns-RC2.pptx). Run 46461929443 succeeded; publication commit fe28c531014f78dbf8993ed6821aa476858ad569. 15 slides, 23 GoF patterns, 571 editable native shapes, zero structural errors. All 15 pilot pages inspected individually; design review passed with minor local spacing refinements documented in ../../Design-System/Quality-Assurance/rc2-visual-review.json. Owner approval pending. RC1 preserved as historical evidence.
