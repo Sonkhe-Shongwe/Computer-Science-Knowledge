@@ -30,7 +30,12 @@ reg=json.loads((ROOT/"PROGRESS_REGISTER.json").read_text())
 if not any(x["id"]==rid and x.get("status")=="in production" and x.get("path","").rstrip("/")==rel for x in reg["references"]):
     raise SystemExit("Request is not the active authorised reference")
 topic=ROOT/rel
-source=topic/"build.py"; review=topic/"Review"; manifest=topic/"build-evidence.json"
+revision=req.get("revision")
+if revision is not None and not re.fullmatch(r"v[2-9][0-9]*|v1[0-9]+",revision):
+    raise SystemExit("Invalid revision")
+suffix="-"+revision if revision else ""
+source=topic/("build_"+revision+".py" if revision else "build.py")
+review=topic/("Review"+suffix); manifest=topic/("build-evidence"+suffix+".json")
 targets=[topic/(stem+ext) for ext in (".pptx",".pdf")]
 if any(p.exists() for p in targets+[review,manifest]):
     raise SystemExit("Existing outputs: reconcile before retry; no overwrite")
@@ -55,6 +60,11 @@ with tempfile.TemporaryDirectory(prefix="cs-reference-") as tmp:
         for i,(slide,page) in enumerate(zip(deck.slides,doc),1):
             a=" ".join(sh.text for sh in slide.shapes if sh.has_text_frame)
             b=page.get_text()
+            # Header metadata must remain above the 0.59-inch divider.
+            for word in page.get_text("words"):
+                x0,y0,x1,y1=word[:4]
+                if y0<42.48 and y1>39.5:
+                    raise RuntimeError(f"Slide {i} metadata touches header divider: {word[4]}")
             sa,sb=signature(a),signature(b)
             if sa!=sb:
                 raise RuntimeError(f"Slide {i} text parity failed; missing={dict(sa-sb)} extra={dict(sb-sa)}")
