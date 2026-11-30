@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 14,
+  "published": 15,
   "owner_approved": 1,
   "references": [
     {
@@ -377,15 +377,25 @@
     {
       "id": "Y2-07",
       "title": "Software Engineering Foundations",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Software-Engineering-Foundations/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 12
+      "production_detail": "Published and QA accepted",
+      "expected_slides": 12,
+      "publication_commit": "5f9544e2e74a386958470de3f23526a2a0f412a9",
+      "run_id": "46498654930",
+      "slides": 12,
+      "build_evidence": "02-Second-Year/Software-Engineering-Foundations/build-evidence.json",
+      "publication_verification": "14/14 independent asset hashes matched; 12/12 visual checks passed",
+      "sha256": {
+        "pptx": "1ddbb1332063fa85fe434dbe7f228b435c54641d951f594fe9cc429fb50ed097",
+        "pdf": "f6d1c26964b19f14d7f41c49205c2163adb9019cea51ddaaebb58089118a6949"
+      },
+      "evidence": "02-Second-Year/Software-Engineering-Foundations/visual-review.json"
     },
     {
       "id": "Y2-08",
@@ -552,8 +562,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 14,
-  "accepted_slides": 167,
+  "qa_accepted": 15,
+  "accepted_slides": 179,
   "locked_years": [
     {
       "decision": "D15",

@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-06 QA accepted; Y2-07 in production",
+    "P06": "active: Y2-01 through Y2-07 QA accepted; Y2-08 next",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -77,23 +77,17 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 14,
-  "published_decks": 14,
-  "qa_accepted_decks": 14,
+  "verified_decks": 15,
+  "published_decks": 15,
+  "qa_accepted_decks": 15,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 167,
+  "accepted_slides": 179,
   "active_reference": {
-    "id": "Y2-07",
-    "title": "Software Engineering Foundations",
-    "path": "02-Second-Year/Software-Engineering-Foundations/",
-    "source": "02-Second-Year/Software-Engineering-Foundations/build.py",
-    "expected_slides": 12,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; source authored; cloud build pending",
-    "evidence": "02-Second-Year/Software-Engineering-Foundations/build-evidence.json"
+    "id": "Y2-08",
+    "title": "Computer Organisation and Operating Systems",
+    "status": "planned; next authorised reference"
   },
-  "next_action": "Trigger Y2-07 request if not committed (stem Software-Engineering-Foundations, 12 slides); verify run, frozen tree, 14 asset hashes and 12 renders before acceptance and Y2-08. No concurrent main writes.",
+  "next_action": "Author Y2-08 source and coverage README under RC2, set exact register status 'in production', verify frozen tree, trigger build, validate before Y2-09.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,10 +98,9 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y2-06",
-    "revision": "v3",
-    "publication_commit": "199fbabe5bddd90d707e6881d2bcde1da0011ede",
-    "run_id": "46497673388",
-    "evidence": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v3.json"
+    "id": "Y2-07",
+    "publication_commit": "5f9544e2e74a386958470de3f23526a2a0f412a9",
+    "run_id": "46498654930",
+    "evidence": "02-Second-Year/Software-Engineering-Foundations/visual-review.json"
   }
 }

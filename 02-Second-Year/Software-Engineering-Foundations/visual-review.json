@@ -1,0 +1,61 @@
+{
+  "id": "Y2-07",
+  "publication_commit": "5f9544e2e74a386958470de3f23526a2a0f412a9",
+  "source_commit": "67cd624d96cf785e6ca3aa7de99f003b00773d8d",
+  "run_id": "46498654930",
+  "reviewed_pages": 12,
+  "inspection_method": "All 12 full-page renders directly inspected.",
+  "readback_sha256": "14/14 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 340,
+    "sha256": {
+      "pptx": "1ddbb1332063fa85fe434dbe7f228b435c54641d951f594fe9cc429fb50ed097",
+      "pdf": "f6d1c26964b19f14d7f41c49205c2163adb9019cea51ddaaebb58089118a6949"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 character multisets, order-independent",
+  "example_tests": "Dependency injection and recording notifier assertions passed; 12 slides",
+  "findings": [
+    "All diagrams, tables, code and takeaway strips readable with adequate clearance.",
+    "Scrum accountabilities, events and artefact commitments match the documented 2020 guide; lifecycle is conceptual.",
+    "SOLID, cohesion, coupling and debt examples correctly scoped; slide 11 explains heuristics without spelling out acronyms, expanded in README."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Accurate concise explanations; Scrum and lifecycle simplifications documented."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts represented."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 12 pages inspected and passed."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Readable; acronym expansions in README rather than slide."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical booking examples and engineering trade-offs."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Dependency injection assertions do not prove production reliability or full SOLID compliance."
+  ]
+}
