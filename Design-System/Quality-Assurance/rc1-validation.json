@@ -1,0 +1,23 @@
+{
+  "version": "1.0-rc1",
+  "pptx_slides": 6,
+  "pdf_pages": 6,
+  "native_shapes": 213,
+  "sha256": {
+    "pptx": "3bf25c1f0e1288bd3f01741f1625a33aabfc8be344d403e28f3fd5e6899268d1",
+    "pdf": "46d087d4c8617f882269006a9decbd0e82144bb9bac6b56853c07592aebe252d",
+    "local_source_package": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
+    "framework_py": "9da64408d823fc3bf1c3bd909ad92a28f7633df8481e50b68c0341eb76b3923d"
+  },
+  "structural_errors": [],
+  "structural_pass": true,
+  "visual_review": "All six pages rendered using LibreOffice and Poppler; spacing correction made on Strategy slide. Subtle inherited shadows remain in rendered preview.",
+  "limitations": [
+    "No Windows PowerPoint rendering tested",
+    "Preferred IBM Plex unavailable; validated Liberation font fallback",
+    "Automated checks do not prove no collisions or technical correctness",
+    "Full UML/chart/algorithm-specific components not yet implemented",
+    "Source package and preview binaries delivered locally, not yet published in repository",
+    "Owner design approval pending"
+  ]
+}
