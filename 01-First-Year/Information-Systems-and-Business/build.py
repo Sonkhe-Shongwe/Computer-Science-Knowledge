@@ -73,7 +73,7 @@ cue(s,"These categories overlap in modern products; choose by decision and user 
 
 s=page("Architecture map","Enterprise systems","Integrated enterprise applications connect activities across departments.")
 box(s,4.60,3.39,4.10,.91,"ERP / shared records","ink",22)
-for x,a,b,ac in [(M,"CRM","Customer interactions","blue"),(9.74,"SCM","Supply and fulfilment","teal")]:
+for x,a,b,ac in [(M,"CRM","Customer interactions","blue"),(9.74,"SCM","Supply chain management","teal")]:
     box(s,x,3.39,2.93,.91,a,ac,23)
     txt(s,x,4.60,2.93,.58,b,17,"muted",False,"center")
 line(s,3.58,3.76,4.60,3.76,"muted",True)
@@ -81,7 +81,7 @@ line(s,4.60,4.00,3.58,4.00,"muted",True)
 line(s,8.70,3.76,9.74,3.76,"muted",True)
 line(s,9.74,4.00,8.70,4.00,"muted",True)
 txt(s,4.60,4.60,4.10,.62,"Finance, inventory, procurement",17,"muted",False,"center")
-txt(s,M,2.38,12,.49,"ERP = resource planning     CRM = customer relationships     SCM = supply chain",18,"ink")
+txt(s,M,2.38,12,.49,"Enterprise resource planning (ERP)   |   Customer relationship management (CRM)",18,"ink")
 cue(s,"Integration reduces duplicate entry but depends on shared definitions and data quality.")
 
 s=page("Process and lifecycle","Align IS strategy with business value","Start with an organisational objective, then select capabilities and measures.")
