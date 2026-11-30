@@ -6,13 +6,13 @@
     "P02": "28 proposed reference families published and read-back verified",
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
-    "P05": "active: Y1-06 v1 published and reviewed; v2 correction pending",
+    "P05": "active: Y1-01 through Y1-06 QA accepted",
     "P06": "planned after P05",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Verify Y1-06 v2 cloud run, all published asset hashes and 13 rendered pages (reuse prior inspection only for byte-identical renders). Confirm graph-label clearance, takeaway containment and revised mathematical statements. Record QA acceptance before advancing to Y1-07 Development Tools. Preserve v1 and avoid concurrent main writes.",
+  "next_action": "Author Y1-07 under RC2/D14, publish source and coverage, trigger cloud build and verify all outputs before completing first year.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -37,7 +37,7 @@
     "exceptions_require_approval": true,
     "visual_spacing": "Mandatory comfortable spacing, intentional whitespace, no crowded content clusters; assess at normal viewing size under Design-System/DESIGN_STANDARD.md."
   },
-  "verified_decks": 6,
+  "verified_decks": 7,
   "published_decks": 7,
   "notes": "One distinct reference published as a structurally validated cloud candidate. Original local binary hashes remain historical. No manual upload required. Avoid concurrent main writes during publishing; future production workflow should guard against non-fast-forward conflicts without force push.",
   "design_system": {
@@ -146,17 +146,9 @@
     "decision": "D13"
   },
   "active_reference": {
-    "id": "Y1-06",
-    "title": "Mathematics and Statistics",
-    "path": "01-First-Year/Mathematics-and-Statistics/",
-    "source": "01-First-Year/Mathematics-and-Statistics/build_v2.py",
-    "expected_slides": 13,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "v1 15/15 hashes matched and 13 pages reviewed; v2 source published, build unverified",
-    "evidence": "01-First-Year/Mathematics-and-Statistics/build-evidence-v2.json",
-    "revision": "v2",
-    "v1_visual_review": "01-First-Year/Mathematics-and-Statistics/visual-review.json"
+    "id": "Y1-07",
+    "title": "Development Tools",
+    "status": "next planned; source not yet authored"
   },
   "production_authority": {
     "decision": "D14",
@@ -164,6 +156,6 @@
     "scope": "Generate, validate, correct and publish all curriculum references; advance after technical acceptance",
     "exception_gates_preserved": true
   },
-  "qa_accepted_decks": 6,
+  "qa_accepted_decks": 7,
   "explicit_owner_approved_decks": 1
 }
