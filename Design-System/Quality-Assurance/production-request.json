@@ -1,7 +1,6 @@
 {
-  "id": "Y1-02",
-  "path": "01-First-Year/Computational-Thinking",
-  "stem": "Computational-Thinking-v2",
-  "slides": 9,
-  "revision": "v2"
+  "id": "Y1-03",
+  "path": "01-First-Year/Discrete-Mathematics-and-Logic",
+  "stem": "Discrete-Mathematics-and-Logic",
+  "slides": 11
 }
