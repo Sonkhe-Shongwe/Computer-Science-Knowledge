@@ -1,6 +1,6 @@
 # 03 Third Year
 
-- Y3-01 | [Design Patterns](Design-Patterns/README.md) (RC1 locally verified; publication and approval pending)
+- Y3-01 | [Design Patterns](Design-Patterns/README.md) (RC1 cloud binaries published and hash verified; cloud visual review and owner approval pending)
 - Y3-02 | Software Architecture and System Design (planned)
 - Y3-03 | Advanced Databases and Distributed Data (planned)
 - Y3-04 | Concurrent and Distributed Computing (planned)
