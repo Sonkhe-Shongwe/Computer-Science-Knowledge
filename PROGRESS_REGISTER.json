@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 0,
+  "published": 1,
   "owner_approved": 0,
   "references": [
     {
@@ -144,9 +144,9 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "RC1 locally verified; approval and publication pending",
+      "status": "RC1 cloud binaries published and hash verified; cloud visual review and owner approval pending",
       "local_verified": true,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "version": "1.0-rc1",
       "slides": 12,
@@ -156,7 +156,16 @@
         "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
         "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
       },
-      "evidence": "portable rebuild: 12/12 pixel-identical pages at 72 dpi, text parity, structural validation passed; original visual review recorded in topic README"
+      "evidence": "portable rebuild: 12/12 pixel-identical pages at 72 dpi, text parity, structural validation passed; original visual review recorded in topic README",
+      "cloud_publication": {
+        "run_id": "46457096697",
+        "commit": "b4d8edf5027a950e1f51d83bac4c3c7b36662660",
+        "sha256": {
+          "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
+          "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+        },
+        "visual_review_pending": true
+      }
     },
     {
       "id": "Y3-02",
