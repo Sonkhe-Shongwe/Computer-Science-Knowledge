@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 QA accepted; Y2-02 v2 published and reviewed; v3 in production",
+    "P06": "active: Y2-01 and Y2-02 QA accepted; Y2-03 next",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -77,44 +77,18 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 9,
+  "verified_decks": 10,
   "published_decks": 10,
-  "qa_accepted_decks": 9,
+  "qa_accepted_decks": 10,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 104,
+  "accepted_slides": 116,
   "active_reference": {
-    "id": "Y2-02",
-    "title": "Data Structures",
-    "path": "02-Second-Year/Data-Structures/",
-    "source": "02-Second-Year/Data-Structures/build_v3.py",
-    "expected_slides": 12,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; v2 visual review requires shorter slide 6 takeaway",
-    "evidence": "02-Second-Year/Data-Structures/build-evidence-v3.json",
-    "revision": "v3",
-    "historical_review": "02-Second-Year/Data-Structures/visual-review.json",
-    "historical_publication_commit": "36756a42a5e2ea7e6200ac187af851603113f70d",
-    "failed_attempt": {
-      "run_id": "46486798570",
-      "job_id": "142088427622",
-      "trigger_commit": "3d8f80d02fd630a735a17564802245cdabcc6410",
-      "conclusion": "failure",
-      "stage": "Generate and validate active reference",
-      "error": "Request is not the active authorised reference",
-      "cause": "Builder requires exact progress-register status 'in production'; prior checkpoint used descriptive status.",
-      "correction": "Restore canonical status; preserve publication and QA history in separate fields. Do not modify builder or approval guards.",
-      "publication": "skipped; no v2 evidence present at failed HEAD"
-    },
-    "previous_revision": {
-      "revision": "v2",
-      "publication_commit": "981a8fb85e867e70f38031ac43a97c32aea8b86d",
-      "run_id": "46486798570",
-      "review": "02-Second-Year/Data-Structures/visual-review-v2.json",
-      "status": "revision required"
-    }
+    "id": "Y2-03",
+    "title": "Algorithms and Complexity",
+    "path": "02-Second-Year/Algorithms-and-Complexity/",
+    "status": "planned; next authorised reference"
   },
-  "next_action": "If v3 request has not been committed, trigger using production-request.json (stem Data-Structures-v3, revision v3, 12 slides). Verify completed run and exact frozen tree; independently hash all 14 assets and inspect changed slide(s), reuse only byte-identical previous renders. Record QA acceptance if all pass, then advance Y2-03. No concurrent main writes.",
+  "next_action": "Author Y2-03 source and coverage README under approved RC2, set exact register status 'in production', verify frozen tree, then trigger request; validate before moving Y2-04.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -123,5 +97,12 @@
     "visual_scope": "Prior full-page reviews reused for exact hash-matched renders; not a new visual inspection of 78 pages",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
     "native_windows_rendering": "untested"
+  },
+  "last_completed_reference": {
+    "id": "Y2-02",
+    "revision": "v3",
+    "publication_commit": "05eb4bbedf00fbc8b542c17ce346b163684436e5",
+    "run_id": "46489554038",
+    "evidence": "02-Second-Year/Data-Structures/visual-review-v3.json"
   }
 }

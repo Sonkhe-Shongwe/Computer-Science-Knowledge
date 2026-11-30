@@ -1,7 +1,7 @@
 # 02 Second Year
 
 - Y2-01 | [Object-Oriented Programming](Object-Oriented-Programming/README.md) (published and QA accepted)
-- Y2-02 | [Data Structures](Data-Structures/README.md) (v1 and v2 published; v3 in production; QA pending)
+- Y2-02 | [Data Structures](Data-Structures/README.md) (v3 published and QA accepted)
 - Y2-03 | Algorithms and Complexity (planned)
 - Y2-04 | Relational Database Design (planned)
 - Y2-05 | SQL and Querying (planned)

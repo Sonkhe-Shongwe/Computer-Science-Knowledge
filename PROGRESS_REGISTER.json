@@ -183,12 +183,12 @@
     {
       "id": "Y2-02",
       "title": "Data Structures",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Data-Structures/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "revision": "v3",
       "framework": "1.0-rc2",
       "v1": {
@@ -202,8 +202,8 @@
         "visual_review": "02-Second-Year/Data-Structures/visual-review.json",
         "status": "revision required"
       },
-      "evidence": "02-Second-Year/Data-Structures/visual-review-v2.json",
-      "production_detail": "V1 and V2 published and preserved; V3 source shortens slide 6 takeaway; QA pending",
+      "evidence": "02-Second-Year/Data-Structures/visual-review-v3.json",
+      "production_detail": "V3 QA accepted; v1 and v2 preserved as historical candidates",
       "v2_attempts": [
         {
           "run_id": "46486798570",
@@ -236,6 +236,15 @@
         },
         "visual_review": "02-Second-Year/Data-Structures/visual-review-v2.json",
         "status": "revision required"
+      },
+      "publication_commit": "05eb4bbedf00fbc8b542c17ce346b163684436e5",
+      "run_id": "46489554038",
+      "slides": 12,
+      "build_evidence": "02-Second-Year/Data-Structures/build-evidence-v3.json",
+      "publication_verification": "14/14 independent asset hashes matched; 12/12 visual checks passed",
+      "sha256": {
+        "pptx": "429245df997f8920bffad674626b1827699d6a56b405a17c6c0b70e7ebb59409",
+        "pdf": "0bb3dd373d0d98a3f21ed77e296b6349b0e229c97d3c66f72d70a6c2144d085d"
       }
     },
     {
@@ -443,8 +452,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 9,
-  "accepted_slides": 104,
+  "qa_accepted": 10,
+  "accepted_slides": 116,
   "locked_years": [
     {
       "decision": "D15",

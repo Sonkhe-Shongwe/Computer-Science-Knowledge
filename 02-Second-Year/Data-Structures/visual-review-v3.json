@@ -1,0 +1,59 @@
+{
+  "id": "Y2-02",
+  "revision": "v3",
+  "publication_commit": "05eb4bbedf00fbc8b542c17ce346b163684436e5",
+  "source_commit": "d4707f44a50ae2dd455c30e5944666915b667836",
+  "run_id": "46489554038",
+  "reviewed_pages": 12,
+  "inspection_method": "Slide 6 directly inspected; 11 remaining images independently SHA-256 matched against previously inspected v2/v1 renders.",
+  "readback_sha256": "14/14 matched; known-answer SHA-256 test passed",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 395,
+    "sha256": {
+      "pptx": "429245df997f8920bffad674626b1827699d6a56b405a17c6c0b70e7ebb59409",
+      "pdf": "0bb3dd373d0d98a3f21ed77e296b6349b0e229c97d3c66f72d70a6c2144d085d"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 character multisets, order-independent",
+  "example_tests": "Representative array, stack, deque, hash, heap, tree, trie and graph checks passed; 12 slides",
+  "spacing": "Pass; slide 6 takeaway contained in strip on one line with ample clearance; slide 5 and 8 fixes retained byte-identically.",
+  "technical_caveats": [
+    "Expected and amortised bounds assume the representations and conditions documented in README.",
+    "Representative checks are not formal complexity proofs.",
+    "Native Windows PowerPoint rendering untested."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Definitions, diagrams and bounds accurate within documented assumptions; introductory scope."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts included."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 12 verified renders pass visual gates."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear diagrams, code, tables and spacing."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical operation and workload choices."
+    }
+  },
+  "total": 99,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9"
+}
