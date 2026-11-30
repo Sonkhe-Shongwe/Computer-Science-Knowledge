@@ -1,0 +1,20 @@
+{
+  "id": "Y1-03",
+  "version": "v1",
+  "publication_commit": "bf76d16eeeebae10498fa4ce7eeea100fb3883a8",
+  "run_id": "46470697617",
+  "reviewed_pages": 11,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "13/13 matched",
+  "structural": "pass; 11 slides/pages, 330 native shapes",
+  "text_parity": "11/11 non-whitespace character multisets",
+  "example_tests": "Representative set, logic, counting and induction checks passed",
+  "visual_result": "revision required for spacing",
+  "findings": [
+    "Slides 2, 5, 6 and 10: note text sits immediately above takeaway strip with approximately 8–12 px clearance; increase to approximately 0.3 inches.",
+    "Other pages: no visible clipping or unintended overlap; header metadata clear. Slide 8 two-line rows are readable.",
+    "Slide 9: clarify that the induction hypothesis assumes the claim at arbitrary k, not merely n = k.",
+    "Slide 10: clarify fixed choice counts for the product rule."
+  ],
+  "status": "Not QA accepted; preserve original and verify v2"
+}
