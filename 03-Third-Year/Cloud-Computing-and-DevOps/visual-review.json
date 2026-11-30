@@ -1,0 +1,82 @@
+{
+  "id": "Y3-07",
+  "revision": "v1",
+  "publication_commit": "bb28a8156573a58e0cdc1b9065a5ade275a6a259",
+  "source_commit": "2b588c3e975286c6a984e983fe40f491211b9483",
+  "run_id": "46516764614",
+  "run_conclusion": "success",
+  "reviewed_pages": 12,
+  "inspection_method": "All 12 full-page published renders directly inspected.",
+  "readback_sha256": "14/14 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Cloud-Computing-and-DevOps/Cloud-Computing-and-DevOps.pptx": "b60dc84a95cc058bc693f1a56f494f30ef4aeedd0c39e6fb8f2357e9efab455e",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Cloud-Computing-and-DevOps.pdf": "4016e404daf9dd93ed03f3913d7b12473e866365be0d16c0a0268e178415eb85",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-01.png": "0c84e74b7748d2ff024674a492a1a758f41433b98cb32888e0b620160b1ae0f1",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-02.png": "e8ff04e5aaac70c0afeec9f86dab97a3c8de89763d96e170f94e6ac20e201ee8",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-03.png": "8ad487f89a46e5235faa0b40aa788fbc88ae87a5f189bd4632dcbed144971eef",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-04.png": "8c29dbe97fe87e7b310c96fcce603b25b0f3b219edcb96ba1049b45f3c84e5ff",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-05.png": "195e7f0334421a3365e80475dfcae44e7ab511ee939aadb18dbb5104d416f3f7",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-06.png": "96ea3de1758fdd7492fd60fb863238a8a61d51908027c8dd96ce150a6084ff27",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-07.png": "cdf90bf8b9945d20ab783a740a1ad1b877c7d57129b224e50c6dc5c9a9d3e5eb",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-08.png": "89b7f27dfbfcc235958805cf924e3b60ae15fed266ebd17f3ca65d4deb26bc98",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-09.png": "7d12d92ca0e2c0b5f11b238727e2c59dada01d45d305808fe8fa786ce62393bc",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-10.png": "e7b1eec5f9627067cc0d9d2c6d8810fc5bb979676e831a9ce2dcb3c4fd1b5a8d",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-11.png": "5bbdf9715d4977df04f673cd652cce04872aa1b5e4259ac317ee88137b6fc78c",
+    "03-Third-Year/Cloud-Computing-and-DevOps/Review/page-12.png": "da11dd0dbd67116830caa0b36451e6092cd39b3cc8d584d472d4a17a1d98c2aa"
+  },
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 353,
+    "sha256": {
+      "pptx": "b60dc84a95cc058bc693f1a56f494f30ef4aeedd0c39e6fb8f2357e9efab455e",
+      "pdf": "4016e404daf9dd93ed03f3913d7b12473e866365be0d16c0a0268e178415eb85"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 CI per-slide Unicode NFKC non-whitespace character multisets; not semantic equivalence",
+  "example_tests": "Illustrative cost total R200 verified; no provider quote or cloud deployment.\n/tmp/cs-reference-jypykz_t/Cloud-Computing-and-DevOps.pptx 12 353",
+  "findings": [
+    "All master-index topics present; service model responsibility matrix clearly caveated, VM/container comparison and delivery/rollback flows legible.",
+    "IaaS/PaaS/SaaS abbreviations not expanded on slide 2: Infrastructure, Platform and Software as a Service respectively. Slide 1 presents three of five NIST characteristics, not an exhaustive list (broad network access and resource pooling are the other two).",
+    "Slide 4 describes a running container; created or stopped containers also exist. IaC flow illustrates declarative tooling, not every imperative IaC approach.",
+    "Slide 7 two-line staging text has modest clearance, slide 9 footnote near banner; no clipping or material collision.",
+    "Slide 11 costs explicitly illustrative, R200 total arithmetic passed in CI. No paid cloud provisioning or real deployment."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Correct at reference depth with simplified container lifecycle and cloud characteristics."
+    },
+    "coverage": {
+      "score": 24,
+      "max": 25,
+      "reason": "Required topics present; service acronyms not expanded in slide."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Clear visual hierarchy; modest local clearance."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Legible throughout."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical release, recovery and cost decisions."
+    }
+  },
+  "total": 96,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI structural and arithmetic checks not independently rerun; published bytes independently verified.",
+    "No actual cloud deployment, provider price quote, or runtime benchmark."
+  ]
+}
