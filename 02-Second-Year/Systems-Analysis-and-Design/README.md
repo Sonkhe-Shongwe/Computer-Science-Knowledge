@@ -1,5 +1,5 @@
 # Y2-06 | Systems Analysis and Design
-Status: V1 published; V2 in production under D14; first year frozen under D15. Approved RC2 framework; 13 slides.
+Status: V1 and V2 published; V3 in production under D14; first year frozen under D15. Approved RC2 framework; 13 slides.
 ## Coverage
 | Slides | Concepts |
 |---|---|
@@ -12,3 +12,6 @@ Reference basis: [OMG UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/), [Agile Al
 
 ## V1 review and V2 revision
 Run 46496016614 passed structural and example checks; all 15 hashes independently matched and 13 full-page renders inspected. V2 increases activity and class diagram footer clearance, removes inherited shadows on native UML shapes and clarifies the validation title. [V1 PDF](Systems-Analysis-and-Design.pdf) | [V1 PPTX](Systems-Analysis-and-Design.pptx) | [Build evidence](build-evidence.json) | [Visual review](visual-review.json). Original outputs preserved; acceptance pending.
+
+## V2 review and V3 revision
+Run 46496883478 passed. All 15 hashes independently matched; slides 7, 8 and 13 directly inspected, 10 unchanged renders matched prior reviewed hashes. Spacing and title corrections pass. The renderer retained inherited shadows; V3 removes the local flat helper override and uses the approved framework's effect-clearing helper. [V2 PDF](Systems-Analysis-and-Design-v2.pdf) | [V2 PPTX](Systems-Analysis-and-Design-v2.pptx) | [V2 build](build-evidence-v2.json) | [V2 visual review](visual-review-v2.json). Both prior versions preserved; acceptance pending.

@@ -338,9 +338,9 @@
       "path": "02-Second-Year/Systems-Analysis-and-Design/",
       "qa_accepted": false,
       "framework": "1.0-rc2",
-      "production_detail": "V1 published and verified; V2 corrects diagram spacing, inherited shadows and validation title",
+      "production_detail": "V1 and V2 preserved; V2 spacing passed; V3 uses approved RC2 flat helper for native UML shapes",
       "expected_slides": 13,
-      "revision": "v2",
+      "revision": "v3",
       "v1": {
         "publication_commit": "456babcd4bc505a3c2538c6a546b4fdd365bc7d9",
         "run_id": "46496016614",
@@ -352,7 +352,18 @@
         "visual_review": "02-Second-Year/Systems-Analysis-and-Design/visual-review.json",
         "status": "revision required"
       },
-      "evidence": "02-Second-Year/Systems-Analysis-and-Design/visual-review.json"
+      "evidence": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v2.json",
+      "v2": {
+        "publication_commit": "3d4db5d56d627d27e76fa0e5a75a0305647a1850",
+        "run_id": "46496883478",
+        "slides": 13,
+        "sha256": {
+          "pptx": "5445d6200a6d5bf0d98b7aa84a80f55b291e1ca4609ba82645690edd9683166f",
+          "pdf": "b9182b3a9a825ce8d34635805a3a67d745d9449a0df728649783462357d09118"
+        },
+        "visual_review": "02-Second-Year/Systems-Analysis-and-Design/visual-review-v2.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y2-07",
