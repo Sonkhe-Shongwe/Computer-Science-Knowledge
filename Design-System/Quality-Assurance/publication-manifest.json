@@ -21,7 +21,7 @@
     "pixel_exact_pages_at_72dpi": 12
   },
   "source_published": true,
-  "binaries_published": false,
+  "binaries_published": true,
   "files_sha256": {
     "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png": "23ea0da44a4e4b603979946fc45f76b41fdc63190e4f4945386b3723b042d5d3",
     "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc",
@@ -75,5 +75,8 @@
       "cause": "non-fast-forward: remote main advanced after checkout",
       "generation_validation_passed": true
     }
-  }
+  },
+  "original_local_binary_publication_verified": false,
+  "files_sha256_scope": "Original local production package; not current cloud binary hashes. See cloud_publication.files_sha256 for the live published binaries.",
+  "current_publication_status": "All five cloud rebuild candidate binaries published and SHA-256 verified; visual review and owner approval pending."
 }
