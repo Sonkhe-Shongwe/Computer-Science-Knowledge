@@ -5,13 +5,13 @@
     "P01": "published and read-back verified",
     "P02": "28 proposed reference families published and read-back verified",
     "P03": "RC1 design specification and tokens published; six-layout generator and preview implemented locally and structurally validated; owner approval and source/binary upload pending",
-    "P04": "Original Design Patterns pilot preserved; full RC1 redesign pending",
+    "P04": "RC1 redesign generated locally: 12 slides, 23 GoF patterns, structural validation passed, all rendered slides visually inspected; owner approval and binary publication pending",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending"
   },
-  "next_action": "Review RC1 aesthetic preview, then rebuild the full Y3-01 Design Patterns reference using the RC1 framework. Upload source package contents and preview binaries to Design-System/ when supported; verify publication and obtain owner approval before bulk production.",
+  "next_action": "Owner reviews the redesigned Design Patterns RC1 PDF and confirms benchmark approval. Upload RC1 PPTX/PDF and design framework source when supported, verify files; then proceed to Y1-01 Programming Fundamentals. No bulk generation before approval.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -36,7 +36,7 @@
   },
   "verified_decks": 1,
   "published_decks": 0,
-  "notes": "RC1 framework exists locally. Original pilot remains unapproved and not published as binaries. No additional expenditure.",
+  "notes": "One distinct reference family locally verified, two versions of its pilot generated; zero published academic binaries. Original prototype preserved. No additional cost.",
   "design_system": {
     "version": "1.0-rc1",
     "layouts_tested": 6,
@@ -50,5 +50,22 @@
     "source_package_sha256": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
     "font_fallback": "Liberation Sans and Liberation Mono; IBM Plex unavailable",
     "limitations": "LibreOffice/Poppler tested, not Windows PowerPoint; visual QA remains manual; specialist diagram/chart components pending."
+  },
+  "pilot_rc1": {
+    "id": "Y3-01",
+    "path": "03-Third-Year/Design-Patterns/",
+    "version": "1.0-rc1",
+    "slides": 12,
+    "classic_patterns": 23,
+    "native_editable_objects": 535,
+    "structural_errors": 0,
+    "visual_review": "All 12 final pages inspected in rendered montage; label corrections made",
+    "owner_approved": false,
+    "binary_published": false,
+    "sha256": {
+      "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
+      "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
+    },
+    "limitations": "Conceptual not formal UML; Liberation fallback; LibreOffice/Poppler renderer, not native Windows PowerPoint."
   }
 }
