@@ -1,0 +1,57 @@
+{
+  "id": "Y2-09",
+  "framework": "1.0-rc2",
+  "source_commit": "e0e8cc0904e1dbb109d9f8c12a8b44e7fb4115b5",
+  "run_id": "46503013039",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 14,
+    "pdf_pages": 14,
+    "native_shapes": 396,
+    "sha256": {
+      "pptx": "0f71e4f56dc09fe91dda235925e59acba6c59ea87092588447f5856abdf408cf",
+      "pdf": "1be9bbf25dda91de65c059c25221fa301fe398d39f4efb0da2ea58d0dab9038e"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "IPv4 prefix, loopback TCP stream, HTTP status and JSON response assertions passed; 14 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "files_sha256": {
+    "02-Second-Year/Networking-and-Web-Fundamentals/Networking-and-Web-Fundamentals.pptx": "0f71e4f56dc09fe91dda235925e59acba6c59ea87092588447f5856abdf408cf",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Networking-and-Web-Fundamentals.pdf": "1be9bbf25dda91de65c059c25221fa301fe398d39f4efb0da2ea58d0dab9038e",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-01.png": "36dc9f601a3b5e7677ae647281071106a50e3af09fc194906935a770f31f23f2",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-02.png": "2cd01c4c4202bef6c26f0aeea0511447b50dda91135f1190912a7a29414cdff7",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-03.png": "da2f8828af5e3145728d1327162d8c61f0b529b2328c5fa1db09b9a035abaebc",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-04.png": "e513f795d40cfec535d38fa1de03c40530db2a199a868e4efdcc2dad0e975564",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-05.png": "cea07fdc43238ff11a79d0c88d36360760417b53e09d6bd8e68e2149ff363797",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-06.png": "14b2eaf3196ab3e51feda3d822faf3a44a1a234b2b83633542b77d1ad84978c8",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-07.png": "68d184c72b3f920be14490292a233c17ee54ffba20e202280ec634eaa1b2a2b8",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-08.png": "a4f855d500e2c8eeca76139d4d5e233555b54a8e341601565da082854c1f4928",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-09.png": "0b4e054b0d3aeeeb6747b3cd9919e711e78bfcdfe50b5e0c5b3ac20c02e8e6ab",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-10.png": "fd3cdb2c748a4f889221c1edcb786c7fa5249a01510ec02730ad09c7e1274c4d",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-11.png": "6547504cd3191e02ca368aeb191bdb64a748afaf1218920f5cc187906bc5d487",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-12.png": "5ad5cb5733c03147f95e9e2a32c98e047d9dad677622ea7499b64fff4259f8ad",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-13.png": "db8d1a5e3e919f6bfab35485c740a50174fb66b72d271db9d880eddd915787be",
+    "02-Second-Year/Networking-and-Web-Fundamentals/Review/page-14.png": "9058da77f77aa6d17eca319d9411ff8cac3164c98e562e018a8586024f0a210c"
+  }
+}
