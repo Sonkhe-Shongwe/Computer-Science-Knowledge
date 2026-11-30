@@ -95,7 +95,7 @@ cue(s,"State the domain explicitly; changing the domain can change the truth val
 s=page("Decision reference","Proof strategies","A proof establishes a claim for every case covered by its assumptions.")
 for i,(a,b,c) in enumerate([
 ("Direct","Assume P; derive Q.","Even + even is even."),
-("Contrapositive","Assume NOT Q; derive NOT P.","If n is odd, n squared is odd."),
+("Contrapositive","Assume NOT Q; derive NOT P.","Prove: n² even implies n even."),
 ("Contradiction","Assume the claim is false; derive an impossibility.","There is no greatest integer."),
 ("Counterexample","Exhibit one case that falsifies a universal claim.","2 is prime but not odd.")]):
     y=2.24+i*.89
