@@ -761,10 +761,15 @@
     {
       "id": "Y3-08",
       "title": "Data Analytics and Business Intelligence",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "03-Third-Year/Data-Analytics-and-Business-Intelligence/",
+      "framework": "1.0-rc2",
+      "expected_slides": 15,
+      "production_detail": "Source prepared; cloud generation and QA pending",
+      "qa_accepted": false
     },
     {
       "id": "Y3-09",
