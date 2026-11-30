@@ -4,15 +4,15 @@
   "phase": {
     "P01": "published and read-back verified",
     "P02": "28 proposed reference families published and read-back verified",
-    "P03": "RC1 design specification and tokens published; six-layout generator and preview implemented locally and structurally validated; owner approval and source/binary upload pending",
-    "P04": "RC1 redesign generated locally: 12 slides, 23 GoF patterns, structural validation passed, all rendered slides visually inspected; owner approval and binary publication pending",
+    "P03": "RC1 design specification, tokens, generator source and dependencies published and hash verified; preview binaries and owner approval pending",
+    "P04": "RC1 redesigned pilot locally verified; portable build source published and hash verified; original binaries and approval pending",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending",
-    "P04.1": "Curriculum area-level audit, hardened continuity and workflow completed; portable asset rebuild passed. Asset publication and explicit owner benchmark approval pending."
+    "P04.1": "Curriculum, documentation, workflow, portable rebuild and all seven required source paths verified; five binary assets and explicit benchmark approval pending"
   },
-  "next_action": "Owner merges Design-System and 03-Third-Year folders from CS-Knowledge-Production-Assets.zip into local repository, commits and pushes main; verify all asset paths and hashes against publication-manifest.json, then record explicit redesigned RC1 benchmark approval. Begin Y1-01 Programming Fundamentals only after both gates clear.",
+  "next_action": "Owner extracts CS-Knowledge-Remaining-Binaries.zip into local repository, commits and pushes main; verify five binary paths and SHA-256 against publication-manifest.json; record explicit redesigned RC1 benchmark approval. Then begin Y1-01. All seven required text source paths are already verified.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -50,7 +50,8 @@
     "owner_approved": false,
     "source_package_sha256": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
     "font_fallback": "Liberation Sans and Liberation Mono; IBM Plex unavailable",
-    "limitations": "LibreOffice/Poppler tested, not Windows PowerPoint; visual QA remains manual; specialist diagram/chart components pending."
+    "limitations": "LibreOffice/Poppler tested, not Windows PowerPoint; visual QA remains manual; specialist diagram/chart components pending.",
+    "source_files_published": true
   },
   "pilot_rc1": {
     "id": "Y3-01",
@@ -67,7 +68,8 @@
       "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
       "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
     },
-    "limitations": "Conceptual not formal UML; Liberation fallback; LibreOffice/Poppler renderer, not native Windows PowerPoint."
+    "limitations": "Conceptual not formal UML; Liberation fallback; LibreOffice/Poppler renderer, not native Windows PowerPoint.",
+    "build_source_published": true
   },
   "production_readiness": {
     "curriculum_area_mapping": "17/17 planned homes; not exhaustive CS2023/UNISA mapping",
@@ -79,9 +81,13 @@
     "asset_publication_verified": false,
     "benchmark_owner_approved": false,
     "remaining": [
-      "owner-local asset upload and hash verification",
+      "upload five original binary assets and verify their hashes",
       "explicit RC1 benchmark approval"
     ],
-    "next_reference": "Y1-01"
+    "next_reference": "Y1-01",
+    "source_publication_verified": true,
+    "source_paths_verified": 7,
+    "remaining_binary_archive": "CS-Knowledge-Remaining-Binaries.zip",
+    "remaining_binary_archive_sha256": "15537cc02911713868b2a6b643f77e75e7525c22277c7bb36270bc27c6b62825"
   }
 }
