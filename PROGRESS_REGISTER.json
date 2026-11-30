@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 7,
+  "published": 8,
   "owner_approved": 1,
   "references": [
     {
@@ -143,11 +143,21 @@
     {
       "id": "Y1-07",
       "title": "Development Tools",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "01-First-Year/Development-Tools/"
+      "path": "01-First-Year/Development-Tools/",
+      "qa_accepted": true,
+      "slides": 11,
+      "framework": "1.0-rc2",
+      "publication_commit": "be8f627a26bb466df863a002196b00ed3de07e90",
+      "run_id": "46477761437",
+      "evidence": "01-First-Year/Development-Tools/visual-review.json",
+      "sha256": {
+        "pptx": "c9d90af5343b1800626c0df931fc1b53d429283c4d88f98fc9ab210ce7c869b0",
+        "pdf": "82279d90aff4f99d1df7ff2a62963f4eaf0d14e15942ba78c5e1ccef7faea9d4"
+      }
     },
     {
       "id": "Y2-01",
@@ -357,5 +367,5 @@
     }
   ],
   "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
-  "qa_accepted": 7
+  "qa_accepted": 8
 }
