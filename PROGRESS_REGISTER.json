@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 3,
+  "published": 4,
   "owner_approved": 1,
   "references": [
     {
@@ -55,9 +55,17 @@
       "title": "Discrete Mathematics and Logic",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "01-First-Year/Discrete-Mathematics-and-Logic/"
+      "path": "01-First-Year/Discrete-Mathematics-and-Logic/",
+      "qa_accepted": false,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "bf76d16eeeebae10498fa4ce7eeea100fb3883a8",
+        "run_id": "46470697617",
+        "visual_review": "01-First-Year/Discrete-Mathematics-and-Logic/visual-review.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y1-04",
