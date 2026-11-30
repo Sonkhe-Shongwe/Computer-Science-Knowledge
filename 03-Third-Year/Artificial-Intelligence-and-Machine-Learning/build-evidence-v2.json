@@ -1,0 +1,63 @@
+{
+  "id": "Y3-10",
+  "framework": "1.0-rc2",
+  "source_commit": "9e52a3e4c60f66218186413dfdc95bf4081224bb",
+  "run_id": "46521585742",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 17,
+    "pdf_pages": 17,
+    "native_shapes": 485,
+    "sha256": {
+      "pptx": "7d8550ee970377ce28ca847cc9117db12b5e54963d88c7b5a9ca7904e972802f",
+      "pdf": "8f43b9c14e0c6b4c79fa3f83a72960af8169154ada72dfac475298ed0b22ee7a"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Displayed classification arithmetic: four assertions passed; path-cost example passed. No trained model or benchmark.\n/tmp/cs-reference-1swbm0mx/Artificial-Intelligence-and-Machine-Learning-v2.pptx 17 485",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "files_sha256": {
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Artificial-Intelligence-and-Machine-Learning-v2.pptx": "7d8550ee970377ce28ca847cc9117db12b5e54963d88c7b5a9ca7904e972802f",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Artificial-Intelligence-and-Machine-Learning-v2.pdf": "8f43b9c14e0c6b4c79fa3f83a72960af8169154ada72dfac475298ed0b22ee7a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-01.png": "9393b581efc268f8ed61e2b1c0936f25f2e53d274b3e26aa77ebd4e2f59b0676",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-02.png": "7f9979a836ceb34ee04bd3f935a50658a6ef041fc51976094bd274fbbf40cbd1",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-03.png": "dc9b085e6eab188d7b7588749438f8bb529b0514585085cfd0f527c7b70bc8d7",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-04.png": "a32709ca05a95e6cb183d357bb1f900cf680b597932e062b39c1b4934071831c",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-05.png": "dbf81e80edf54de36cb9b9a98610b873dc0d99f4e471bda34de29012ae13581e",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-06.png": "dc34dfe4a80da6f59b12481f77b325254eb0a3151f36e5cbfaf9cc5ef40947a7",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-07.png": "791195d8b8f386cc1d007b9e645a4380ea6b407d467194c13712369dc5f7725d",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-08.png": "9209038bef0ad9558d3051b61fb10133e66852241194a71524655bbf13025dd5",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-09.png": "31acfe7e963250cc6f9611a1e283895833dd90dd825518959a007721b5c88959",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-10.png": "bc18029fa701569b15b9b6b5852a286f5fe5541da41b7541268bf585b01b097a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-11.png": "eaeabef815514d7ac6066ad4fe947d7ead7e6c0e63ccb988dabefe1543d79204",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-12.png": "228ca3257be10694cd211a7bb23fc7e7549daf306c332af65ceab4089ca8d15a",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-13.png": "d08258ba4ab2ac3ae23c2f6ad75149f7342c6e3b79f8af0072faf0dffb4af09b",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-14.png": "d7d0183d21c35baa2ea400fa093ff8f27e1c60a22a6e7cf20dae6ab9a2c9881f",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-15.png": "ac64786908402d8b2243bc12b70356dcb1838cdd5096b20835c258a753779f2b",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-16.png": "3c6772ba622faaa2daf487835f376397609673901eae89f7eb23868819341a5c",
+    "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/Review-v2/page-17.png": "4bb608ba6a5e0d65bb38ca732eb5a4ec4b8eb46308657247b3f74fd0d3cf41e4"
+  }
+}
