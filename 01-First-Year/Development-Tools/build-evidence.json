@@ -1,0 +1,51 @@
+{
+  "id": "Y1-07",
+  "framework": "1.0-rc2",
+  "source_commit": "2c3dfcb285c64635e34f2299fc386f29a549302b",
+  "run_id": "46477761437",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 11,
+    "pdf_pages": 11,
+    "native_shapes": 303,
+    "sha256": {
+      "pptx": "c9d90af5343b1800626c0df931fc1b53d429283c4d88f98fc9ab210ce7c869b0",
+      "pdf": "82279d90aff4f99d1df7ff2a62963f4eaf0d14e15942ba78c5e1ccef7faea9d4"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Representative Bash pipeline, exit-status and Git merge tests passed; 11 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "files_sha256": {
+    "01-First-Year/Development-Tools/Development-Tools.pptx": "c9d90af5343b1800626c0df931fc1b53d429283c4d88f98fc9ab210ce7c869b0",
+    "01-First-Year/Development-Tools/Development-Tools.pdf": "82279d90aff4f99d1df7ff2a62963f4eaf0d14e15942ba78c5e1ccef7faea9d4",
+    "01-First-Year/Development-Tools/Review/page-01.png": "0c109edbc13a0d87ea255b763fb38258bbcf53b107a8b2c6f9d0c0ecde16b0b8",
+    "01-First-Year/Development-Tools/Review/page-02.png": "b4bc336c50ae6f70481c4ef2a5a7a7514cd4c39b337d6707cf99a99231961677",
+    "01-First-Year/Development-Tools/Review/page-03.png": "14d19f3ff266af96b0397dfdf79e70604e27d680edd4fc8b8d34a0ad0511a2fb",
+    "01-First-Year/Development-Tools/Review/page-04.png": "9793f30b5d5c1a0e0bc7bd998150a0145ca23807cb9d8e856a4aad30e7e11f1b",
+    "01-First-Year/Development-Tools/Review/page-05.png": "56bf6f29c880024ad4ca6a55e4369c0f4358fffc6ae20dbf6c4f7eb1f843dd4e",
+    "01-First-Year/Development-Tools/Review/page-06.png": "b929a0fdf566b1d8cd24d6269469db9707cf99769e37be040d298c23e959406a",
+    "01-First-Year/Development-Tools/Review/page-07.png": "9d6e7e64348a4ee39ecafe48cfacdd8a092dbf325df13a98f19688143df9bf14",
+    "01-First-Year/Development-Tools/Review/page-08.png": "21a3542645a68b3e533a2abde3a74f55b366ca2833f34132f32a3004a7f700c2",
+    "01-First-Year/Development-Tools/Review/page-09.png": "96ee542c074c121322146f1c2c22e5cf8d370dd22491dde619d358de46dcf770",
+    "01-First-Year/Development-Tools/Review/page-10.png": "4d180c2bc581b9dcf852e03e7118b463ba331381d0af0c09acde6da52f0e7a9f",
+    "01-First-Year/Development-Tools/Review/page-11.png": "0d739270d2aaebeaa076c1735d884c9851956f86db1a7fa4149e81a7a56afad7"
+  }
+}
