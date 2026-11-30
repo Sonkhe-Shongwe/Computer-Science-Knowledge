@@ -7,6 +7,8 @@
 - D06 RC1 editorial visual system implemented and locally tested. Owner approval of final redesigned pilot not yet recorded; do not infer from authorisation to prepare infrastructure.
 - D07 Keep 28 reference families, with added coverage following area-level CS2023 audit. Specialist topics receive overview treatment, not exhaustive curriculum. Proposed engineering judgement.
 - D08 Portable rebuild verified in the tested Linux environment. Original binary hashes retained; no claim of byte-identical rebuild or native Windows rendering.
-- D09 Direct Git from generation environment failed DNS resolution; connector supports repository text operations but no direct local-file bridge verified. Owner-local upload package is the current publication route. Do not claim package assets published before read-back.
+- D09 Direct Git from generation environment failed DNS resolution; connector supports repository text operations but no direct local-file bridge verified. Owner-local upload was the original fallback route; superseded by D10 for routine publication. Do not claim package assets published before read-back.
 
 - D10 Owner authorised GitHub Actions cloud generation on the now-public repository. Standard hosted Linux runner only; no personal token, paid runner or private source exposure. Cloud rebuild candidates may differ from original local binary hashes; preserve both provenance records. Structural validation alone does not confer visual or owner approval. Manual upload remains fallback.
+
+- D11 Cloud build #1 failed only at non-fast-forward push while main advanced; build #2 (run 46457096697) published all five candidate binaries, independently hash verified. Preserve evidence and avoid concurrent main writes during publishing. Cloud visual review and explicit benchmark approval remain open; the proven benchmark workflow is not yet a general production workflow.
