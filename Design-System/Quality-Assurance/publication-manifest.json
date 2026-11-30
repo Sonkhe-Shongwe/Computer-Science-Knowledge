@@ -1,0 +1,39 @@
+{
+  "archive": "CS-Knowledge-Production-Assets.zip",
+  "sha256": "5c1a583bbcd755ffa10242b64880b3ae339db76d2e9ee13fd292170257dc3630",
+  "python": "3.13.5",
+  "python_pptx": "1.0.2",
+  "pymupdf": "1.26.7",
+  "libreoffice": "25.2.3.2",
+  "working_directory": "/tmp",
+  "preview": {
+    "slides": 6,
+    "shapes": 213,
+    "structural_errors": 0,
+    "text_parity": true,
+    "pixel_exact_pages_at_72dpi": 6
+  },
+  "pilot": {
+    "slides": 12,
+    "shapes": 535,
+    "structural_errors": 0,
+    "text_parity": true,
+    "pixel_exact_pages_at_72dpi": 12
+  },
+  "source_published": false,
+  "binaries_published": false,
+  "files_sha256": {
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png": "23ea0da44a4e4b603979946fc45f76b41fdc63190e4f4945386b3723b042d5d3",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
+    "03-Third-Year/Design-Patterns/build_design_patterns.py": "df994147c0f458c141bb021757897ef1085fdd605d60193770167ff24ccd1366",
+    "Design-System/Design-Tokens/tokens.json": "d4df90bf35b6b1ba3dcd929dedd6aaf3f7d1b02aff07dbf9a2b2aa3177bd5493",
+    "Design-System/Generator/demo.py": "c6106d39e649efa431f28661346976178f5e8427480e5c5b71b02bfca1b30a27",
+    "Design-System/Generator/export.py": "f05873eae461f6089c6f904e5236a4245ad037d3a505dbdc9e20ad19bd0ec137",
+    "Design-System/Generator/framework.py": "9da64408d823fc3bf1c3bd909ad92a28f7633df8481e50b68c0341eb76b3923d",
+    "Design-System/Quality-Assurance/validate.py": "ecc36e95d31f9793ab590f35247ef0bd58deca8ae53ef35843a3d2a1fc8be244",
+    "Design-System/Templates/CS-Design-System-Preview.pdf": "46d087d4c8617f882269006a9decbd0e82144bb9bac6b56853c07592aebe252d",
+    "Design-System/Templates/CS-Design-System-Preview.pptx": "3bf25c1f0e1288bd3f01741f1625a33aabfc8be344d403e28f3fd5e6899268d1",
+    "Design-System/requirements.txt": "dc82630c31e946ccb6b85d3efe037fef6253232c8a2281f213ffb9029f89e5f9"
+  }
+}
