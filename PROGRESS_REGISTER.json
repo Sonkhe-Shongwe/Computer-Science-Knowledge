@@ -3,15 +3,16 @@
   "reference_families": 28,
   "locally_verified": 1,
   "published": 1,
-  "owner_approved": 0,
+  "owner_approved": 1,
   "references": [
     {
       "id": "Y1-01",
       "title": "Programming Fundamentals",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "01-First-Year/Programming-Fundamentals/"
     },
     {
       "id": "Y1-02",
@@ -144,10 +145,10 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "RC2 published, structural and visual design review passed with documented refinements; owner approval pending",
+      "status": "RC2 approved by owner; published and visually reviewed",
       "local_verified": true,
       "published": true,
-      "owner_approved": false,
+      "owner_approved": true,
       "version": "1.0-rc1",
       "slides": 12,
       "coverage": "23 GoF patterns",
@@ -173,7 +174,7 @@
       "rc2": {
         "source": "03-Third-Year/Design-Patterns/build_design_patterns_rc2.py",
         "expected_slides": 15,
-        "status": "published; 15 pages visually reviewed; owner approval pending",
+        "status": "approved",
         "slides": 15,
         "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
         "run_id": "46461929443",
@@ -182,7 +183,7 @@
           "pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
         },
         "review_evidence": "Design-System/Quality-Assurance/rc2-visual-review.json",
-        "owner_approved": false
+        "owner_approved": true
       },
       "current_candidate": "1.0-rc2"
     },
