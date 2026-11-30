@@ -1,0 +1,53 @@
+{
+  "id": "Y3-09",
+  "framework": "1.0-rc2",
+  "source_commit": "0c68373c552bac28796033d52b414ed8d523713f",
+  "run_id": "46519624651",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 342,
+    "sha256": {
+      "pptx": "0400d5319a9d2ed2d63b25bec6615a15480fff96de70513391a0d1e0b8ba4a7c",
+      "pdf": "06f5d3fb335f55375b594fb5871ac6a36ae66c52d7f9529e284a952adbea89c0"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Displayed SQLite upsert: replay, older version and new key assertions passed. No distributed delivery guarantee.\n/tmp/cs-reference-2ho358yk/Data-Engineering.pptx 12 342",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "03-Third-Year/Data-Engineering/Data-Engineering.pptx": "0400d5319a9d2ed2d63b25bec6615a15480fff96de70513391a0d1e0b8ba4a7c",
+    "03-Third-Year/Data-Engineering/Data-Engineering.pdf": "06f5d3fb335f55375b594fb5871ac6a36ae66c52d7f9529e284a952adbea89c0",
+    "03-Third-Year/Data-Engineering/Review/page-01.png": "8f3346b4f0180072e61532e2a3f9e1e18efdcc81727e8a1f692712f5de192438",
+    "03-Third-Year/Data-Engineering/Review/page-02.png": "3c8c0bf1bab208d01886e15b5cf8dbd736f4bf8ffdc01fe87f44237e31b8886e",
+    "03-Third-Year/Data-Engineering/Review/page-03.png": "aba04ec2e570624198c54c6e7935181ca5605a17024b290b70910bcff07de92d",
+    "03-Third-Year/Data-Engineering/Review/page-04.png": "db3c6b85043f4644ca7601ca6b12d0edfbf067fa4a1af43d6af45a046b76855a",
+    "03-Third-Year/Data-Engineering/Review/page-05.png": "c1b08b223615fb698ca189412a78e9fe95fb80bb03d6bae703125c212ed92c9c",
+    "03-Third-Year/Data-Engineering/Review/page-06.png": "664f0eef3ff4c50b4ea19b29b8881c7a530e9d3b570cf4b62d62da83dd428af8",
+    "03-Third-Year/Data-Engineering/Review/page-07.png": "858b0064fb6e97af06622990c65e317ff1d3b2e038f5de3afdae1a34121105a7",
+    "03-Third-Year/Data-Engineering/Review/page-08.png": "4258be41c6394cc66aa4cb4c1f6fa5f4c889d3021d09b608823c14600089e96a",
+    "03-Third-Year/Data-Engineering/Review/page-09.png": "40e4fdb0f9d62f7f109357618c718ff5f909308b4ae991de7f37618f750359eb",
+    "03-Third-Year/Data-Engineering/Review/page-10.png": "90f1871780c9966cfa74ca8fa52df02b2086806ac1c52780c4c9e6efbf7aab4e",
+    "03-Third-Year/Data-Engineering/Review/page-11.png": "fbf3451a3fc70674531706de3591c2c3e27e6f3afba3adeb5a453aa556521a08",
+    "03-Third-Year/Data-Engineering/Review/page-12.png": "1d12a3e09dcc1c0d36d08fa197f3b0796cea6569baeab7a8975ee5bf6ce01b58"
+  }
+}
