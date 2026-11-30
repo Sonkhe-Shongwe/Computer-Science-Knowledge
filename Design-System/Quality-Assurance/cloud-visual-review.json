@@ -4,16 +4,24 @@
   "run_id": "46457096697",
   "reviewed_asset": "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png",
   "git_blob": "06925d3b6a2889e94eff6818e58949825559d8d4",
-  "method": "Inspected cloud-generated overview image retrieved directly from the immutable publication commit through GitHub connector.",
+  "method": "Inspected the 18 individual 1601 x 900 PNG renders retrieved from the immutable render commit. Render workflow checked source PDF hashes against the published CI manifest.",
   "slides_overview_inspected": 12,
-  "preview_full_pages_inspected": 0,
-  "pilot_full_pages_inspected": 0,
+  "preview_full_pages_inspected": 6,
+  "pilot_full_pages_inspected": 12,
   "findings": [
-    "Consistent page hierarchy, colour and diagram placement across overview; all 12 slides visible.",
-    "Three-column slides are relatively dense. Verify labels, use/trade-off separation and interview strips at normal viewing size before acceptance."
+    "Preview 04: connector lines run through branch labels.",
+    "Preview 06: two-line hash map trade-off sits close to row separator.",
+    "Preview: inherited shadows add visual clutter.",
+    "Pilot 02, 06, 08: wrapped trade-offs end very close to interview strip.",
+    "Pilot 03, 04, 11: dense three-column pattern detail; insufficient definition/diagram/footer breathing room.",
+    "Pilot 09: Mediator bottom node and connector sit close together.",
+    "Pilot 12: wrapped first-row text close to separator."
   ],
-  "status": "partial visual review; full visual QA pending",
-  "blocker": "Container cannot resolve raw.githubusercontent.com; web retrieval of exact public PDFs failed. Connector returns binary base64 but direct PDF rendering bridge is unavailable. Overview PNG can be inspected; it cannot establish full-resolution PDF review.",
+  "status": "All 18 full-page images inspected; visual acceptance failed under D12; correction required.",
+  "blocker": null,
   "owner_approved": false,
-  "next_action": "Retrieve exact cloud preview and benchmark PDFs through a supported file bridge or have owner attach both downloaded GitHub PDFs; verify their SHA-256 against cloud publication manifest, inspect all 18 pages at normal size, record findings and obtain explicit benchmark approval."
+  "next_action": "Build and visually review the separate RC2 candidate; preserve RC1 artifacts and evidence.",
+  "full_page_render_commit": "dc6187d002c134151af0900c51e247aab8c951d2",
+  "render_manifest": "Design-System/Quality-Assurance/Cloud-Review/render-manifest.json",
+  "render_dpi": 120
 }
