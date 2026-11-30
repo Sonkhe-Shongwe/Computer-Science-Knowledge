@@ -53,18 +53,27 @@
     {
       "id": "Y1-03",
       "title": "Discrete Mathematics and Logic",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "01-First-Year/Discrete-Mathematics-and-Logic/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "revision": "v2",
       "v1": {
         "publication_commit": "bf76d16eeeebae10498fa4ce7eeea100fb3883a8",
         "run_id": "46470697617",
         "visual_review": "01-First-Year/Discrete-Mathematics-and-Logic/visual-review.json",
         "status": "revision required"
+      },
+      "slides": 11,
+      "framework": "1.0-rc2",
+      "publication_commit": "b9eca9baf6b6abe9cfbadfe08ea6611332250cc0",
+      "run_id": "46471639105",
+      "evidence": "01-First-Year/Discrete-Mathematics-and-Logic/visual-review-v2.json",
+      "sha256": {
+        "pptx": "512ce8b76facfb710fd687aed903bd0c225414f500472bb4d0cb12335728c27b",
+        "pdf": "71d5e384158d46ed682c93dbab030fa85067008f9d5ddb654209c79bca04c638"
       }
     },
     {
@@ -307,5 +316,5 @@
     }
   ],
   "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
-  "qa_accepted": 3
+  "qa_accepted": 4
 }
