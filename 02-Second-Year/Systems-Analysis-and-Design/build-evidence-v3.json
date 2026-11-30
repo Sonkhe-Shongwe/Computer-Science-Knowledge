@@ -1,0 +1,55 @@
+{
+  "id": "Y2-06",
+  "framework": "1.0-rc2",
+  "source_commit": "2e19ae44415ee999a171610db49905eab0401bdf",
+  "run_id": "46497673388",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 13,
+    "pdf_pages": 13,
+    "native_shapes": 414,
+    "sha256": {
+      "pptx": "8b24b79c1b2bd8b247e4632bf3d8834317b1b5d991afdef2c2d0fbc76988bb85",
+      "pdf": "884c38a9541ab6b06fd11c298cfb1d4b4c46e1c216d0b4429cde52c1f38788f2"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Trace completeness and sequential reservation scenario checks passed; 13 slides; no live load or usability test",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "files_sha256": {
+    "02-Second-Year/Systems-Analysis-and-Design/Systems-Analysis-and-Design-v3.pptx": "8b24b79c1b2bd8b247e4632bf3d8834317b1b5d991afdef2c2d0fbc76988bb85",
+    "02-Second-Year/Systems-Analysis-and-Design/Systems-Analysis-and-Design-v3.pdf": "884c38a9541ab6b06fd11c298cfb1d4b4c46e1c216d0b4429cde52c1f38788f2",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-01.png": "6f0333e692539a33cd309231d3d2e517379f961a1b90fd90e7c90b57b0f09d70",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-02.png": "6b1641f85a0fddbf617be5d41a4f9690607bd176684c4c23d8ab5758d1c04fd5",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-03.png": "1b7aa452f1b5cc7bcccf72def6e80da06dc9eec4ecfc587b491e4b18e237bae3",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-04.png": "df9cefbfb21f6e2fa9688533b03698cc8e3604fa20e966dcf3b6b5c2ce96f5f5",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-05.png": "b598fabbb396dac8907f5a22a4c2c54312eb79302019c5674cb500272aa0e5b6",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-06.png": "3969ab1f8053300fc3e6300d4a367e1eab074db98c7add36b3378c9666763bd1",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-07.png": "cbc8d8319ad5bd419600b400bdb81856179f80d76032c65784f628468a874e33",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-08.png": "eeacf98f82e9a1f2731f57574e56ea0926e929e9541098b77ce3cbe50b985d83",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-09.png": "a37bc34e97e5766bfdc14dc0dba0c7c04aa59b56b291b3d613fd6826c84ac144",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-10.png": "9e8fadc6689fb5efa288ece6a08afcf9f1141cdfd103e1223ba9a6ea2d2f9d0d",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-11.png": "28c718addde7fd85689b0c137320e1edc28f494d8008c99eaf5e00c5f1dffb59",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-12.png": "7a0537906fbe09140af8164e65189280c02d3abdf7854e969c82e2d4b69b8fa1",
+    "02-Second-Year/Systems-Analysis-and-Design/Review-v3/page-13.png": "68181a52ad2287da0bb82c70bb603d846019607a3b34745ae1d1d8801a6d42f8"
+  }
+}
