@@ -2,20 +2,28 @@
   "schema_version": 1,
   "project": "Computer-Science-Knowledge",
   "phase": {
-    "P01": "foundation files prepared",
-    "P02": "proposed curriculum indexed",
-    "P03": "draft design standard",
-    "P04": "pilot pending",
+    "P01": "published and read-back verified",
+    "P02": "28 proposed reference families published and read-back verified",
+    "P03": "pilot visual style implemented; owner approval pending",
+    "P04": "11-slide pilot generated locally and render-reviewed; binary publication and owner approval pending",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending"
   },
-  "next_action": "Verify foundation commit, produce and render-check Design Patterns PPTX and PDF, then request owner review before bulk production.",
+  "next_action": "Owner reviews Design Patterns pilot and uploads the two supplied binaries to the pilot directory on main (or authorises a supported upload route). Verify both files and approval before bulk generation. Revise pilot if requested.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
-    "owner_approved": false
+    "owner_approved": false,
+    "slides": 11,
+    "classic_patterns": 23,
+    "local_verified": true,
+    "binary_published": false,
+    "sha256": {
+      "pptx": "23dacada1ca916793d4a103330f6f5776a283161e76649d549c05c4ae51fc506",
+      "pdf": "3a4d8cdeafc7490cc2befaa5c825cc09930d7519b1f9fdc615ef0d28c045f5e3"
+    }
   },
   "constraints": {
     "cost_ZAR": 0,
@@ -26,7 +34,7 @@
     "slide_ceiling": 20,
     "exceptions_require_approval": true
   },
-  "verified_decks": 0,
+  "verified_decks": 1,
   "published_decks": 0,
-  "notes": "No academic deck claimed complete. Year mapping is provisional."
+  "notes": "Foundation read-back verified. The pilot is locally generated and visually reviewed, not yet published as binaries or approved. Year mapping is provisional. No additional cost incurred."
 }
