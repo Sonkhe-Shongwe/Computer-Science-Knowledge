@@ -1,0 +1,59 @@
+{
+  "id": "Y3-02",
+  "framework": "1.0-rc2",
+  "source_commit": "df44c35867794b8b56f519cedc0ecd4a5947019b",
+  "run_id": "46510753080",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 449,
+    "sha256": {
+      "pptx": "a60a62f6702b7e67a40fa713ebee68478226036dea97c6319c37bc094f77130f",
+      "pdf": "71f0518c98d589c431cce7a4edddc421d68e8be5492f5cab10b5de7163e6a7e7"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Illustrative 30-day availability arithmetic assertion passed; no runtime system benchmark.\n/tmp/cs-reference-tv2ha7t_/Software-Architecture-and-System-Design.pptx 15 449",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "files_sha256": {
+    "03-Third-Year/Software-Architecture-and-System-Design/Software-Architecture-and-System-Design.pptx": "a60a62f6702b7e67a40fa713ebee68478226036dea97c6319c37bc094f77130f",
+    "03-Third-Year/Software-Architecture-and-System-Design/Software-Architecture-and-System-Design.pdf": "71f0518c98d589c431cce7a4edddc421d68e8be5492f5cab10b5de7163e6a7e7",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-01.png": "451f3bce8de69d3b432e4cc13aea4bcb27f3c5ac6eeb1e7faab5b25b9b822839",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-02.png": "eaec7d4219ee34a2f1fb013336c368f3c7c63580e43b11537ee2489f5f112a3e",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-03.png": "a9f731a066cd2a18e28dbac3e5454d228de6aeaf8aa08abbc89b5f2b19332aa4",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-04.png": "93bf99dcbe7519247f6b3a59f271184996862eee544bbc17f14d77b6e2b23cc5",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-05.png": "319309c530650f47340c793c93e54ae8544e5ffaa61e2f2a582f46776b4947a0",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-06.png": "9ec87a3dcb76a62e38554e4a3e1b14978945f6eccb80baa72e627a6af011e2ec",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-07.png": "9d3eef580d4e658df7bf6cfc24f367446a1ac44cc60e2a36d9d3798a8eaa13d0",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-08.png": "c02d7964e0b76b37d9f5d0ae3d67871590127b54269c04f0c33bffe6eb261ade",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-09.png": "e53ab599fab535b31d17c90229223a5d1f7df554b4c226a2e730188bfa11467f",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-10.png": "df993ff3b528c72fdde390e60044225af51838bc263497e7ebb6494a6357e6f7",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-11.png": "4668941cb07dad03f417daaff200a1585c175e1cc9096be812b58614ffc002bf",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-12.png": "51730210945d3b5b4eaa7d47ff76c71d0b1ee73bd74b3cbdb4a727a0ed6fde68",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-13.png": "413cb7bb3ca68dd1d7a0466236b4aa510e1d0c25abe4baa59918e0186c153917",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-14.png": "821906edfed34b6eb5f4fc4172ff6e8c6f586beb4768182f597140acf4d027c4",
+    "03-Third-Year/Software-Architecture-and-System-Design/Review/page-15.png": "9aef11dcf7b6a672d48f2133c4a87a09c4a0e7f4a56c1a6e584792418a9f4e92"
+  }
+}
