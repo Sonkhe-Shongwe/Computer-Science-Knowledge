@@ -1,0 +1,18 @@
+{
+  "id": "Y1-02",
+  "version": "v1",
+  "publication_commit": "6c3f2657fd447e281edc564c20a4406bd80ddb1d",
+  "run_id": "46465389698",
+  "reviewed_pages": 9,
+  "readback_sha256": "11/11 matched",
+  "structural": "pass; 9 slides/pages, 254 native shapes",
+  "text_parity": "9/9 character multisets",
+  "example_tests": "Boundary and invariant example checks passed",
+  "visual_result": "revision required",
+  "findings": [
+    "All nine slides: upper-right reference metadata wraps into the header divider; body spacing, diagrams and tables remain clean.",
+    "Slide 4 postcondition should specify the threshold rule directly.",
+    "Slide 7 should explicitly identify the invariant, demonstrate maintenance and state the decreasing variant n-i."
+  ],
+  "status": "Not QA accepted; preserve v1 and rebuild v2"
+}
