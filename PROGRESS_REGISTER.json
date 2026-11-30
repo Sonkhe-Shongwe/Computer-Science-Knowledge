@@ -144,7 +144,7 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "RC1 cloud binaries published and hash verified; cloud visual review and owner approval pending",
+      "status": "Cloud binaries published and hash verified; 12-slide overview reviewed, full visual QA and approval pending",
       "local_verified": true,
       "published": true,
       "owner_approved": false,
@@ -165,7 +165,8 @@
           "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
         },
         "visual_review_pending": true,
-        "structural_validation": "passed"
+        "structural_validation": "passed",
+        "visual_review_evidence": "Design-System/Quality-Assurance/cloud-visual-review.json"
       },
       "sha256_scope": "Historical local RC1 binaries; current published hashes in cloud_publication.sha256."
     },
