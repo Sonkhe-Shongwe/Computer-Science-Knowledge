@@ -1,0 +1,49 @@
+{
+  "id": "Y1-05",
+  "framework": "1.0-rc2",
+  "source_commit": "0d8b527074c91dd8a699521b3ab1dbae28282eb5",
+  "run_id": "46473896118",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 10,
+    "pdf_pages": 10,
+    "native_shapes": 291,
+    "sha256": {
+      "pptx": "11d422281367abe78fc2248392166dd17f23832f3ece6faf9b7db56733ac36db",
+      "pdf": "022a2f1925bc672414d7eda0549c76437d35d98ff939f27a2142c913af06cdba"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Qualitative business scenarios; no executable examples claimed; 10 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "files_sha256": {
+    "01-First-Year/Information-Systems-and-Business/Information-Systems-and-Business.pptx": "11d422281367abe78fc2248392166dd17f23832f3ece6faf9b7db56733ac36db",
+    "01-First-Year/Information-Systems-and-Business/Information-Systems-and-Business.pdf": "022a2f1925bc672414d7eda0549c76437d35d98ff939f27a2142c913af06cdba",
+    "01-First-Year/Information-Systems-and-Business/Review/page-01.png": "630f17ad967bd09a8ad33b75063860c393f442cd55f7b6110a596c90fe3cc927",
+    "01-First-Year/Information-Systems-and-Business/Review/page-02.png": "38c9fc4d165950e97d1deb7bd802834d959bdf6eb653a306ec1c41c934e4c6f8",
+    "01-First-Year/Information-Systems-and-Business/Review/page-03.png": "cbeb080817eea722d7211b2956e5e5de4df924c7281b318fe5baa4ba1b9b6964",
+    "01-First-Year/Information-Systems-and-Business/Review/page-04.png": "9c778fbf3aa0642effb2c1de2f4b88b5c1a5acdd3f8cc72c3312986f88d5d3d0",
+    "01-First-Year/Information-Systems-and-Business/Review/page-05.png": "fe2febe55bc74c62b6b037ac5d4fcb9bd505cf1c8a38413a6325047a92cfebfa",
+    "01-First-Year/Information-Systems-and-Business/Review/page-06.png": "aee165ec5381cf8ff27297200fda6e893f5cd4243caa768e1a3da0a76c58b2c3",
+    "01-First-Year/Information-Systems-and-Business/Review/page-07.png": "4ff5f91f71dc5078defe987a7a26562d022801705e79e73a315171574d7996bc",
+    "01-First-Year/Information-Systems-and-Business/Review/page-08.png": "8dfb0e61bd41c83469cf86dea3e34b4d46677ee523c0eb1fc8e9837fd123e277",
+    "01-First-Year/Information-Systems-and-Business/Review/page-09.png": "4818ccd218ee202827521d83c11bcf324f49ef222d4549d016184ce24ba5826c",
+    "01-First-Year/Information-Systems-and-Business/Review/page-10.png": "86e57644c3d694e0739beb4af1c19e328729d055d5c1bc4267374edca26759b5"
+  }
+}
