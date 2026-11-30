@@ -1,6 +1,6 @@
 # Y3-01 | Design Patterns
 
-## Approved reference: RC2
+## Current accepted reference: RC2 (owner-approved benchmark)
 [PDF](Design-Patterns-RC2.pdf) | [PowerPoint](Design-Patterns-RC2.pptx) | [Build evidence](../../Design-System/Quality-Assurance/rc2-build.json) | [Visual review](../../Design-System/Quality-Assurance/rc2-visual-review.json)
 15 slides, 23 GoF patterns, 571 native editable shapes. Cloud run 46461929443; publication commit fe28c531014f78dbf8993ed6821aa476858ad569. Explicitly owner-approved under D13; 15/15 pages reviewed. Minor refinements and limitations remain documented in the review.
 
@@ -27,3 +27,6 @@ Build #2 (run 46457096697) published the RC1 cloud rebuild PPTX/PDF and overview
 [PDF](Design-Patterns-RC2.pdf) | [PowerPoint](Design-Patterns-RC2.pptx). Run 46461929443 succeeded; publication commit fe28c531014f78dbf8993ed6821aa476858ad569. 15 slides, 23 GoF patterns, 571 editable native shapes, zero structural errors. All 15 pilot pages inspected individually; design review passed with minor local spacing refinements documented in ../../Design-System/Quality-Assurance/rc2-visual-review.json. Owner approval was subsequently recorded in D13. RC1 preserved as historical evidence.
 
 Owner explicitly approved RC2 on 2026-11-30 (D13). This is the approved benchmark; historical RC1 status above does not govern production.
+
+## V2 production update (owner-requested)
+The approved RC2 files and original benchmark evidence remain unchanged. V2 is a distinct 19-slide candidate, retaining all 23 GoF patterns, using the same approved framework. Separate Factory Method, Abstract Factory, Chain of Responsibility and Command for diagram breathing room; refine paired-panel text spacing and definitions; add two executable Python examples (Strategy and Adapter). Diagrams remain conceptual, not formal UML. Source: [build_v2.py](build_v2.py). Reference basis: Gamma, Helm, Johnson and Vlissides, *Design Patterns: Elements of Reusable Object-Oriented Software* (1994), with original examples. Strategy uses callable injection and illustrative integer pricing, not a financial calculation policy. Adapter translates whole rand units to cents; no actual payment is executed. The tests execute the displayed snippets and assert delegation, units and outcomes, not complete GoF correctness. Flyweight intrinsic state is shared and generally immutable; extrinsic state is supplied by the caller. Candidate is not yet QA accepted or individually owner-approved. Existing approved release remains current until successful QA; owner approval applies specifically to the historical RC2 benchmark.

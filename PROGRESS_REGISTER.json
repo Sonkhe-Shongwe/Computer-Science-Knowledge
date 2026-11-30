@@ -493,7 +493,7 @@
     {
       "id": "Y3-01",
       "title": "Design Patterns",
-      "status": "QA accepted; RC2 explicitly owner-approved",
+      "status": "in production",
       "local_verified": true,
       "published": true,
       "owner_approved": true,
@@ -547,7 +547,25 @@
       "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
       "run_id": "46461929443",
       "framework": "1.0-rc2",
-      "local_verified_scope": "Historical RC1 local verification; current RC2 independently cloud hash verified"
+      "local_verified_scope": "Historical RC1 local verification; current RC2 independently cloud hash verified",
+      "revision": "v2",
+      "candidate_status": "source prepared; verification pending",
+      "expected_slides": 19,
+      "production_detail": "Owner-requested update; approved RC2 baseline remains current accepted release pending V2 QA",
+      "accepted_release": {
+        "version": "1.0-rc2",
+        "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
+        "run_id": "46461929443",
+        "slides": 15,
+        "owner_approved": true,
+        "qa_accepted": true,
+        "sha256": {
+          "pptx": "d56e9afaa7a61a3c44ec0225db8567c602746e8cb2b12ac5dc24398d7d7aa54e",
+          "pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
+        },
+        "evidence": "Design-System/Quality-Assurance/rc2-visual-review.json"
+      },
+      "candidate_owner_approved": false
     },
     {
       "id": "Y3-02",
