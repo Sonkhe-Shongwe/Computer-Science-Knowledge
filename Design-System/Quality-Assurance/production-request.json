@@ -1,7 +1,6 @@
 {
-  "id": "Y2-02",
-  "path": "02-Second-Year/Data-Structures",
-  "stem": "Data-Structures-v3",
-  "slides": 12,
-  "revision": "v3"
+  "id": "Y2-03",
+  "path": "02-Second-Year/Algorithms-and-Complexity",
+  "stem": "Algorithms-and-Complexity",
+  "slides": 13
 }
