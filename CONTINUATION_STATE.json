@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: owner-requested Y3-01 revision in production; accepted RC2 baseline retained",
+    "P07": "active: owner-requested Y3-01 V3 in production; accepted RC2 baseline retained",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -86,11 +86,11 @@
     "id": "Y3-01",
     "title": "Design Patterns",
     "path": "03-Third-Year/Design-Patterns/",
-    "revision": "v2",
-    "source": "03-Third-Year/Design-Patterns/build_v2.py",
+    "revision": "v3",
+    "source": "03-Third-Year/Design-Patterns/build_v3.py",
     "expected_slides": 19,
-    "status": "in production; source prepared; approved RC2 baseline remains accepted",
-    "evidence": "03-Third-Year/Design-Patterns/build-evidence-v2.json",
+    "status": "in production; V2 reviewed; V3 source prepared; accepted RC2 retained",
+    "evidence": "03-Third-Year/Design-Patterns/build-evidence-v3.json",
     "previous_revision": {
       "version": "1.0-rc2",
       "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
@@ -105,9 +105,15 @@
       "evidence": "Design-System/Quality-Assurance/rc2-visual-review.json"
     },
     "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "previous_candidate": {
+      "revision": "v2",
+      "publication_commit": "9fbd664c21c18a88c9a6bb2e0eb2fed252476629",
+      "run_id": "46507652356",
+      "review": "03-Third-Year/Design-Patterns/visual-review-v2.json"
+    }
   },
-  "next_action": "Trigger Y3-01 v2 (stem Design-Patterns-v2, revision v2, 19 slides). Verify successful build, 21 asset hashes, all 19 renders and 23 GoF patterns; preserve RC2 owner-approved benchmark. Do not confer owner approval on V2. Advance to Y3-02 only after V2 QA. No concurrent main writes.",
+  "next_action": "Trigger Y3-01 v3 (stem Design-Patterns-v3, revision v3, 19 slides). Verify run, 21 asset hashes, changed renders and 23 GoF patterns; reuse only hash-matched V2 inspections. Preserve original RC2 approval and accept V3 only after QA, then Y3-02. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

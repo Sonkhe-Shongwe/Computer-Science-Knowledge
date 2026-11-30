@@ -1,0 +1,63 @@
+{
+  "id": "Y3-01",
+  "revision": "v2",
+  "publication_commit": "9fbd664c21c18a88c9a6bb2e0eb2fed252476629",
+  "source_commit": "3110d8d3e867839318371af6114c3b0ec006efb7",
+  "run_id": "46507652356",
+  "reviewed_pages": 19,
+  "inspection_method": "All 19 full-page renders directly inspected.",
+  "readback_sha256": "21/21 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 19,
+    "pdf_pages": 19,
+    "native_shapes": 639,
+    "sha256": {
+      "pptx": "c5f826ae24cb2fad9b9bf56c5d1f26a1fe6323da31dec45612f63bf0ea97abf2",
+      "pdf": "9eca9816a1e33a588fc4f38a71badb0a026d1f629857133c0df6200fb1985d2c"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "19/19 character multisets, order-independent",
+  "example_tests": "23 pattern definitions; displayed Strategy and Adapter examples executed; assertions passed.\n/tmp/cs-reference-0ga_icjr/Design-Patterns-v2.pptx 19 23 639",
+  "findings": [
+    "All 23 GoF patterns present across overview and detail pages. Strategy and Adapter code panels legible and executed by CI.",
+    "Slides 2, 14 and 16 definitions wrap to three lines with tight definition-to-use separation; shorten without losing intent.",
+    "Slide 12 Mediator connector to C is too short and arrowhead ends inside the Mediator node; correct endpoint and increase gap.",
+    "Slide 19 first row has tight bottom clearance; use a local comparison layout with smaller 17 pt body within standard and explicit row spacing.",
+    "Slide 8 Composite diagram depicts shared interface but not containment; revise to show child component relation. Slide 5 clarify access in Singleton definition. Other diagrams are intentionally conceptual, not UML."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Definitions broadly accurate; Composite visual misses central containment relation and Singleton wording can improve."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All 23 patterns and selection examples."
+    },
+    "visual": {
+      "score": 17,
+      "max": 20,
+      "reason": "Tight single-pattern spacing, Mediator connector and final table clearance."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Readable overall, local gaps require refinement."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical comparisons and two executed examples."
+    }
+  },
+  "total": 94,
+  "status": "revision required; original RC2 remains accepted",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Conceptual diagrams are not formal UML; two illustrative examples only."
+  ]
+}

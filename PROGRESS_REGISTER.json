@@ -548,10 +548,10 @@
       "run_id": "46461929443",
       "framework": "1.0-rc2",
       "local_verified_scope": "Historical RC1 local verification; current RC2 independently cloud hash verified",
-      "revision": "v2",
-      "candidate_status": "source prepared; verification pending",
+      "revision": "v3",
+      "candidate_status": "V2 verified; V3 source prepared; QA pending",
       "expected_slides": 19,
-      "production_detail": "Owner-requested update; approved RC2 baseline remains current accepted release pending V2 QA",
+      "production_detail": "V2 review identified local spacing and diagram refinements; approved RC2 baseline retained",
       "accepted_release": {
         "version": "1.0-rc2",
         "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
@@ -565,7 +565,18 @@
         },
         "evidence": "Design-System/Quality-Assurance/rc2-visual-review.json"
       },
-      "candidate_owner_approved": false
+      "candidate_owner_approved": false,
+      "v2": {
+        "publication_commit": "9fbd664c21c18a88c9a6bb2e0eb2fed252476629",
+        "run_id": "46507652356",
+        "slides": 19,
+        "sha256": {
+          "pptx": "c5f826ae24cb2fad9b9bf56c5d1f26a1fe6323da31dec45612f63bf0ea97abf2",
+          "pdf": "9eca9816a1e33a588fc4f38a71badb0a026d1f629857133c0df6200fb1985d2c"
+        },
+        "visual_review": "03-Third-Year/Design-Patterns/visual-review-v2.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y3-02",

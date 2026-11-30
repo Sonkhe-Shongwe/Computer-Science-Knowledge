@@ -1,6 +1,6 @@
 # 03 Third Year
 
-- Y3-01 | [Design Patterns](Design-Patterns/README.md) (RC2 accepted and owner approved; V2 update in production)
+- Y3-01 | [Design Patterns](Design-Patterns/README.md) (RC2 accepted and owner approved; V2 reviewed; V3 update in production)
 - Y3-02 | Software Architecture and System Design (planned)
 - Y3-03 | Advanced Databases and Distributed Data (planned)
 - Y3-04 | Concurrent and Distributed Computing (planned)
