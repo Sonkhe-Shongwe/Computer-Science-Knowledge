@@ -2,17 +2,27 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 1,
+  "published": 2,
   "owner_approved": 1,
   "references": [
     {
       "id": "Y1-01",
       "title": "Programming Fundamentals",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "01-First-Year/Programming-Fundamentals/"
+      "path": "01-First-Year/Programming-Fundamentals/",
+      "qa_accepted": true,
+      "slides": 12,
+      "framework": "1.0-rc2",
+      "publication_commit": "bda81878581fd5df5521944d7122dd4f24d15649",
+      "run_id": "46464411790",
+      "evidence": "01-First-Year/Programming-Fundamentals/visual-review.json",
+      "sha256": {
+        "pptx": "7bc3a5a9626209cf6389aafb374112f5063fc11ebfe0382588bdd849bfbf0910",
+        "pdf": "82aa65fa0cd79abe109539f7b4c13a5aa354677296247355d4f1974c88f42eab"
+      }
     },
     {
       "id": "Y1-02",
@@ -185,7 +195,8 @@
         "review_evidence": "Design-System/Quality-Assurance/rc2-visual-review.json",
         "owner_approved": true
       },
-      "current_candidate": "1.0-rc2"
+      "current_candidate": "1.0-rc2",
+      "qa_accepted": true
     },
     {
       "id": "Y3-02",
@@ -268,5 +279,6 @@
       "owner_approved": false
     }
   ],
-  "status_scope": "Distinct reference families, not artifact versions. Published does not imply cloud visual review or owner approval."
+  "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
+  "qa_accepted": 2
 }
