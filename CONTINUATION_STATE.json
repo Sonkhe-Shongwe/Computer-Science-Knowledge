@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 and Y2-02 QA accepted; Y2-03 next",
+    "P06": "active: Y2-01 and Y2-02 QA accepted; Y2-03 in production",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -86,9 +86,14 @@
     "id": "Y2-03",
     "title": "Algorithms and Complexity",
     "path": "02-Second-Year/Algorithms-and-Complexity/",
-    "status": "planned; next authorised reference"
+    "source": "02-Second-Year/Algorithms-and-Complexity/build.py",
+    "expected_slides": 13,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "in production; source authored; cloud build pending",
+    "evidence": "02-Second-Year/Algorithms-and-Complexity/build-evidence.json"
   },
-  "next_action": "Author Y2-03 source and coverage README under approved RC2, set exact register status 'in production', verify frozen tree, then trigger request; validate before moving Y2-04.",
+  "next_action": "Trigger Y2-03 production request if not already committed (stem Algorithms-and-Complexity, 13 slides); verify run, frozen tree, 15 asset hashes and 13 renders before acceptance and Y2-04. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

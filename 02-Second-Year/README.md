@@ -2,7 +2,7 @@
 
 - Y2-01 | [Object-Oriented Programming](Object-Oriented-Programming/README.md) (published and QA accepted)
 - Y2-02 | [Data Structures](Data-Structures/README.md) (v3 published and QA accepted)
-- Y2-03 | Algorithms and Complexity (planned)
+- Y2-03 | [Algorithms and Complexity](Algorithms-and-Complexity/README.md) (in production)
 - Y2-04 | Relational Database Design (planned)
 - Y2-05 | SQL and Querying (planned)
 - Y2-06 | Systems Analysis and Design (planned)
