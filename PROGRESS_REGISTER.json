@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 24,
+  "published": 25,
   "owner_approved": 1,
   "references": [
     {
@@ -761,15 +761,26 @@
     {
       "id": "Y3-08",
       "title": "Data Analytics and Business Intelligence",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Data-Analytics-and-Business-Intelligence/",
       "framework": "1.0-rc2",
       "expected_slides": 15,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 QA accepted",
+      "qa_accepted": true,
+      "revision": "v1",
+      "publication_commit": "e0c6b14963292d89f9632b1710279e8256880bef",
+      "run_id": "46517593235",
+      "slides": 15,
+      "sha256": {
+        "pptx": "76b0e662c4c5b8b42c20f4bee763fe927a1c70a3541333c1e8dda5496717fee8",
+        "pdf": "ed19fab7fb43492d87118dce5f5ed7d0655f658981b5d43d912a7999d233507b"
+      },
+      "build_evidence": "03-Third-Year/Data-Analytics-and-Business-Intelligence/build-evidence.json",
+      "evidence": "03-Third-Year/Data-Analytics-and-Business-Intelligence/visual-review.json",
+      "publication_verification": "17/17 independent SHA-256 matches; 15 full-page renders directly inspected"
     },
     {
       "id": "Y3-09",
@@ -797,8 +808,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 24,
-  "accepted_slides": 306,
+  "qa_accepted": 25,
+  "accepted_slides": 321,
   "locked_years": [
     {
       "decision": "D15",

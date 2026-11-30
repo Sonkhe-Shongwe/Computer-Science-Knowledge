@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-07 accepted; Y3-08 source prepared",
+    "P07": "active: Y3-01 through Y3-08 QA accepted; 3 third-year references remain",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,23 +77,13 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 24,
-  "published_decks": 24,
-  "qa_accepted_decks": 24,
+  "verified_decks": 25,
+  "published_decks": 25,
+  "qa_accepted_decks": 25,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 306,
-  "active_reference": {
-    "id": "Y3-08",
-    "title": "Data Analytics and Business Intelligence",
-    "path": "03-Third-Year/Data-Analytics-and-Business-Intelligence/",
-    "source": "03-Third-Year/Data-Analytics-and-Business-Intelligence/build.py",
-    "expected_slides": 15,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Data-Analytics-and-Business-Intelligence/build-evidence.json",
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
-  },
-  "next_action": "Trigger Y3-08 Data-Analytics-and-Business-Intelligence, 15 slides; verify run, 17 asset hashes and all 15 renders before acceptance. No concurrent main writes.",
+  "accepted_slides": 321,
+  "active_reference": null,
+  "next_action": "Prepare Y3-09 Data Engineering using approved RC2; publish source and state before triggering production request; preserve D15.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,19 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y3-07",
+    "id": "Y3-08",
     "revision": "v1",
-    "publication_commit": "bb28a8156573a58e0cdc1b9065a5ade275a6a259",
-    "run_id": "46516764614",
-    "evidence": "03-Third-Year/Cloud-Computing-and-DevOps/visual-review.json"
+    "publication_commit": "e0c6b14963292d89f9632b1710279e8256880bef",
+    "run_id": "46517593235",
+    "evidence": "03-Third-Year/Data-Analytics-and-Business-Intelligence/visual-review.json"
   },
   "latest_reconciliation": {
-    "verified_head": "bb28a8156573a58e0cdc1b9065a5ade275a6a259",
+    "verified_head": "e0c6b14963292d89f9632b1710279e8256880bef",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
-    "run_id": "46516764614",
-    "review": "03-Third-Year/Cloud-Computing-and-DevOps/visual-review.json",
-    "accepted_reference_families": 24,
-    "accepted_slides": 306,
+    "run_id": "46517593235",
+    "review": "03-Third-Year/Data-Analytics-and-Business-Intelligence/visual-review.json",
+    "accepted_reference_families": 25,
+    "accepted_slides": 321,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
   }
 }
