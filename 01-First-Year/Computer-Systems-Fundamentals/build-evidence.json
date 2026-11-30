@@ -1,0 +1,53 @@
+{
+  "id": "Y1-04",
+  "framework": "1.0-rc2",
+  "source_commit": "21673eb42150b33c027c0006180a0fcf816c1a05",
+  "run_id": "46472852356",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 381,
+    "sha256": {
+      "pptx": "2cf087a4e7dbdbdd6ebdaf18935821907ba6181ea02bc28a2191ecd9ad5e439c",
+      "pdf": "f5273202dd318a164a6c21fd075409222aa20815c0225b243620d39f4ccb3e35"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Binary, encoding, floating-point, gate and CPU-time examples checked; 12 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "files_sha256": {
+    "01-First-Year/Computer-Systems-Fundamentals/Computer-Systems-Fundamentals.pptx": "2cf087a4e7dbdbdd6ebdaf18935821907ba6181ea02bc28a2191ecd9ad5e439c",
+    "01-First-Year/Computer-Systems-Fundamentals/Computer-Systems-Fundamentals.pdf": "f5273202dd318a164a6c21fd075409222aa20815c0225b243620d39f4ccb3e35",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-01.png": "0ed97d20849488f2451a572b148fd744c44a1d3a1e526619c167855dc4bd566a",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-02.png": "0116f71cc1006c74aedd356a53b798594b527b2a782a76a2a50e4812535ab469",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-03.png": "9eadb9a6bb40bd70bdfd1202ae718f787a4078fcbede9c4c2089bc737e87c145",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-04.png": "3e2ee427e17ed08fa3f35f71990f5582b82d9d57c5b878689e8ac4fb8eb24454",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-05.png": "65244975cde7dbceedf1e669fe2ba68d494b32dfc274c0d085a4dd10c7cf8bb4",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-06.png": "45872947c72f6f795bf02c84ecceb974a50e66016e140e0f617ce5085eeb02e1",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-07.png": "adfa35580511f85fcd1a8623447af428ce5c111a94bb26d330972bb22f601ef4",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-08.png": "0d08d946c55b34ea1e606f1703a995280fb03c4ed502275532225a69a579d1aa",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-09.png": "71421fa5dc6d9818d125df3971aba4c9507227bf1fea5bbffc29368bf3fcba4e",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-10.png": "f0ba1a998b14e13dabffef8c8b6837ba4429699a9ce60aaba06b701079c2e099",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-11.png": "7e7c580e749fbf0b40df125cb3680f6e885f50a9238d233eb567db0c6a96d204",
+    "01-First-Year/Computer-Systems-Fundamentals/Review/page-12.png": "6454a79feeea968f747b80b8c8e74d187353c22042e144ded070160f10bdf8d3"
+  }
+}
