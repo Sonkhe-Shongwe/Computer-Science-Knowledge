@@ -7,12 +7,12 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete: all seven first-year references published and QA accepted",
-    "P06": "active: Y2-01 Object-Oriented Programming",
+    "P06": "active: Y2-01 source authored; first year complete",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Author Y2-01 under approved RC2/D14, publish source and coverage, trigger cloud build and verify all outputs before advancing.",
+  "next_action": "Verify Y2-01 workflow, compiled C++ tests, all published hashes and 11 full-page renders. Correct defects and record technical acceptance under D14, then advance to Y2-02 Data Structures. Preserve original outputs and avoid concurrent main writes.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -148,7 +148,13 @@
   "active_reference": {
     "id": "Y2-01",
     "title": "Object-Oriented Programming",
-    "status": "next planned; source not yet authored"
+    "path": "02-Second-Year/Object-Oriented-Programming/",
+    "source": "02-Second-Year/Object-Oriented-Programming/build.py",
+    "expected_slides": 11,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "source authored; cloud build unverified",
+    "evidence": "02-Second-Year/Object-Oriented-Programming/build-evidence.json"
   },
   "production_authority": {
     "decision": "D14",
