@@ -1,0 +1,91 @@
+{
+  "id": "Y3-01",
+  "revision": "v3",
+  "publication_commit": "4d36704c7f4f7871df6046f76802603e5f5d8901",
+  "source_commit": "fc12722828e691e0f6c7a14b8003f92cc7cbf6d7",
+  "run_id": "46509152628",
+  "job_id": "142167463164",
+  "run_conclusion": "success",
+  "reviewed_pages": 19,
+  "inspection_method": "Seven changed full-page renders (2,5,8,12,14,16,19) directly inspected; 12 unchanged renders (1,3,4,6,7,9,10,11,13,15,17,18) independently SHA-256 matched to prior fully inspected V2 render hashes.",
+  "readback_sha256": "21/21 independently matched against V3 build manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Design-Patterns/Design-Patterns-v3.pptx": "12ea2deaa565977021bd493281131c668770225a3be780f09e21896477658698",
+    "03-Third-Year/Design-Patterns/Design-Patterns-v3.pdf": "56fda73969896ea23cee25ff9a74011ea9783a5c12070cfd3dd9f922f0e34a70",
+    "03-Third-Year/Design-Patterns/Review-v3/page-01.png": "2826b44d8ce04d4b024d106b99807ae28b4e67dfa82186cda5d8b54edc9eec71",
+    "03-Third-Year/Design-Patterns/Review-v3/page-02.png": "804b0e1a358d9c237c31d3e2a57d6163d694426ee2fa740d8386d81d9c061e26",
+    "03-Third-Year/Design-Patterns/Review-v3/page-03.png": "7527c82559358e86dddb44230aa5ec30c519afab19a705f97c2875318ccfed81",
+    "03-Third-Year/Design-Patterns/Review-v3/page-04.png": "12efd36ad67700e604bdca12cafc21704a9202d26b6ee5acc8d82fa52c276f99",
+    "03-Third-Year/Design-Patterns/Review-v3/page-05.png": "07419d354ae9b962068e7833bce75c946ddab612fd52ac10e78a6db28297d33e",
+    "03-Third-Year/Design-Patterns/Review-v3/page-06.png": "d39de4f2bf9438cc087ac20a12f70bc6b27c68e48d08f1b6c9197c5dc3dbdee0",
+    "03-Third-Year/Design-Patterns/Review-v3/page-07.png": "ef4b2fe1fc5ec1ee260445ef5bbd230b536a1b81af3c327198af85d1433b730d",
+    "03-Third-Year/Design-Patterns/Review-v3/page-08.png": "c13ef4521ff1551852a47f8dac336141518d8be514f374107abc18f409489f91",
+    "03-Third-Year/Design-Patterns/Review-v3/page-09.png": "4be037b3660b9421308de765e8426117051f4dbc99f8602152b4e64763a7e557",
+    "03-Third-Year/Design-Patterns/Review-v3/page-10.png": "035a227e4709d2596a5ad26e63aa19425929131b2bcf397ea5ce0d613f8378ce",
+    "03-Third-Year/Design-Patterns/Review-v3/page-11.png": "ce0aff7933b894a1f3461bef2dc2e5e523b59812dce5c0d6d7acc4d8b15d49f0",
+    "03-Third-Year/Design-Patterns/Review-v3/page-12.png": "0b749ca4468a9647af97bbe20cda47fc6e459e51d314748139ee0ee9dfe2ec98",
+    "03-Third-Year/Design-Patterns/Review-v3/page-13.png": "009465cd874d9e0db61f9d6c7d565669373e644eea5676788f7d4eeed379a2f5",
+    "03-Third-Year/Design-Patterns/Review-v3/page-14.png": "46049964fea0ba78cbeff695f30f58f9819228d99551fd3554a3af5bbf6cd9b1",
+    "03-Third-Year/Design-Patterns/Review-v3/page-15.png": "d08379defe7a3c90973ab5187ddf4deb010ed7aa8fa45430b020b891ef2a3e6e",
+    "03-Third-Year/Design-Patterns/Review-v3/page-16.png": "eb050ecb06f524b28cd14864dc0f85d71066e7347225136bd2d79ad7626e7b8e",
+    "03-Third-Year/Design-Patterns/Review-v3/page-17.png": "b86eda88fb45887ab33f4b6706c58ca7a662ff83c4de0efa5e218b740db06411",
+    "03-Third-Year/Design-Patterns/Review-v3/page-18.png": "ebcad38a0a805149548c136e562882fb72db548b32880455713243f87c8a363e",
+    "03-Third-Year/Design-Patterns/Review-v3/page-19.png": "44adbe5e1ce493689e38cf38885bda0af4bfa1cee46f67fb372e6f58639c241a"
+  },
+  "structural": {
+    "pptx_slides": 19,
+    "pdf_pages": 19,
+    "native_shapes": 638,
+    "sha256": {
+      "pptx": "12ea2deaa565977021bd493281131c668770225a3be780f09e21896477658698",
+      "pdf": "56fda73969896ea23cee25ff9a74011ea9783a5c12070cfd3dd9f922f0e34a70"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "19/19 per-slide Unicode NFKC non-whitespace character multisets in CI; not semantic or ordering proof",
+  "example_tests": "23 pattern definitions; displayed Strategy and Adapter examples executed; assertions passed.\n/tmp/cs-reference-5a4sfzdz/Design-Patterns-v3.pptx 19 23 638",
+  "source_review": "Read build_v3.py at publication HEAD; all 23 definitions and 19 slide groups confirmed, Strategy and Adapter code and assertions inspected. Execution evidence is from CI, not a fresh local run.",
+  "findings": [
+    "Slides 2, 14, 16 now have two-line definitions and clear spacing.",
+    "Slide 5 clarifies scoped instance and access; slide 8 explicitly depicts child containment.",
+    "Slide 12 Mediator connector reaches the node boundary with visible clearance.",
+    "Slide 19 comparison rows and footer have adequate separation.",
+    "All 23 patterns retained; no material blocking faults in changed renders or prior hash-matched inspection."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Accurate concise pattern definitions; conceptual diagrams intentionally omit full formal relationships."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All 23 GoF patterns, selection cues and two examples."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "All V2 blocking spacing and connector findings addressed; some dense paired layouts retained."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Readable full-page renders; concise paired slides have smaller labels and footer cues."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Applied examples, limitations and choice comparisons."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Conceptual diagrams, not formal UML; two illustrative executed examples, not exhaustive implementations.",
+    "CI structural checks not independently re-executed; published assets independently hashed."
+  ]
+}

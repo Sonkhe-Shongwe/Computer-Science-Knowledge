@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: owner-requested Y3-01 V3 in production; accepted RC2 baseline retained",
+    "P07": "active: Y3-01 V3 QA accepted; 10 third-year references remain",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -81,39 +81,9 @@
   "published_decks": 18,
   "qa_accepted_decks": 18,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 223,
-  "active_reference": {
-    "id": "Y3-01",
-    "title": "Design Patterns",
-    "path": "03-Third-Year/Design-Patterns/",
-    "revision": "v3",
-    "source": "03-Third-Year/Design-Patterns/build_v3.py",
-    "expected_slides": 19,
-    "status": "in production; V2 reviewed; V3 source prepared; accepted RC2 retained",
-    "evidence": "03-Third-Year/Design-Patterns/build-evidence-v3.json",
-    "previous_revision": {
-      "version": "1.0-rc2",
-      "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
-      "run_id": "46461929443",
-      "slides": 15,
-      "owner_approved": true,
-      "qa_accepted": true,
-      "sha256": {
-        "pptx": "d56e9afaa7a61a3c44ec0225db8567c602746e8cb2b12ac5dc24398d7d7aa54e",
-        "pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
-      },
-      "evidence": "Design-System/Quality-Assurance/rc2-visual-review.json"
-    },
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "previous_candidate": {
-      "revision": "v2",
-      "publication_commit": "9fbd664c21c18a88c9a6bb2e0eb2fed252476629",
-      "run_id": "46507652356",
-      "review": "03-Third-Year/Design-Patterns/visual-review-v2.json"
-    }
-  },
-  "next_action": "Trigger Y3-01 v3 (stem Design-Patterns-v3, revision v3, 19 slides). Verify run, 21 asset hashes, changed renders and 23 GoF patterns; reuse only hash-matched V2 inspections. Preserve original RC2 approval and accept V3 only after QA, then Y3-02. No concurrent main writes.",
+  "accepted_slides": 227,
+  "active_reference": null,
+  "next_action": "Prepare Y3-02 Software Architecture and System Design using the approved RC2 framework and production workflow; map scope and sources, publish versioned source and state before changing production request. Preserve D15 frozen tree and avoid concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -124,10 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y2-10",
-    "revision": "v2",
-    "publication_commit": "e13bc8041e97635ad0cb174f0b9b144553e86b1c",
-    "run_id": "46506513794",
-    "evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review-v2.json"
+    "id": "Y3-01",
+    "revision": "v3",
+    "publication_commit": "4d36704c7f4f7871df6046f76802603e5f5d8901",
+    "run_id": "46509152628",
+    "evidence": "03-Third-Year/Design-Patterns/visual-review-v3.json"
+  },
+  "latest_reconciliation": {
+    "verified_head": "4d36704c7f4f7871df6046f76802603e5f5d8901",
+    "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+    "run_id": "46509152628",
+    "review": "03-Third-Year/Design-Patterns/visual-review-v3.json",
+    "accepted_reference_families": 18,
+    "accepted_slides": 227,
+    "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only; not V3"
   }
 }
