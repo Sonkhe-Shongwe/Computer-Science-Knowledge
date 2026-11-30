@@ -6,13 +6,13 @@
     "P02": "28 proposed reference families published and read-back verified",
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
-    "P05": "active: Y1-01 and Y1-02 QA accepted; Y1-03 source authored",
+    "P05": "active: Y1-03 v1 published and inspected; spacing revision v2 pending",
     "P06": "planned after P05",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
-  "next_action": "Verify Y1-03 cloud workflow, independent read-back hashes and all 11 full-page renders. Correct defects and record technical acceptance under D14, then advance to Y1-04 Computer Systems Fundamentals. Preserve original outputs and avoid concurrent main writes.",
+  "next_action": "Verify Y1-03 v2 workflow, all 13 file hashes and 11 full-page renders. Confirm footer clearance and induction/counting wording; record QA acceptance before advancing to Y1-04 Computer Systems Fundamentals. Preserve v1 and avoid concurrent main writes.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -38,7 +38,7 @@
     "visual_spacing": "Mandatory comfortable spacing, intentional whitespace, no crowded content clusters; assess at normal viewing size under Design-System/DESIGN_STANDARD.md."
   },
   "verified_decks": 3,
-  "published_decks": 3,
+  "published_decks": 4,
   "notes": "One distinct reference published as a structurally validated cloud candidate. Original local binary hashes remain historical. No manual upload required. Avoid concurrent main writes during publishing; future production workflow should guard against non-fast-forward conflicts without force push.",
   "design_system": {
     "version": "1.0-rc1",
@@ -149,12 +149,14 @@
     "id": "Y1-03",
     "title": "Discrete Mathematics and Logic",
     "path": "01-First-Year/Discrete-Mathematics-and-Logic/",
-    "source": "01-First-Year/Discrete-Mathematics-and-Logic/build.py",
+    "source": "01-First-Year/Discrete-Mathematics-and-Logic/build_v2.py",
     "expected_slides": 11,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "source authored; cloud build unverified",
-    "evidence": "01-First-Year/Discrete-Mathematics-and-Logic/build-evidence.json"
+    "status": "v1 13/13 hashes verified; 11/11 pages inspected; v2 source published, build unverified",
+    "evidence": "01-First-Year/Discrete-Mathematics-and-Logic/build-evidence-v2.json",
+    "revision": "v2",
+    "v1_visual_review": "01-First-Year/Discrete-Mathematics-and-Logic/visual-review.json"
   },
   "production_authority": {
     "decision": "D14",
