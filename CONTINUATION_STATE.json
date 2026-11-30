@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 QA accepted; Y2-02 source authored",
+    "P06": "active: Y2-01 QA accepted; Y2-02 v1 published, revision required; v2 source prepared",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -78,7 +78,7 @@
     "remaining": []
   },
   "verified_decks": 9,
-  "published_decks": 9,
+  "published_decks": 10,
   "qa_accepted_decks": 9,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 104,
@@ -86,13 +86,16 @@
     "id": "Y2-02",
     "title": "Data Structures",
     "path": "02-Second-Year/Data-Structures/",
-    "source": "02-Second-Year/Data-Structures/build.py",
+    "source": "02-Second-Year/Data-Structures/build_v2.py",
     "expected_slides": 12,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "source authored; cloud build unverified",
-    "evidence": "02-Second-Year/Data-Structures/build-evidence.json"
+    "status": "v1 published and independently verified; revision required; v2 source prepared",
+    "evidence": "02-Second-Year/Data-Structures/build-evidence-v2.json",
+    "revision": "v2",
+    "historical_review": "02-Second-Year/Data-Structures/visual-review.json",
+    "historical_publication_commit": "36756a42a5e2ea7e6200ac187af851603113f70d"
   },
-  "next_action": "Verify Y2-02 cloud workflow, D15 frozen-path guard, all 14 published hashes and 12 full-page renders. Correct issues only outside the frozen first-year tree, record QA acceptance, then advance to Y2-03 Algorithms and Complexity. Avoid concurrent main writes.",
+  "next_action": "Trigger Y2-02 v2 via production-request.json (revision v2, stem Data-Structures-v2, 12 slides) if not already requested; verify completed cloud run, D15 freeze, 14 asset hashes and 12 renders, record QA acceptance only if passed, then advance Y2-03. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md"
 }

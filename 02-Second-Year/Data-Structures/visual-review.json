@@ -1,0 +1,66 @@
+{
+  "id": "Y2-02",
+  "revision": "v1",
+  "publication_commit": "36756a42a5e2ea7e6200ac187af851603113f70d",
+  "run_id": "46482021338",
+  "reviewed_pages": 12,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "14/14 matched; independent base64 decode and SHA-256, known-answer test abc passed",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 395,
+    "sha256": {
+      "pptx": "4736c4003c0b32502662d20d2f6f170c250d32a80d500785d6d6eca7ab6da9d7",
+      "pdf": "d34d72e9b97d6be879f05029ff12094e6c3e3dd39dc16d744d3cbdde14b57aa4"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 character multisets; order-independent",
+  "example_tests": "Representative array, stack, deque, hash, heap, tree, trie and graph checks passed; 12 slides",
+  "visual_findings": [
+    "All 12 full-page PNGs inspected. No visible clipping or unintended text overlap; spacing generally comfortable.",
+    "Slide 5: arrows point into gap between buckets 1 and 2 instead of bucket 2; collision resolution needs concrete explanation. Revision required.",
+    "Slide 6: decision cue should specify balanced search tree for predictable logarithmic lookup.",
+    "Slide 8: add explicit non-colour word-end marker."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 26,
+      "max": 30,
+      "reason": "Correct core bounds with caveats; incorrect hash connector and overbroad BST cue."
+    },
+    "coverage": {
+      "score": 24,
+      "max": 25,
+      "reason": "Indexed concepts present; collision handling too abstract."
+    },
+    "visual": {
+      "score": 17,
+      "max": 20,
+      "reason": "Clear spacing but misleading hash arrows."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "All 12 renders readable."
+    },
+    "workplace_interview": {
+      "score": 9,
+      "max": 10,
+      "reason": "Practical selection cues; balanced-tree qualification needed."
+    }
+  },
+  "total": 91,
+  "status": "revision required; critical diagram gate overrides rubric",
+  "freeze": {
+    "baseline": "0f21192213d469ef2bea835b175355fa1397a52f",
+    "expected_tree": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+    "evidence": "Successful guarded build on source commit; comparison from baseline to published candidate 7 commits ahead, no first-year paths changed. Connector does not expose independent raw tree SHA."
+  },
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "No new local binary rebuild; direct Git DNS unavailable."
+  ]
+}

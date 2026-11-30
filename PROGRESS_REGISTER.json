@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 9,
+  "published": 10,
   "owner_approved": 1,
   "references": [
     {
@@ -183,11 +183,26 @@
     {
       "id": "Y2-02",
       "title": "Data Structures",
-      "status": "in production",
+      "status": "v1 published; revision required; v2 source prepared",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "02-Second-Year/Data-Structures/"
+      "path": "02-Second-Year/Data-Structures/",
+      "qa_accepted": false,
+      "revision": "v2",
+      "framework": "1.0-rc2",
+      "v1": {
+        "publication_commit": "36756a42a5e2ea7e6200ac187af851603113f70d",
+        "run_id": "46482021338",
+        "slides": 12,
+        "sha256": {
+          "pptx": "4736c4003c0b32502662d20d2f6f170c250d32a80d500785d6d6eca7ab6da9d7",
+          "pdf": "d34d72e9b97d6be879f05029ff12094e6c3e3dd39dc16d744d3cbdde14b57aa4"
+        },
+        "visual_review": "02-Second-Year/Data-Structures/visual-review.json",
+        "status": "revision required"
+      },
+      "evidence": "02-Second-Year/Data-Structures/visual-review.json"
     },
     {
       "id": "Y2-03",

@@ -1,5 +1,7 @@
 # Y2-02 | Data Structures
-Status: in production under D14; first year remains frozen under D15. Approved RC2 framework; 12 slides.
+Status: v1 published; QA revision required. V2 source prepared under D14; first year remains frozen under D15. Approved RC2 framework; 12 slides.
+
+[Original PPTX](Data-Structures.pptx) | [Original PDF](Data-Structures.pdf) | [v1 build evidence](build-evidence.json) | [v1 visual review](visual-review.json). V1 is not QA accepted. V2 aligns hash arrows with bucket 2, illustrates chaining for colliding keys, qualifies the balanced search tree cue and adds non-colour word-end markers. Original outputs retained.
 ## Coverage
 | Slides | Concepts |
 |---|---|
