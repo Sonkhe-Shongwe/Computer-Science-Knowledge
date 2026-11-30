@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 and Y3-02 accepted; Y3-03 source prepared",
+    "P07": "active: Y3-01 through Y3-03 QA accepted; 8 third-year references remain",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,23 +77,13 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 19,
-  "published_decks": 19,
-  "qa_accepted_decks": 19,
+  "verified_decks": 20,
+  "published_decks": 20,
+  "qa_accepted_decks": 20,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 242,
-  "active_reference": {
-    "id": "Y3-03",
-    "title": "Advanced Databases and Distributed Data",
-    "path": "03-Third-Year/Advanced-Databases-and-Distributed-Data/",
-    "source": "03-Third-Year/Advanced-Databases-and-Distributed-Data/build.py",
-    "expected_slides": 14,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Advanced-Databases-and-Distributed-Data/build-evidence.json",
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
-  },
-  "next_action": "Trigger Y3-03 Advanced-Databases-and-Distributed-Data, 14 slides; verify run, 16 asset hashes and all 14 renders before acceptance. No concurrent main writes.",
+  "accepted_slides": 256,
+  "active_reference": null,
+  "next_action": "Prepare Y3-04 Concurrent and Distributed Computing using approved RC2; publish source and state before triggering production request; preserve D15.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,19 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y3-02",
-    "revision": "v2",
-    "publication_commit": "014b2fe9da017c1d0281cecc0216e16183c64384",
-    "run_id": "46511468705",
-    "evidence": "03-Third-Year/Software-Architecture-and-System-Design/visual-review-v2.json"
+    "id": "Y3-03",
+    "revision": "v1",
+    "publication_commit": "0aca4bd52b84e4d8c25f99f91d008b769ba21981",
+    "run_id": "46512598737",
+    "evidence": "03-Third-Year/Advanced-Databases-and-Distributed-Data/visual-review.json"
   },
   "latest_reconciliation": {
-    "verified_head": "014b2fe9da017c1d0281cecc0216e16183c64384",
+    "verified_head": "0aca4bd52b84e4d8c25f99f91d008b769ba21981",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
-    "run_id": "46511468705",
-    "review": "03-Third-Year/Software-Architecture-and-System-Design/visual-review-v2.json",
-    "accepted_reference_families": 19,
-    "accepted_slides": 242,
+    "run_id": "46512598737",
+    "review": "03-Third-Year/Advanced-Databases-and-Distributed-Data/visual-review.json",
+    "accepted_reference_families": 20,
+    "accepted_slides": 256,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
   }
 }

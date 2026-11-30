@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 19,
+  "published": 20,
   "owner_approved": 1,
   "references": [
     {
@@ -641,15 +641,26 @@
     {
       "id": "Y3-03",
       "title": "Advanced Databases and Distributed Data",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Advanced-Databases-and-Distributed-Data/",
       "framework": "1.0-rc2",
       "expected_slides": 14,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 QA accepted",
+      "qa_accepted": true,
+      "revision": "v1",
+      "publication_commit": "0aca4bd52b84e4d8c25f99f91d008b769ba21981",
+      "run_id": "46512598737",
+      "slides": 14,
+      "sha256": {
+        "pptx": "2f967d4d96e50f2112791dbf77ccf848994dae487a2b150ccc9b37b06a49f286",
+        "pdf": "a13ba1aef0966997d7d14442ded9fd98965446ccb953f8cc5a74769c04e31df4"
+      },
+      "build_evidence": "03-Third-Year/Advanced-Databases-and-Distributed-Data/build-evidence.json",
+      "evidence": "03-Third-Year/Advanced-Databases-and-Distributed-Data/visual-review.json",
+      "publication_verification": "16/16 independent SHA-256 matches; 14 full-page renders directly inspected"
     },
     {
       "id": "Y3-04",
@@ -717,8 +728,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 19,
-  "accepted_slides": 242,
+  "qa_accepted": 20,
+  "accepted_slides": 256,
   "locked_years": [
     {
       "decision": "D15",

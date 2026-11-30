@@ -1,0 +1,83 @@
+{
+  "id": "Y3-03",
+  "revision": "v1",
+  "publication_commit": "0aca4bd52b84e4d8c25f99f91d008b769ba21981",
+  "source_commit": "231cfa63aa8c9b42ccca41b87713b72f8e32f852",
+  "run_id": "46512598737",
+  "run_conclusion": "success",
+  "reviewed_pages": 14,
+  "inspection_method": "All 14 published full-page renders directly inspected.",
+  "readback_sha256": "16/16 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Advanced-Databases-and-Distributed-Data.pptx": "2f967d4d96e50f2112791dbf77ccf848994dae487a2b150ccc9b37b06a49f286",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Advanced-Databases-and-Distributed-Data.pdf": "a13ba1aef0966997d7d14442ded9fd98965446ccb953f8cc5a74769c04e31df4",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-01.png": "dc85f6fc288c87ae1152f9991c5a96687984d60f52db9d11dc858e36b09a3812",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-02.png": "7ee618fd7e03f7183a67641f9e5cceaed3f300f0a255bd1139870673a8424bf5",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-03.png": "d3cd18a591c908532ec0f1bfb2d750ab75229cbcc0a2d20cb002a731f6578f3f",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-04.png": "c3baaa43e9c8fa4deff69dc27b32d5d59645db9bf6d540eea0475e6eb0dafacd",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-05.png": "51de9902e408818eb72a238d53a41ffe7f28fea2d4176eae10c8d6b7efea60bc",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-06.png": "162b1ebb41f1a5205277f2f4e6b1b5fc70c21519146e6315867144994737e7f7",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-07.png": "dde605f1e7362c5cfd1a0297096b4fe387c91a6fd7de7c682641d195440f9876",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-08.png": "f8a8e4a5b5abe62312146c6ee7cdb8e104a5a161ae3dba9ce2fa9bf8d365911b",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-09.png": "c8b584a5473b9c1ad4245b6d19cdb37d744d28fc3f2f943f9134bd04b7ba029b",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-10.png": "2609b8e818816e186de6a14cb0f61d02609cbf12161915237d649deb5ddbd7b8",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-11.png": "5aa087cfe3a266a8751544a4567c19bab358089017451c390ef4fe145a6eb3ce",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-12.png": "c581837d733359b02ee884767c1fa6a877bd97fafeaa6c4b603180df790d986a",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-13.png": "aa2bd6096348edbce6265cf3f317cf849760230fd79515991e0563f443488457",
+    "03-Third-Year/Advanced-Databases-and-Distributed-Data/Review/page-14.png": "7a8f0cee952915cc658235581a48bea29b38fedd55da421d4d1ea4dd408d4c11"
+  },
+  "structural": {
+    "pptx_slides": 14,
+    "pdf_pages": 14,
+    "native_shapes": 390,
+    "sha256": {
+      "pptx": "2f967d4d96e50f2112791dbf77ccf848994dae487a2b150ccc9b37b06a49f286",
+      "pdf": "a13ba1aef0966997d7d14442ded9fd98965446ccb953f8cc5a74769c04e31df4"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "14/14 CI per-slide Unicode NFKC non-whitespace character multisets; not semantic equivalence",
+  "example_tests": "SQLite index query plan and rollback assertions passed; no performance claim.\n/tmp/cs-reference-bmsk82ih/Advanced-Databases-and-Distributed-Data.pptx 14 390",
+  "findings": [
+    "All planned scope covered, including SQL standard isolation guarantees and PostgreSQL-specific caveat, MVCC, query plans, replication, partitioning, consistency and CAP.",
+    "SQLite query plan and rollback assertions present in source and passed in CI; no runtime performance claim.",
+    "All pages legible; slide 4 PostgreSQL note close to banner, slide 10 lower node close to banner, but neither overlaps or clips. Non-blocking spacing refinements.",
+    "Slide 7 SCAN is shorthand for a full traversal of the relevant table or index, not necessarily physical sequential I/O; SEARCH is selective access, not exclusively index access. Slide 8 representative NoSQL families, not exhaustive."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Core concepts accurate; query plan descriptions simplified and model coverage representative."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All required master-index topics covered."
+    },
+    "visual": {
+      "score": 18,
+      "max": 20,
+      "reason": "Clear diagrams and alignment; modest clearance on slides 4 and 10."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "All content readable without overlap or clipping."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Applied decisions, examples and trade-offs."
+    }
+  },
+  "total": 96,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "No native Windows PowerPoint rendering test.",
+    "CI example and structural checks not independently re-executed; published bytes independently verified.",
+    "Conceptual diagrams, no actual distributed deployment or performance benchmark."
+  ]
+}
