@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-07 QA accepted; Y2-08 next",
+    "P06": "active: Y2-01 through Y2-07 QA accepted; Y2-08 in production",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -85,9 +85,15 @@
   "active_reference": {
     "id": "Y2-08",
     "title": "Computer Organisation and Operating Systems",
-    "status": "planned; next authorised reference"
+    "path": "02-Second-Year/Computer-Organisation-and-Operating-Systems/",
+    "source": "02-Second-Year/Computer-Organisation-and-Operating-Systems/build.py",
+    "expected_slides": 15,
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "status": "in production; source authored; cloud build pending",
+    "evidence": "02-Second-Year/Computer-Organisation-and-Operating-Systems/build-evidence.json"
   },
-  "next_action": "Author Y2-08 source and coverage README under RC2, set exact register status 'in production', verify frozen tree, trigger build, validate before Y2-09.",
+  "next_action": "Trigger Y2-08 request if not committed (stem Computer-Organisation-and-Operating-Systems, 15 slides); verify run, frozen tree, 17 asset hashes and 15 renders before acceptance and Y2-09. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

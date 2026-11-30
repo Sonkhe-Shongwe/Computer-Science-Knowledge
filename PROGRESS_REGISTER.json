@@ -400,10 +400,15 @@
     {
       "id": "Y2-08",
       "title": "Computer Organisation and Operating Systems",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "02-Second-Year/Computer-Organisation-and-Operating-Systems/",
+      "qa_accepted": false,
+      "framework": "1.0-rc2",
+      "production_detail": "Source authored; cloud build pending",
+      "expected_slides": 15
     },
     {
       "id": "Y2-09",
