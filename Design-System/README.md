@@ -1,0 +1,4 @@
+# Engineering Reference Series | RC1
+[Design standard](DESIGN_STANDARD.md) | [Tokens](Design-Tokens/tokens.json) | [Validation](Quality-Assurance/rc1-validation.json)
+
+The six-layout generator, editable preview, local PDF export and structural validator have been implemented and tested in the current ChatGPT working environment. The source package CS-Design-System-RC1.zip and the two previews were delivered separately in chat. Extract the package and merge its CS-Design-System directory contents into this Design-System directory (preserve the GitHub validation manifest, which contains extra evidence). No source or binary upload is claimed beyond the text files actually committed. Follow the package README to reproduce the previews. A full redesign of Y3-01 remains next; owner review remains required before bulk production.
