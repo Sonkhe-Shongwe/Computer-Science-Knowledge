@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 through Y2-09 QA accepted; Y2-10 in production",
+    "P06": "active: Y2-01 through Y2-09 QA accepted; Y2-10 v1 published, v2 in production",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -78,7 +78,7 @@
     "remaining": []
   },
   "verified_decks": 17,
-  "published_decks": 17,
+  "published_decks": 18,
   "qa_accepted_decks": 17,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 208,
@@ -86,14 +86,22 @@
     "id": "Y2-10",
     "title": "Formal Logic and Theory of Computation",
     "path": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/",
-    "source": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/build.py",
+    "source": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/build_v2.py",
     "expected_slides": 15,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; source authored; cloud build pending",
-    "evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/build-evidence.json"
+    "status": "in production; v1 reviewed, v2 source prepared",
+    "evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/build-evidence-v2.json",
+    "revision": "v2",
+    "previous_revision": {
+      "revision": "v1",
+      "publication_commit": "8e3703418457384e41889bf56bb5b3358714f514",
+      "run_id": "46505604680",
+      "review": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review.json",
+      "status": "revision required"
+    }
   },
-  "next_action": "Trigger Y2-10 request if not committed (stem Formal-Logic-and-Theory-of-Computation, 15 slides); verify run, frozen tree, 17 asset hashes and 15 renders before closing P06 and advancing P07. No concurrent main writes.",
+  "next_action": "Trigger Y2-10 v2 request if not committed (stem Formal-Logic-and-Theory-of-Computation-v2, revision v2, 15 slides); verify run, frozen tree, 17 asset hashes and changed renders; reuse only independently hash-matched prior inspections. Accept only if gates pass, then close P06 and advance P07 to Y3-02; Y3-01 already approved. Do not freeze second year without owner decision. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

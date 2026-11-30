@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 17,
+  "published": 18,
   "owner_approved": 1,
   "references": [
     {
@@ -460,13 +460,26 @@
       "title": "Formal Logic and Theory of Computation",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/",
       "qa_accepted": false,
       "framework": "1.0-rc2",
-      "production_detail": "Source authored; cloud build pending",
-      "expected_slides": 15
+      "production_detail": "V1 published and verified; V2 fixes takeaway overflow and clarifies formal terminology",
+      "expected_slides": 15,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "8e3703418457384e41889bf56bb5b3358714f514",
+        "run_id": "46505604680",
+        "slides": 15,
+        "sha256": {
+          "pptx": "a6eba134ad6c6c26463c1035eb9113179a66d4897d1c6ccedf045661e551e197",
+          "pdf": "6cbbb5fe5d031447e875ef95c3221f49f2f13d35775ebc0e63ca6d5f20369e34"
+        },
+        "visual_review": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review.json",
+        "status": "revision required"
+      },
+      "evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review.json"
     },
     {
       "id": "Y3-01",

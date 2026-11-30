@@ -1,0 +1,65 @@
+{
+  "id": "Y2-10",
+  "revision": "v1",
+  "publication_commit": "8e3703418457384e41889bf56bb5b3358714f514",
+  "source_commit": "e218b2632ac1c81d22f3d46a6286d84943daa25b",
+  "run_id": "46505604680",
+  "reviewed_pages": 15,
+  "inspection_method": "All 15 full-page PNGs directly inspected.",
+  "readback_sha256": "17/17 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 452,
+    "sha256": {
+      "pptx": "a6eba134ad6c6c26463c1035eb9113179a66d4897d1c6ccedf045661e551e197",
+      "pdf": "6cbbb5fe5d031447e875ef95c3221f49f2f13d35775ebc0e63ca6d5f20369e34"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "15/15 character multisets, order-independent",
+  "example_tests": "Finite-domain quantifier, exhaustive short DFA/regex, grammar examples, tokenisation, AST compilation and stack execution assertions passed; 15 slides",
+  "findings": [
+    "Slide 3 takeaway wraps below the coloured strip; shorten the sentence before acceptance.",
+    "Slide 4 O is nonaccepting, not an absorbing rejection state; clarify label.",
+    "Slide 8 tape head correctly aligned; explicitly identify blank symbol.",
+    "Slide 9 clarify that a recogniser accepts exactly the yes inputs and may reject or loop otherwise.",
+    "Slide 10 NP definition wraps close to the next row rule; shorten without losing certificate size or time requirements.",
+    "All remaining slides are legible; DFA trace, CFG derivation, syntax tree and stack evaluation agree with examples."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Correct core examples; clarify recogniser and state terminology."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed areas represented."
+    },
+    "visual": {
+      "score": 17,
+      "max": 20,
+      "reason": "Slide 3 overflow; slide 10 tight row clearance."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Readable except takeaway placement."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Worked formal examples and language implementation cues."
+    }
+  },
+  "total": 94,
+  "status": "revision required; visual gate overrides rubric",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Bounded tests do not prove general logical or language equivalence; toy bytecode is not CPython bytecode."
+  ]
+}
