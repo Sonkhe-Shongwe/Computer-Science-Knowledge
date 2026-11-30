@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 cloud candidate published; QA pending",
+    "P06": "active: Y2-01 QA accepted",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -77,24 +77,16 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 8,
+  "verified_decks": 9,
   "published_decks": 9,
-  "qa_accepted_decks": 8,
+  "qa_accepted_decks": 9,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 93,
+  "accepted_slides": 104,
   "active_reference": {
-    "id": "Y2-01",
-    "title": "Object-Oriented Programming",
-    "path": "02-Second-Year/Object-Oriented-Programming/",
-    "source": "02-Second-Year/Object-Oriented-Programming/build.py",
-    "expected_slides": 11,
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "cloud run succeeded; files present; independent hashes and 11-page visual QA pending",
-    "evidence": "02-Second-Year/Object-Oriented-Programming/build-evidence.json",
-    "publication_commit": "0f21192213d469ef2bea835b175355fa1397a52f",
-    "run_id": "46478898605"
+    "id": "Y2-02",
+    "title": "Data Structures",
+    "status": "next planned; source not yet authored"
   },
-  "next_action": "Resume Y2-01: independently verify 13 published asset hashes and inspect all 11 full-page renders; check compiled C++ example evidence, coverage and spacing. Correct only unfrozen references if needed, record QA acceptance, then advance to Y2-02 Data Structures. Confirm frozen first-year tree before and after publication. Do not modify first-year files.",
+  "next_action": "Author Y2-02 under RC2/D14 and D15, publish source and coverage, trigger cloud build and verify all outputs. Preserve the frozen first-year tree.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md"
 }

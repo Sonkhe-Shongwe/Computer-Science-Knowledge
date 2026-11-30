@@ -162,18 +162,23 @@
     {
       "id": "Y2-01",
       "title": "Object-Oriented Programming",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Object-Oriented-Programming/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "publication_commit": "0f21192213d469ef2bea835b175355fa1397a52f",
       "run_id": "46478898605",
       "slides": 11,
       "framework": "1.0-rc2",
       "build_evidence": "02-Second-Year/Object-Oriented-Programming/build-evidence.json",
-      "publication_verification": "Build succeeded; listed assets present; independent SHA-256 and full visual review pending"
+      "publication_verification": "13/13 independent asset hashes matched; 11/11 visual checks passed",
+      "sha256": {
+        "pptx": "161e4c7b202d89f1c22a820840e165b19b584471ca5e5a3314014bc228ff5a80",
+        "pdf": "7c8994701fe3e43bd6e09d0f80c8c024e277ea6d2d4c1774a028fe3be4725bf9"
+      },
+      "evidence": "02-Second-Year/Object-Oriented-Programming/visual-review.json"
     },
     {
       "id": "Y2-02",
@@ -388,8 +393,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 8,
-  "accepted_slides": 93,
+  "qa_accepted": 9,
+  "accepted_slides": 104,
   "locked_years": [
     {
       "decision": "D15",

@@ -1,0 +1,57 @@
+{
+  "id": "Y2-01",
+  "publication_commit": "0f21192213d469ef2bea835b175355fa1397a52f",
+  "run_id": "46478898605",
+  "reviewed_pages": 11,
+  "render_resolution": "1601 x 900",
+  "readback_sha256": "13/13 matched",
+  "structural": {
+    "pptx_slides": 11,
+    "pdf_pages": 11,
+    "native_shapes": 261,
+    "sha256": {
+      "pptx": "161e4c7b202d89f1c22a820840e165b19b584471ca5e5a3314014bc228ff5a80",
+      "pdf": "7c8994701fe3e43bd6e09d0f80c8c024e277ea6d2d4c1774a028fe3be4725bf9"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "11/11 non-whitespace character multisets; order-independent",
+  "example_tests": "C++17 representative encapsulation, virtual dispatch, templates and exception tests passed; 11 slides",
+  "spacing": "pass; all 11 full-page renders directly inspected. No visible clipping or unintended collisions. Slide 11 long row labels are legible with adequate separation.",
+  "technical_caveats": [
+    "Class and relationship diagrams are conceptual, not formal UML.",
+    "Representative C++17 examples compiled and ran; account example is not production-grade and explicitly cautions against overflow.",
+    "Overload description is introductory; cv/ref qualifiers also distinguish eligible member overloads. RAII cleanup assumes object destruction or stack unwinding.",
+    "Native Windows PowerPoint rendering untested."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Correct introductory OOP and tested representative snippets; simplified overload and ownership descriptions."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed Y2-01 concepts included."
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "reason": "All 11 full-page renders inspected; no visible clipping or collisions."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "Clear diagrams, code, tables and spacing."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical vehicle, account and payment examples and design cues."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14"
+}
