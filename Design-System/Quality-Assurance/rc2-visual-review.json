@@ -1,0 +1,25 @@
+{
+  "version": "1.0-rc2",
+  "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
+  "run_id": "46461929443",
+  "workflow_conclusion": "success",
+  "readback_sha256": {
+    "matched": 25,
+    "total": 25
+  },
+  "render_resolution": "1601 x 900, 120 dpi",
+  "reviewed": {
+    "preview": 6,
+    "pilot": 15
+  },
+  "spacing_review": "pass for benchmark design; minor localised refinements noted",
+  "findings": [
+    "All 21 individual cloud PDF page renders inspected; no visible clipped text or unintended text overlap identified.",
+    "Flat shapes remove the RC1 shadows; architecture branch labels no longer intersect connectors.",
+    "All pattern detail slides contain one or two patterns; footer clearance substantially improved; all 23 patterns present.",
+    "Pilot 02 and 05 have relatively small gaps between wrapped use text and trade-off labels; pilot 11 Mediator bottom arrow is short and trade-off wraps; pilot 14 definition-to-use gap is tighter than preferred. Preview 06 and pilot 15 wrapped table cells have narrower bottom padding. These are legible and not crowded overall, but future layouts should accommodate wrapped blocks dynamically."
+  ],
+  "technical_caveat": "Preview 06 'Balanced tree' means a balanced search tree, not arbitrary balanced trees; O(log n) lookup assumes the appropriate ordered search-tree invariant. Use precise wording in production examples. Diagram arrows are conceptual, not formal UML. No independent complete source-to-PDF text parity check or native Windows PowerPoint render performed for RC2.",
+  "recommendation": "RC2 is suitable for owner aesthetic benchmark review; no further general preparation recommended. Carry the noted refinements into production. Owner approval remains required.",
+  "owner_approved": false
+}
