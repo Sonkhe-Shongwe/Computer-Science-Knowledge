@@ -1,0 +1,44 @@
+{
+  "source_commit": "ed4916d37d51256745026810dfc955dd60c254b2",
+  "run_id": "46457096697",
+  "run_attempt": "1",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "status": "structurally validated rebuild candidate",
+  "visual_review": "pending for this runner's rendering",
+  "owner_approved": false,
+  "original_binary_hashes_preserved_in": "Design-System/Quality-Assurance/publication-manifest.json",
+  "decks": {
+    "preview": {
+      "pptx_slides": 6,
+      "pdf_pages": 6,
+      "native_shapes": 213,
+      "sha256": {
+        "pptx": "72c3a466639172d5a1178b102e3cd2e987a7c7393d2be1c28e702835fab0486b",
+        "pdf": "c8fd8d12fb4699cdc7b2e364802d5cafe8c5fd7560c3b4213ad0ee9110486391"
+      },
+      "errors": [],
+      "pass": true
+    },
+    "pilot": {
+      "pptx_slides": 12,
+      "pdf_pages": 12,
+      "native_shapes": 535,
+      "sha256": {
+        "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
+        "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+      },
+      "errors": [],
+      "pass": true,
+      "classic_pattern_names_present": 23
+    }
+  },
+  "files_sha256": {
+    "Design-System/Templates/CS-Design-System-Preview.pptx": "72c3a466639172d5a1178b102e3cd2e987a7c7393d2be1c28e702835fab0486b",
+    "Design-System/Templates/CS-Design-System-Preview.pdf": "c8fd8d12fb4699cdc7b2e364802d5cafe8c5fd7560c3b4213ad0ee9110486391",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png": "2d62d1aca5ffd369e21c956275ef2976998c69e22028fd0bcb078039e94ad6d6",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+  }
+}
