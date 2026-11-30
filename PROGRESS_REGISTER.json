@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 26,
+  "published": 27,
   "owner_approved": 1,
   "references": [
     {
@@ -811,13 +811,34 @@
       "title": "Artificial Intelligence and Machine Learning",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/",
       "framework": "1.0-rc2",
       "expected_slides": 17,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 published and reviewed; targeted V2 correction prepared",
+      "qa_accepted": false,
+      "revision": "v2",
+      "publication_commit": "cb873ef3cae6d11cbc5f4f1e5fdddaa8a833fc3e",
+      "run_id": "46520785796",
+      "slides": 17,
+      "sha256": {
+        "pptx": "1332ee0a597adb7feb5631868f77ea4e93c92dcf1893f7a7d5d7277c1176fff6",
+        "pdf": "ed9134874dd041bcd6bd1d0f425ff0200b6f07585396b37634076bde72a8865d"
+      },
+      "build_evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build-evidence.json",
+      "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review.json",
+      "v1": {
+        "publication_commit": "cb873ef3cae6d11cbc5f4f1e5fdddaa8a833fc3e",
+        "run_id": "46520785796",
+        "slides": 17,
+        "sha256": {
+          "pptx": "1332ee0a597adb7feb5631868f77ea4e93c92dcf1893f7a7d5d7277c1176fff6",
+          "pdf": "ed9134874dd041bcd6bd1d0f425ff0200b6f07585396b37634076bde72a8865d"
+        },
+        "visual_review": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y3-11",

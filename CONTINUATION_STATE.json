@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-09 accepted; Y3-10 source prepared",
+    "P07": "active: Y3-10 V1 verified, V2 correction in production; 2 references remain unaccepted",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,8 +77,8 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 26,
-  "published_decks": 26,
+  "verified_decks": 27,
+  "published_decks": 27,
   "qa_accepted_decks": 26,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 333,
@@ -86,14 +86,20 @@
     "id": "Y3-10",
     "title": "Artificial Intelligence and Machine Learning",
     "path": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/",
-    "source": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build.py",
+    "source": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build_v2.py",
     "expected_slides": 17,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build-evidence.json",
+    "status": "V1 verified; V2 source prepared; QA pending",
+    "evidence": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/build-evidence-v2.json",
     "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "revision": "v2",
+    "previous_candidate": {
+      "publication_commit": "cb873ef3cae6d11cbc5f4f1e5fdddaa8a833fc3e",
+      "run_id": "46520785796",
+      "review": "03-Third-Year/Artificial-Intelligence-and-Machine-Learning/visual-review.json"
+    }
   },
-  "next_action": "Trigger Y3-10 Artificial-Intelligence-and-Machine-Learning, 17 slides; verify run, 19 asset hashes and all 17 renders before acceptance. No concurrent main writes.",
+  "next_action": "Trigger Y3-10 V2 with stem Artificial-Intelligence-and-Machine-Learning-v2, revision v2, 17 slides; verify 19 asset hashes and inspect changed renders; reuse only hash-matched V1 renders. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

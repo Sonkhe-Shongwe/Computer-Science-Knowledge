@@ -9,5 +9,5 @@
 - Y3-07 | [Cloud Computing and DevOps](Cloud-Computing-and-DevOps/README.md) (V1 QA accepted, 12 slides)
 - Y3-08 | [Data Analytics and Business Intelligence](Data-Analytics-and-Business-Intelligence/README.md) (V1 QA accepted, 15 slides)
 - Y3-09 | [Data Engineering](Data-Engineering/README.md) (V1 QA accepted, 12 slides)
-- Y3-10 | [Artificial Intelligence and Machine Learning](Artificial-Intelligence-and-Machine-Learning/README.md) (in production; 17 planned slides)
+- Y3-10 | [Artificial Intelligence and Machine Learning](Artificial-Intelligence-and-Machine-Learning/README.md) (V1 published; V2 correction in production)
 - Y3-11 | Professional Engineering and Ethics (planned)
