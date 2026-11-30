@@ -641,10 +641,15 @@
     {
       "id": "Y3-03",
       "title": "Advanced Databases and Distributed Data",
-      "status": "planned",
+      "status": "in production",
       "local_verified": false,
       "published": false,
-      "owner_approved": false
+      "owner_approved": false,
+      "path": "03-Third-Year/Advanced-Databases-and-Distributed-Data/",
+      "framework": "1.0-rc2",
+      "expected_slides": 14,
+      "production_detail": "Source prepared; cloud generation and QA pending",
+      "qa_accepted": false
     },
     {
       "id": "Y3-04",

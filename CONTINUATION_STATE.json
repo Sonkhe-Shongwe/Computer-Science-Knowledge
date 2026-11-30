@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 and Y3-02 QA accepted; 9 third-year references remain",
+    "P07": "active: Y3-01 and Y3-02 accepted; Y3-03 source prepared",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -82,8 +82,18 @@
   "qa_accepted_decks": 19,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 242,
-  "active_reference": null,
-  "next_action": "Prepare Y3-03 Advanced Databases and Distributed Data using approved RC2; preserve D15 and publish state/source before triggering production request.",
+  "active_reference": {
+    "id": "Y3-03",
+    "title": "Advanced Databases and Distributed Data",
+    "path": "03-Third-Year/Advanced-Databases-and-Distributed-Data/",
+    "source": "03-Third-Year/Advanced-Databases-and-Distributed-Data/build.py",
+    "expected_slides": 14,
+    "status": "source prepared; cloud generation and QA pending",
+    "evidence": "03-Third-Year/Advanced-Databases-and-Distributed-Data/build-evidence.json",
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json"
+  },
+  "next_action": "Trigger Y3-03 Advanced-Databases-and-Distributed-Data, 14 slides; verify run, 16 asset hashes and all 14 renders before acceptance. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
