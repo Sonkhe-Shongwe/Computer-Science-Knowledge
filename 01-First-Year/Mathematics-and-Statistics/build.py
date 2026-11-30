@@ -83,7 +83,7 @@ txt(s,5.50,2.63,.70,.30,"y = x",17,"blue",True)
 txt(s,x0-.12,5.52,.40,.28,"0",15,"muted")
 txt(s,5.22,5.52,.40,.28,"2",15,"muted")
 block(s,6.73,2.35,5.94,"Example","Area under y = x from 0 to 2 is 2 square units.")
-block(s,6.73,3.60,5.94,"Accumulation","Integral of a rate gives total change, e.g. distance from velocity.")
+block(s,6.73,3.60,5.94,"Accumulation","Integral of a rate gives total change, e.g. displacement from velocity.")
 block(s,6.73,4.85,5.94,"Numerical methods","Approximate areas with small intervals when exact formulas are impractical.","teal",18)
 cue(s,"A definite integral gives signed area; the illustrated function is non-negative.")
 
@@ -101,7 +101,7 @@ cue(s,"Gradient descent seeks a lower loss; general non-convex problems need not
 
 s=page("Technical comparison","Numerical precision and stability","Computers approximate many real numbers; rounding errors can accumulate.")
 table(s,["ISSUE","EXAMPLE","PRACTICE"],[
-("Representation","0.1 + 0.2 may differ from 0.3","Use tolerance for float comparisons"),
+("Representation","0.1 + 0.2 may differ from 0.3","Use suitable tolerance for float comparisons"),
 ("Cancellation","Subtract nearly equal values","Rearrange unstable formulas"),
 ("Exact decimal","Currency and fixed scales","Use decimal or integer cents")],
 [M,3.60,8.05],[2.82,4.27,4.62],step=1.04,size=18)
@@ -164,7 +164,7 @@ cue(s,"Under the assumptions, 95% of intervals from repeated samples cover the t
 s=page("Decision reference","Hypothesis testing","Compare observed evidence against a specified null model.")
 for i,(a,b,c) in enumerate([
 ("Null hypothesis","H0: no population difference","Define before testing."),
-("P-value","Probability of a result at least as extreme under H0","Not the probability H0 is true."),
+("P-value","Chance of a test statistic at least as extreme under H0","Not the probability H0 is true."),
 ("Decision","If p <= chosen alpha, reject H0","Otherwise fail to reject."),
 ("Interpretation","Report effect size and uncertainty","Statistical significance is not business value.")
 ]):
