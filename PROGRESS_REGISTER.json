@@ -458,14 +458,14 @@
     {
       "id": "Y2-10",
       "title": "Formal Logic and Theory of Computation",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "framework": "1.0-rc2",
-      "production_detail": "V1 published and verified; V2 fixes takeaway overflow and clarifies formal terminology",
+      "production_detail": "V2 accepted; V1 preserved",
       "expected_slides": 15,
       "revision": "v2",
       "v1": {
@@ -479,7 +479,16 @@
         "visual_review": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review.json",
         "status": "revision required"
       },
-      "evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review.json"
+      "evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/visual-review-v2.json",
+      "publication_commit": "e13bc8041e97635ad0cb174f0b9b144553e86b1c",
+      "run_id": "46506513794",
+      "slides": 15,
+      "build_evidence": "02-Second-Year/Formal-Logic-and-Theory-of-Computation/build-evidence-v2.json",
+      "publication_verification": "17/17 independent asset hashes matched; 15/15 visual checks passed",
+      "sha256": {
+        "pptx": "b6324dc7c3a7181721c5fc6c0b95a79a4dd554b9512046c7097c9726eff0b425",
+        "pdf": "2c4cd5d340a01c210f6fb79876d3b560e0db0fe5edd5e3cd0c2c501d12a6699b"
+      }
     },
     {
       "id": "Y3-01",
@@ -622,8 +631,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate.",
-  "qa_accepted": 17,
-  "accepted_slides": 208,
+  "qa_accepted": 18,
+  "accepted_slides": 223,
   "locked_years": [
     {
       "decision": "D15",

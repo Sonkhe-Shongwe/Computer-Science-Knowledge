@@ -1,0 +1,61 @@
+{
+  "id": "Y2-10",
+  "revision": "v2",
+  "publication_commit": "e13bc8041e97635ad0cb174f0b9b144553e86b1c",
+  "source_commit": "a8e1ac253a15512be134c284df766fb7763b6c18",
+  "run_id": "46506513794",
+  "reviewed_pages": 15,
+  "inspection_method": "Slides 3, 4, 8, 9 and 10 directly inspected; ten remaining renders independently matched V1 inspected hashes.",
+  "readback_sha256": "17/17 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 452,
+    "sha256": {
+      "pptx": "b6324dc7c3a7181721c5fc6c0b95a79a4dd554b9512046c7097c9726eff0b425",
+      "pdf": "2c4cd5d340a01c210f6fb79876d3b560e0db0fe5edd5e3cd0c2c501d12a6699b"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "15/15 character multisets, order-independent",
+  "example_tests": "Finite-domain quantifier, exhaustive short DFA/regex, grammar examples, tokenisation, AST compilation and stack execution assertions passed; 15 slides",
+  "findings": [
+    "Slide 3 takeaway fits; slide 4 nonaccepting label clear; slide 8 blank symbol identified; slide 9 recogniser wording accurate.",
+    "Slide 10 NP definition is readable on two lines; still relatively close to row rule but no intersection or clipping. Remaining ten images identical."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Correct concepts under documented formal assumptions; bounded examples are illustrative."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed topics represented."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "No overflow; slide 10 row clearance remains modest but legible."
+    },
+    "readability": {
+      "score": 15,
+      "max": 15,
+      "reason": "All rendered text legible."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Worked formal and language-processing examples."
+    }
+  },
+  "total": 98,
+  "status": "QA accepted under D14; not individually owner-approved",
+  "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Bounded assertions are not general proofs."
+  ]
+}

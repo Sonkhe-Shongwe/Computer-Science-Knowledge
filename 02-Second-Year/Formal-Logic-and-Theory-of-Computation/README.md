@@ -1,5 +1,5 @@
 # Y2-10 | Formal Logic and Theory of Computation
-Status: V1 published; V2 in production under D14; first year frozen under D15. Approved RC2 framework; 15 slides.
+Status: V2 QA accepted under D14; first year frozen under D15. Approved RC2 framework; 15 slides.
 ## Coverage
 | Slides | Concepts |
 |---|---|
@@ -13,3 +13,6 @@ Reference basis: [Stanford Encyclopedia of Philosophy: Quantifiers and Quantific
 
 ## V1 review and V2 revision
 Run 46505604680 passed structural and example checks. All 17 asset hashes independently matched and all 15 renders directly inspected. V2 shortens the overflowing takeaway on slide 3, clarifies the nonaccepting DFA state, labels the tape blank, clarifies recognisers and improves NP definition clearance. [V1 PDF](Formal-Logic-and-Theory-of-Computation.pdf) | [V1 PPTX](Formal-Logic-and-Theory-of-Computation.pptx) | [Build evidence](build-evidence.json) | [Visual review](visual-review.json). Original outputs preserved; acceptance pending.
+
+## V2 acceptance
+Run 46506513794 passed. Independent hashes: 17/17. Slides 3, 4, 8, 9 and 10 directly inspected; ten unchanged renders matched previously inspected hashes. [Accepted PDF](Formal-Logic-and-Theory-of-Computation-v2.pdf) | [Accepted PPTX](Formal-Logic-and-Theory-of-Computation-v2.pptx) | [Build evidence](build-evidence-v2.json) | [Visual review](visual-review-v2.json).
