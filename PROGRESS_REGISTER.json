@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 6,
+  "published": 7,
   "owner_approved": 1,
   "references": [
     {
@@ -119,9 +119,17 @@
       "title": "Mathematics and Statistics",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "01-First-Year/Mathematics-and-Statistics/"
+      "path": "01-First-Year/Mathematics-and-Statistics/",
+      "qa_accepted": false,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "66d081859f5ea29474c6c496e38b92fccad27a5d",
+        "run_id": "46474977125",
+        "visual_review": "01-First-Year/Mathematics-and-Statistics/visual-review.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y1-07",
