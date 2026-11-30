@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 20,
+  "published": 21,
   "owner_approved": 1,
   "references": [
     {
@@ -665,15 +665,26 @@
     {
       "id": "Y3-04",
       "title": "Concurrent and Distributed Computing",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Concurrent-and-Distributed-Computing/",
       "framework": "1.0-rc2",
       "expected_slides": 14,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 QA accepted",
+      "qa_accepted": true,
+      "revision": "v1",
+      "publication_commit": "244af8e1bf7d7c8f5d074b14ca01a65ca92afea7",
+      "run_id": "46513604986",
+      "slides": 14,
+      "sha256": {
+        "pptx": "d7af07cd2c1d8aacb2fe44e8b03353f4b1810b1ab4d5f1f6ce72c1ad7df78292",
+        "pdf": "f8080813e3d7c4efe2ff4578633d1987eb0c6ae168ff84e5f148f30e77c1dd15"
+      },
+      "build_evidence": "03-Third-Year/Concurrent-and-Distributed-Computing/build-evidence.json",
+      "evidence": "03-Third-Year/Concurrent-and-Distributed-Computing/visual-review.json",
+      "publication_verification": "16/16 independent SHA-256 matches; 14 full-page renders directly inspected"
     },
     {
       "id": "Y3-05",
@@ -733,8 +744,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 20,
-  "accepted_slides": 256,
+  "qa_accepted": 21,
+  "accepted_slides": 270,
   "locked_years": [
     {
       "decision": "D15",

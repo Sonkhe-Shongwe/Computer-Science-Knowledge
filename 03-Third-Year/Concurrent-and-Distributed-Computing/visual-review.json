@@ -1,0 +1,83 @@
+{
+  "id": "Y3-04",
+  "revision": "v1",
+  "publication_commit": "244af8e1bf7d7c8f5d074b14ca01a65ca92afea7",
+  "source_commit": "306eb48223e5d2f32d4f98131bb4b07aa4c2898e",
+  "run_id": "46513604986",
+  "run_conclusion": "success",
+  "reviewed_pages": 14,
+  "inspection_method": "All 14 published full-page renders directly inspected.",
+  "readback_sha256": "16/16 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Concurrent-and-Distributed-Computing.pptx": "d7af07cd2c1d8aacb2fe44e8b03353f4b1810b1ab4d5f1f6ce72c1ad7df78292",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Concurrent-and-Distributed-Computing.pdf": "f8080813e3d7c4efe2ff4578633d1987eb0c6ae168ff84e5f148f30e77c1dd15",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-01.png": "b059b21cf61b913605c2768121e544553498835c333d43bba2328e0c073334c5",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-02.png": "fae47daf29659dd068b34ee7fbce98bd4533b04b67e9752456834ca3e100179d",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-03.png": "2dc1607882fc6f547ec2b7e91b854516b4b7f4a0644bab7d11d867c6818bf2aa",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-04.png": "b367d77085bfe24133ccafc57cd700d75fac7ed89e23e9846ecc2eb8ba02e1a3",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-05.png": "700beb5692eb9947868f2ef057b80f56b6990492b447d1f6dba701fafe2ff6af",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-06.png": "7e037fec844361385ba2e2944ab7fcb565ea8ea3bfb52285c0d8c2e821af663e",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-07.png": "32e65130bea174bf9794ab4a138c3522d17c9d8d9fe010092c193cd39cea3ea8",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-08.png": "df9e73c92cc8554ee857b766c6829a8518f6055be8bbed49ca01a8d158dd904d",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-09.png": "2210f0f7ff20013b83b2bafd36daa7cba6c767772e7325265934e767f2d10288",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-10.png": "310c7ac220d528e8bc5412b22c339822adb045671be774d3d38c8f1e54d86fc6",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-11.png": "f3a93901c4ea8b65c541ae5cdcc7ba62e5b303e4e28b828823659ad5ce548708",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-12.png": "94c284571198eade98502f79963b0d5546bec4c9be6000dccdec7c659372a5e6",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-13.png": "8e56e99c38da0b4c1d0aec3e45c5e92881f08c5c0ed82b8fabb75677cb35b296",
+    "03-Third-Year/Concurrent-and-Distributed-Computing/Review/page-14.png": "465ec8a18b997990bf78fdf28edaaf01e07eb168ae11e9f036079f436b2830c2"
+  },
+  "structural": {
+    "pptx_slides": 14,
+    "pdf_pages": 14,
+    "native_shapes": 388,
+    "sha256": {
+      "pptx": "d7af07cd2c1d8aacb2fe44e8b03353f4b1810b1ab4d5f1f6ce72c1ad7df78292",
+      "pdf": "f8080813e3d7c4efe2ff4578633d1987eb0c6ae168ff84e5f148f30e77c1dd15"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "14/14 CI per-slide Unicode NFKC non-whitespace character multisets; not semantic equivalence",
+  "example_tests": "Displayed Python lock example: 4 threads x 1000 increments = 4000; Amdahl arithmetic passed. No performance benchmark.\n/tmp/cs-reference-dfgtxyd3/Concurrent-and-Distributed-Computing.pptx 14 388",
+  "findings": [
+    "All planned scope covered: threads, synchronization, races, async I/O, speedup, message passing, failure models, consensus, retry safety and idempotency.",
+    "Displayed Python lock example executed in CI with four threads, 4000 total increments; Amdahl values correct for serial fraction 0.2 (1, 1.67, 2.50, 3.33; limit 5).",
+    "Slide 2 rightmost thread box has narrow containment clearance; slide 8 label '1 workers' grammatical error; slide 12 arrows converge at commit. No clipping or material collision; non-blocking polish.",
+    "Slide 12 is conceptual, not a Raft state machine; a majority includes leader, not both followers necessarily. Slide 7 await may not suspend if awaitable is already ready. Slide 4 semaphore assumes balanced acquire/release; these are scope caveats, not blocking defects."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 28,
+      "max": 30,
+      "reason": "Core concepts accurate at reference depth; async and consensus are simplified."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All master-index scope covered."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Clear layouts, minor containment clearance and converging connectors."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "Legible throughout; singular label grammar issue."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical tested example, trade-offs and failure boundaries."
+    }
+  },
+  "total": 96,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI structural and example tests not independently rerun; published bytes independently verified.",
+    "No deployed distributed system or real speed benchmark."
+  ]
+}

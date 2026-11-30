@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-03 accepted; Y3-04 source prepared",
+    "P07": "active: Y3-01 through Y3-04 QA accepted; 7 third-year references remain",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,23 +77,13 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 20,
-  "published_decks": 20,
-  "qa_accepted_decks": 20,
+  "verified_decks": 21,
+  "published_decks": 21,
+  "qa_accepted_decks": 21,
   "explicit_owner_approved_decks": 1,
-  "accepted_slides": 256,
-  "active_reference": {
-    "id": "Y3-04",
-    "title": "Concurrent and Distributed Computing",
-    "path": "03-Third-Year/Concurrent-and-Distributed-Computing/",
-    "source": "03-Third-Year/Concurrent-and-Distributed-Computing/build.py",
-    "expected_slides": 14,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Concurrent-and-Distributed-Computing/build-evidence.json",
-    "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
-  },
-  "next_action": "Trigger Y3-04 Concurrent-and-Distributed-Computing, 14 slides; verify run, 16 asset hashes and all 14 renders before acceptance. No concurrent main writes.",
+  "accepted_slides": 270,
+  "active_reference": null,
+  "next_action": "Prepare Y3-05 Testing and Software Quality using approved RC2; publish source and state before triggering production request; preserve D15.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -104,19 +94,19 @@
     "native_windows_rendering": "untested"
   },
   "last_completed_reference": {
-    "id": "Y3-03",
+    "id": "Y3-04",
     "revision": "v1",
-    "publication_commit": "0aca4bd52b84e4d8c25f99f91d008b769ba21981",
-    "run_id": "46512598737",
-    "evidence": "03-Third-Year/Advanced-Databases-and-Distributed-Data/visual-review.json"
+    "publication_commit": "244af8e1bf7d7c8f5d074b14ca01a65ca92afea7",
+    "run_id": "46513604986",
+    "evidence": "03-Third-Year/Concurrent-and-Distributed-Computing/visual-review.json"
   },
   "latest_reconciliation": {
-    "verified_head": "0aca4bd52b84e4d8c25f99f91d008b769ba21981",
+    "verified_head": "244af8e1bf7d7c8f5d074b14ca01a65ca92afea7",
     "frozen_tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
-    "run_id": "46512598737",
-    "review": "03-Third-Year/Advanced-Databases-and-Distributed-Data/visual-review.json",
-    "accepted_reference_families": 20,
-    "accepted_slides": 256,
+    "run_id": "46513604986",
+    "review": "03-Third-Year/Concurrent-and-Distributed-Computing/visual-review.json",
+    "accepted_reference_families": 21,
+    "accepted_slides": 270,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
   }
 }
