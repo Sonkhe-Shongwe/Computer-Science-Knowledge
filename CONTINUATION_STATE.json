@@ -4,15 +4,15 @@
   "phase": {
     "P01": "published and read-back verified",
     "P02": "28 proposed reference families published and read-back verified",
-    "P03": "RC1 design specification, tokens, generator source and dependencies published and hash verified; preview binaries and owner approval pending",
-    "P04": "RC1 redesigned pilot locally verified; portable build source published and hash verified; original binaries and approval pending",
+    "P03": "RC1 source and cloud preview binaries published and hash verified; cloud visual review and owner approval pending",
+    "P04": "RC1 benchmark cloud rebuild published and independently hash verified; cloud visual review and owner approval pending",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending",
-    "P04.1": "Source and continuation infrastructure verified; public GitHub Actions cloud rebuild configured, execution/publication/visual review and owner approval pending."
+    "P04.1": "Cloud generation and binary publication proven; first run failed only at non-fast-forward push; second run successful. Cloud visual review and owner benchmark approval pending."
   },
-  "next_action": "Inspect Actions workflow Build knowledge benchmark and ci-benchmark-build.json on main. If no push-triggered run starts, owner manually runs workflow on main. If failed inspect logs, fix or retry safely. Verify five generated paths and cloud evidence hashes (do not overwrite original local hashes), review rendered candidates, obtain explicit RC1 benchmark approval, then begin Y1-01. Original binary ZIP remains fallback.",
+  "next_action": "Review cloud PDF renders and record explicit owner benchmark approval. Then begin Y1-01. Do not write to main while a publishing workflow is running; preserve safe non-force publication.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -36,8 +36,8 @@
     "exceptions_require_approval": true
   },
   "verified_decks": 1,
-  "published_decks": 0,
-  "notes": "One distinct reference family locally verified, two versions of its pilot generated; zero published academic binaries. Original prototype preserved. No additional cost.",
+  "published_decks": 1,
+  "notes": "One distinct reference published as a structurally validated cloud candidate. Original local binary hashes remain historical. No manual upload required. Avoid concurrent main writes during publishing; future production workflow should guard against non-fast-forward conflicts without force push.",
   "design_system": {
     "version": "1.0-rc1",
     "layouts_tested": 6,
@@ -46,7 +46,7 @@
     "visual_review": "all six rendered pages inspected",
     "specification_published": true,
     "source_package_published": false,
-    "preview_binaries_published": false,
+    "preview_binaries_published": true,
     "owner_approved": false,
     "source_package_sha256": "bfdf0760ceb90a7196c13d88f3648f5fc0b21f045ecd8a0d2790171bc200718f",
     "font_fallback": "Liberation Sans and Liberation Mono; IBM Plex unavailable",
@@ -63,13 +63,17 @@
     "structural_errors": 0,
     "visual_review": "All 12 final pages inspected in rendered montage; label corrections made",
     "owner_approved": false,
-    "binary_published": false,
+    "binary_published": true,
     "sha256": {
       "pptx": "a653fc6ffec51537c17041cf975639f29a2b103a2a64df0c70b5d29670f65bf1",
       "pdf": "5c7b4bce94324b522173ef3631a56d7df84b112d499efea147a5c6d742b666cc"
     },
     "limitations": "Conceptual not formal UML; Liberation fallback; LibreOffice/Poppler renderer, not native Windows PowerPoint.",
-    "build_source_published": true
+    "build_source_published": true,
+    "cloud_sha256": {
+      "pptx": "f277035067594100496251bac90a9ef0c85560c8cec2c41241c7b96eb20d7e2f",
+      "pdf": "f4f205e947a3e503e962809d69d21d5166212b7ece11f6fc6156f951a811cf01"
+    }
   },
   "production_readiness": {
     "curriculum_area_mapping": "17/17 planned homes; not exhaustive CS2023/UNISA mapping",
@@ -78,10 +82,10 @@
     "archive": "CS-Knowledge-Production-Assets.zip",
     "manifest": "Design-System/Quality-Assurance/publication-manifest.json",
     "archive_sha256": "5c1a583bbcd755ffa10242b64880b3ae339db76d2e9ee13fd292170257dc3630",
-    "asset_publication_verified": false,
+    "asset_publication_verified": true,
     "benchmark_owner_approved": false,
     "remaining": [
-      "verify successful cloud build and published candidate hashes; review all rendered pages for cloud version",
+      "visual review of cloud-rendered preview and benchmark",
       "explicit RC1 benchmark approval"
     ],
     "next_reference": "Y1-01",
@@ -95,9 +99,15 @@
       "evidence": "Design-System/Quality-Assurance/ci-benchmark-build.json",
       "repository_visibility_verified": "public",
       "runner": "ubuntu-24.04",
-      "status": "workflow configured and committed; execution and publication not verified",
+      "status": "run 46457096697 succeeded; five files SHA-256 verified on main",
       "first_workflow_commit": "05204476f6474291fd3dcf7ccf28cec402e007e4",
-      "owner_approval": false
+      "owner_approval": false,
+      "publication_commit": "b4d8edf5027a950e1f51d83bac4c3c7b36662660",
+      "first_failure": {
+        "run_id": "46456865744",
+        "cause": "non-fast-forward push due to concurrent main writes; generation and validation succeeded"
+      },
+      "visual_review_pending": true
     }
   }
 }
