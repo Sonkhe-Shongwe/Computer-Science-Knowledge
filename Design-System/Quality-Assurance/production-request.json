@@ -1,6 +1,7 @@
 {
   "id": "Y2-08",
   "path": "02-Second-Year/Computer-Organisation-and-Operating-Systems",
-  "stem": "Computer-Organisation-and-Operating-Systems",
-  "slides": 15
+  "stem": "Computer-Organisation-and-Operating-Systems-v2",
+  "slides": 15,
+  "revision": "v2"
 }
