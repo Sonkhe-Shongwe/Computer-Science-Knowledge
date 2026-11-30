@@ -1,0 +1,51 @@
+{
+  "id": "Y1-03",
+  "framework": "1.0-rc2",
+  "source_commit": "0d8d3d3a3ccf2081e03d7e3e5296605345c49012",
+  "run_id": "46471639105",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 11,
+    "pdf_pages": 11,
+    "native_shapes": 330,
+    "sha256": {
+      "pptx": "512ce8b76facfb710fd687aed903bd0c225414f500472bb4d0cb12335728c27b",
+      "pdf": "71d5e384158d46ed682c93dbab030fa85067008f9d5ddb654209c79bca04c638"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "Representative set, logic, counting and induction checks passed; 11 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "files_sha256": {
+    "01-First-Year/Discrete-Mathematics-and-Logic/Discrete-Mathematics-and-Logic-v2.pptx": "512ce8b76facfb710fd687aed903bd0c225414f500472bb4d0cb12335728c27b",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Discrete-Mathematics-and-Logic-v2.pdf": "71d5e384158d46ed682c93dbab030fa85067008f9d5ddb654209c79bca04c638",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-01.png": "02699c3a2d2f0a06858d270aaccbbd68e5ec0846ad87e3c98dae72e6c47ccdd0",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-02.png": "78f7350b3c685226e2d05e54b54ea5b9fded4de8e00a94571cbf6fd28b4bb0f0",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-03.png": "b5b9d834bfe76926c8eff85553ba88243e0863eeea86a17e184070530475883d",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-04.png": "6507d43e819c41f9a3429a6d190943fe3dd9d481d172c9b5c35d9a3099c305bc",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-05.png": "d15967bd84219704caa8c2f838fa5e087c7c354197bd2ad0213f5e1b1bf75173",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-06.png": "a537030d5059707ef26d3f840fd11a2c99f0303f8155474b3cc1a4958ef58a89",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-07.png": "085f510d30c7ba54df0d57d9bc792ce2fe6736b3bec3b60cbcb9e12af4cac11c",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-08.png": "f2c4fa0aed4588f7d194b091038ecf1f5779922c5aa97d4eb35df0f7bb277dc7",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-09.png": "40df86033ed0a24f31bfdfd87ca822ef6cbd76634f9450c61fedaaf44ef9d5f1",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-10.png": "5576081814e8ea9ab0b12f192761681b586626432d961d048a11434360f724fc",
+    "01-First-Year/Discrete-Mathematics-and-Logic/Review-v2/page-11.png": "1d5232ab4826f276b57955dc96c42c5ee4144647563cb8fc2c35105b26021a76"
+  }
+}
