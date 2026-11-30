@@ -92,7 +92,7 @@ block(s,6.94,3.51,5.73,"Object lifetime","A local name can disappear while a ref
 block(s,6.94,4.77,5.73,"Parameter passing","Python binds parameters to objects. C++ T& aliases the caller's object.","amber")
 cue(s,"Changing a local binding is not the same as mutating a shared object.")
 
-s=page("Process and lifecycle","Recursion: solve a smaller problem","Each call reduces the problem until it reaches a base case.")
+s=page("Process and lifecycle","Recursion: solve a smaller problem","For non-negative n, each call reduces the problem to a base case.")
 code(s,M,2.22,5.36,3.55,"def fact(n):\n    if n <= 1:\n        return 1\n    return n * fact(n-1)\n\n# fact(3) = 6")
 for i,(a,b) in enumerate([("fact(3)","3 * fact(2)"),("fact(2)","2 * fact(1)"),("fact(1)","return 1")]):
     y=2.30+i*1.08
@@ -116,11 +116,7 @@ for i,row in enumerate([("Syntax / type","Missing colon; invalid types","Fix syn
     line(s,M,y-.13,W-M,y-.13)
     for j,t in enumerate(row):
         txt(s,xs[j],y,widths[j]-.18,.68,t,18,"ink",j==0)
-block(s,M,5.52,12,"Debugging workflow","Reproduce with a small case; inspect traceback, logs or debugger; add a regression test.","teal",18)
-# use a clear separate footer; keep debugging line above it
-# Adjust debugging block to avoid banner region.
-for sh in list(s.shapes)[-2:]:
-    sh.top-=I(.35)
+block(s,M,5.17,12,"Debugging workflow","Reproduce with a small case; inspect traceback, logs or debugger; add a regression test.","teal",18)
 cue(s,"Catch specific exceptions; do not hide unexpected errors.")
 
 s=page("Technical comparison","Programming paradigms","A paradigm is a way of organising code and reasoning about behaviour.")
