@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/main' && github.event.repository.visibility == 'public'
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -36,5 +36,9 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- Design-System/Templates/CS-Design-System-Preview.pdf Design-System/Templates/CS-Design-System-Preview.pptx 03-Third-Year/Design-Patterns/Design-Patterns-RC1.pdf 03-Third-Year/Design-Patterns/Design-Patterns-RC1.pptx 03-Third-Year/Design-Patterns/Design-Patterns-RC1-Overview.png Design-System/Quality-Assurance/ci-benchmark-build.json
           git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo 'No changes to publish.'
+            exit 0
+          fi
           git commit -m 'Publish structurally validated RC1 benchmark rebuild candidates'
           git push origin HEAD:main
