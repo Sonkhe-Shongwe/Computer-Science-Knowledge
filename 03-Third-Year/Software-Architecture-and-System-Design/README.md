@@ -13,3 +13,6 @@ Status: in production; source prepared; cloud generation and QA pending. Approve
 - Standard software architecture concepts: MVC, modularity, platform constraints, real-time scheduling and transactional outbox; original concise examples, not framework-specific tutorials.
 
 Source: [build.py](build.py). The availability illustration asserts 30-day time-based downtime arithmetic (43.2 minutes at 99.9%); no operational SLO is claimed. No executable service example is displayed; implementation/runtime verification is out of scope. Final acceptance requires successful cloud build, independent hashes and visual QA. Native Windows rendering remains untested.
+
+## V1 QA and V2 correction
+Run 46510753080 succeeded at ab00940c3d7c4bfb1ce94b7430acbaf93aed0f54; 17/17 independent asset hashes matched; all 15 slides directly inspected. [V1 PDF](Software-Architecture-and-System-Design.pdf) | [V1 PPTX](Software-Architecture-and-System-Design.pptx) | [Build evidence](build-evidence.json) | [Visual review](visual-review.json). V1 revision required: clarify acknowledgement after durable result and improve local spacing. V2 source [build_v2.py](build_v2.py) preserves 15 slides and RC2 framework. Acceptance pending.

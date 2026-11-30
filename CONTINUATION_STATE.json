@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 V3 QA accepted; Y3-02 source prepared",
+    "P07": "active: Y3-02 V1 published and reviewed; V2 correction in production",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -77,8 +77,8 @@
     "historical_preparation_state": "Design-System/Quality-Assurance/continuation-state-pre-freeze.json",
     "remaining": []
   },
-  "verified_decks": 18,
-  "published_decks": 18,
+  "verified_decks": 19,
+  "published_decks": 19,
   "qa_accepted_decks": 18,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 227,
@@ -86,14 +86,20 @@
     "id": "Y3-02",
     "title": "Software Architecture and System Design",
     "path": "03-Third-Year/Software-Architecture-and-System-Design/",
-    "source": "03-Third-Year/Software-Architecture-and-System-Design/build.py",
+    "source": "03-Third-Year/Software-Architecture-and-System-Design/build_v2.py",
     "expected_slides": 15,
-    "status": "source prepared; cloud generation and QA pending",
-    "evidence": "03-Third-Year/Software-Architecture-and-System-Design/build-evidence.json",
+    "status": "V1 verified; V2 source prepared; QA pending",
+    "evidence": "03-Third-Year/Software-Architecture-and-System-Design/build-evidence-v2.json",
     "workflow": ".github/workflows/build-reference.yml",
-    "request": "Design-System/Quality-Assurance/production-request.json"
+    "request": "Design-System/Quality-Assurance/production-request.json",
+    "revision": "v2",
+    "previous_candidate": {
+      "publication_commit": "ab00940c3d7c4bfb1ce94b7430acbaf93aed0f54",
+      "run_id": "46510753080",
+      "review": "03-Third-Year/Software-Architecture-and-System-Design/visual-review.json"
+    }
   },
-  "next_action": "Change production-request.json to Y3-02, Software-Architecture-and-System-Design, 15 slides; verify run, published hashes and full-page technical/visual QA before acceptance. No concurrent main writes.",
+  "next_action": "Trigger Y3-02 v2 with stem Software-Architecture-and-System-Design-v2, revision v2, 15 slides. Verify published hashes and changed renders; reuse only hash-matched V1 inspections. No concurrent main writes. Do not advance until QA accepted.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",

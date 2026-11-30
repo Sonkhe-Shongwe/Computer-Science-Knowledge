@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 18,
+  "published": 19,
   "owner_approved": 1,
   "references": [
     {
@@ -597,13 +597,34 @@
       "title": "Software Architecture and System Design",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Software-Architecture-and-System-Design/",
       "framework": "1.0-rc2",
       "expected_slides": 15,
-      "production_detail": "Source prepared; cloud generation and QA pending",
-      "qa_accepted": false
+      "production_detail": "V1 published and independently verified; revision required; V2 source prepared",
+      "qa_accepted": false,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "ab00940c3d7c4bfb1ce94b7430acbaf93aed0f54",
+        "run_id": "46510753080",
+        "slides": 15,
+        "sha256": {
+          "pptx": "a60a62f6702b7e67a40fa713ebee68478226036dea97c6319c37bc094f77130f",
+          "pdf": "71f0518c98d589c431cce7a4edddc421d68e8be5492f5cab10b5de7163e6a7e7"
+        },
+        "visual_review": "03-Third-Year/Software-Architecture-and-System-Design/visual-review.json",
+        "status": "revision required"
+      },
+      "publication_commit": "ab00940c3d7c4bfb1ce94b7430acbaf93aed0f54",
+      "run_id": "46510753080",
+      "slides": 15,
+      "sha256": {
+        "pptx": "a60a62f6702b7e67a40fa713ebee68478226036dea97c6319c37bc094f77130f",
+        "pdf": "71f0518c98d589c431cce7a4edddc421d68e8be5492f5cab10b5de7163e6a7e7"
+      },
+      "build_evidence": "03-Third-Year/Software-Architecture-and-System-Design/build-evidence.json",
+      "evidence": "03-Third-Year/Software-Architecture-and-System-Design/visual-review.json"
     },
     {
       "id": "Y3-03",
