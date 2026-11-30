@@ -189,7 +189,7 @@
       "owner_approved": false,
       "path": "02-Second-Year/Data-Structures/",
       "qa_accepted": false,
-      "revision": "v2",
+      "revision": "v3",
       "framework": "1.0-rc2",
       "v1": {
         "publication_commit": "36756a42a5e2ea7e6200ac187af851603113f70d",
@@ -202,8 +202,8 @@
         "visual_review": "02-Second-Year/Data-Structures/visual-review.json",
         "status": "revision required"
       },
-      "evidence": "02-Second-Year/Data-Structures/visual-review.json",
-      "production_detail": "V1 published; revision required; v2 source prepared; corrected metadata after failed first attempt",
+      "evidence": "02-Second-Year/Data-Structures/visual-review-v2.json",
+      "production_detail": "V1 and V2 published and preserved; V3 source shortens slide 6 takeaway; QA pending",
       "v2_attempts": [
         {
           "run_id": "46486798570",
@@ -215,8 +215,28 @@
           "cause": "Builder requires exact progress-register status 'in production'; prior checkpoint used descriptive status.",
           "correction": "Restore canonical status; preserve publication and QA history in separate fields. Do not modify builder or approval guards.",
           "publication": "skipped; no v2 evidence present at failed HEAD"
+        },
+        {
+          "run_id": "46486798570",
+          "run_attempt": 2,
+          "conclusion": "success",
+          "publication_commit": "981a8fb85e867e70f38031ac43a97c32aea8b86d",
+          "source_commit": "b81ae7b04fb0c6e92da67ad60993a98ef484d0d4",
+          "qa": "revision required: slide 6 takeaway overflow"
         }
-      ]
+      ],
+      "v2": {
+        "publication_commit": "981a8fb85e867e70f38031ac43a97c32aea8b86d",
+        "run_id": "46486798570",
+        "run_attempt": 2,
+        "slides": 12,
+        "sha256": {
+          "pptx": "c122b8ddbd6c0214084e8309fe8f802ec01170593145329a2af0b5144ae89969",
+          "pdf": "c93f15d144e3653244ac10a0dca817a56e2ed80fe375afb7c3f0adb57a478998"
+        },
+        "visual_review": "02-Second-Year/Data-Structures/visual-review-v2.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y2-03",

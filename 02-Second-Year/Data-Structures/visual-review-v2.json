@@ -1,0 +1,67 @@
+{
+  "id": "Y2-02",
+  "revision": "v2",
+  "publication_commit": "981a8fb85e867e70f38031ac43a97c32aea8b86d",
+  "source_commit": "b81ae7b04fb0c6e92da67ad60993a98ef484d0d4",
+  "run_id": "46486798570",
+  "run_attempt": 2,
+  "reviewed_pages": 12,
+  "inspection_method": "Direct full-page inspection of changed slides 5, 6, 8; nine byte-identical PNGs matched against v1, whose 12 pages were directly inspected.",
+  "readback_sha256": "14/14 independently matched; SHA-256 known-answer test passed",
+  "structural": {
+    "pptx_slides": 12,
+    "pdf_pages": 12,
+    "native_shapes": 395,
+    "sha256": {
+      "pptx": "c122b8ddbd6c0214084e8309fe8f802ec01170593145329a2af0b5144ae89969",
+      "pdf": "c93f15d144e3653244ac10a0dca817a56e2ed80fe375afb7c3f0adb57a478998"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "12/12 character multisets; order-independent",
+  "example_tests": "Representative array, stack, deque, hash, heap, tree, trie and graph checks passed; 12 slides",
+  "visual_findings": [
+    "Slide 5 corrected: arrows point to bucket 2; both 42 and 46 shown, collision chaining explained; readable with clearance.",
+    "Slide 8 corrected: explicit asterisk marks terminal nodes.",
+    "Slide 6 corrected technical recommendation but longer principle text wraps onto a second line outside the coloured takeaway strip. Revision required under visual gate.",
+    "Nine unchanged pages reuse prior inspection; their hashes match v1 exactly."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Core data structure definitions and bounds correct within documented assumptions; collision and balanced tree cues corrected."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All indexed concepts represented."
+    },
+    "visual": {
+      "score": 17,
+      "max": 20,
+      "reason": "Slide 6 takeaway overflow violates layout gate."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "All content legible but takeaway wraps outside strip."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Clear workload and practical container selection cues."
+    }
+  },
+  "total": 95,
+  "status": "revision required; visual gate overrides rubric",
+  "freeze": {
+    "tree_sha": "14d8dc8822e0370636f29b2d09c661e59367f7a9",
+    "verification": "Exact root tree entry at publication commit verified via Git data API"
+  },
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "Historical v1 renders reused only after independent hash match."
+  ]
+}

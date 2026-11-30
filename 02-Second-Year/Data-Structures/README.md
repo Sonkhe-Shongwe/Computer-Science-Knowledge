@@ -1,5 +1,5 @@
 # Y2-02 | Data Structures
-Status: v1 published; QA revision required. V2 source prepared under D14; first year remains frozen under D15. Approved RC2 framework; 12 slides.
+Status: v1 and v2 published; QA revision required. V3 in production under D14; first year remains frozen under D15. Approved RC2 framework; 12 slides.
 
 [Original PPTX](Data-Structures.pptx) | [Original PDF](Data-Structures.pdf) | [v1 build evidence](build-evidence.json) | [v1 visual review](visual-review.json). V1 is not QA accepted. V2 aligns hash arrows with bucket 2, illustrates chaining for colliding keys, qualifies the balanced search tree cue and adds non-colour word-end markers. Original outputs retained.
 ## Coverage
@@ -15,3 +15,6 @@ Reference basis: [Open Data Structures](https://opendatastructures.org/), [NIST 
 
 ## V2 build recovery
 Run 46486798570 stopped before generation: the builder requires the exact register status `in production`. The descriptive status has been moved to `production_detail`; the original candidate, revision source and validation rules are unchanged. Publication was skipped. Retry only after this metadata checkpoint is verified.
+
+## V2 result and V3 correction
+Run 46486798570 attempt 2 succeeded. V2 assets independently hash verified (14/14); three changed renders inspected and nine unchanged renders matched prior inspected hashes. Slide 5 and 8 corrections pass. Slide 6 principle text wraps outside the takeaway strip, requiring a shorter sentence; V3 preserves all academic content and both earlier versions. [V2 PDF](Data-Structures-v2.pdf) | [V2 PPTX](Data-Structures-v2.pptx) | [V2 build](build-evidence-v2.json) | [V2 visual review](visual-review-v2.json).

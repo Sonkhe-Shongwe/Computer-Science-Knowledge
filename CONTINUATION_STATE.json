@@ -7,7 +7,7 @@
     "P03": "RC2 framework verified and approved",
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
-    "P06": "active: Y2-01 QA accepted; Y2-02 v2 in production after metadata correction",
+    "P06": "active: Y2-01 QA accepted; Y2-02 v2 published and reviewed; v3 in production",
     "P07": "planned after P06",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
@@ -86,13 +86,13 @@
     "id": "Y2-02",
     "title": "Data Structures",
     "path": "02-Second-Year/Data-Structures/",
-    "source": "02-Second-Year/Data-Structures/build_v2.py",
+    "source": "02-Second-Year/Data-Structures/build_v3.py",
     "expected_slides": 12,
     "workflow": ".github/workflows/build-reference.yml",
     "request": "Design-System/Quality-Assurance/production-request.json",
-    "status": "in production; v1 preserved; v2 first attempt failed at register status gate",
-    "evidence": "02-Second-Year/Data-Structures/build-evidence-v2.json",
-    "revision": "v2",
+    "status": "in production; v2 visual review requires shorter slide 6 takeaway",
+    "evidence": "02-Second-Year/Data-Structures/build-evidence-v3.json",
+    "revision": "v3",
     "historical_review": "02-Second-Year/Data-Structures/visual-review.json",
     "historical_publication_commit": "36756a42a5e2ea7e6200ac187af851603113f70d",
     "failed_attempt": {
@@ -105,9 +105,16 @@
       "cause": "Builder requires exact progress-register status 'in production'; prior checkpoint used descriptive status.",
       "correction": "Restore canonical status; preserve publication and QA history in separate fields. Do not modify builder or approval guards.",
       "publication": "skipped; no v2 evidence present at failed HEAD"
+    },
+    "previous_revision": {
+      "revision": "v2",
+      "publication_commit": "981a8fb85e867e70f38031ac43a97c32aea8b86d",
+      "run_id": "46486798570",
+      "review": "02-Second-Year/Data-Structures/visual-review-v2.json",
+      "status": "revision required"
     }
   },
-  "next_action": "Check run 46486798570 for a retry; if not requested, rerun failed jobs after verifying canonical register status and unchanged v2 request. Verify completed build, frozen tree, all 14 hashes and 12 visual renders. Only after QA acceptance advance Y2-03. Avoid concurrent main writes.",
+  "next_action": "If v3 request has not been committed, trigger using production-request.json (stem Data-Structures-v3, revision v3, 12 slides). Verify completed run and exact frozen tree; independently hash all 14 assets and inspect changed slide(s), reuse only byte-identical previous renders. Record QA acceptance if all pass, then advance Y2-03. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
