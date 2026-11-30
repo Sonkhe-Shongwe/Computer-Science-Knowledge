@@ -1,0 +1,14 @@
+# Production workflow v1
+## Entry
+Read START_HERE.md and governing files. Verify the current main state and pending actions. Pilot owner approval and verified publication of the portable framework and benchmark are prerequisites to bulk production.
+## Per reference
+1. Choose the next planned ID from PROGRESS_REGISTER.json and MASTER_INDEX.md; never regenerate verified work without a stated reason.
+2. Establish a concept coverage checklist with authoritative source links. Prefer standards, primary documentation and established academic references. Mark language/runtime-specific behaviour and avoid invented claims. Check examples, comparisons and trade-offs. Use workplace scenarios and interview answer cues.
+3. Select the smallest suitable set of layouts from the RC1 framework. Diagram-first where useful; group related concepts. No minimum, normally <=15 slides; 16–20 only for justified content or diagrams; >20 needs explicit approval. Avoid unnecessary title/closing pages and textbook prose.
+4. Author editable PPTX using versioned source; export PDF directly from the same master. Keep source and deliverables together under the stable year/topic path. No duplicate academic notes.
+5. Run structural validation: file integrity, aspect ratio, slide/page parity, object bounds, extractable text. Check code examples where runnable; verify diagram relationships, labels and facts independently. Review every rendered page at normal viewing size. Compare PDF/PPTX text and detect missing or clipped content. Record renderer/font/version and limitations. Fix all critical issues. Automated checks do not prove visual or factual correctness.
+6. Record QA against accuracy (30), coverage (25), visual quality (20), readability (15), workplace/interview relevance (10). Target 90/100 only when scores have evidence; never award fabricated scores. Critical faults override numerical scores.
+7. Publish source, PPTX, PDF, references/coverage and verification evidence. Record SHA-256, slide count, design version and publication commit. Read back files and verify hashes. If publication blocked, preserve a portable upload package; mark unpublished. Use one coherent commit where practical; no force push.
+8. Update PROGRESS_REGISTER.json, CONTINUATION_STATE.json and any affected year index; verify read-back. Report distinct counts for locally verified, published and approved. Do not conflate versions with distinct reference IDs. Stop on unresolved permission or quality gates.
+## Reproducibility
+Python 3.13.5, python-pptx 1.0.2, PyMuPDF 1.26.7, LibreOffice 25.2.3.2 and Liberation Sans/Mono were tested locally. Install dependencies from Design-System/requirements.txt and add soffice to PATH. Use repository-relative paths. Rebuild hashes may differ due to metadata; compare rendered pages and text. Native Windows PowerPoint remains untested. See Design-System/README.md.
