@@ -1,0 +1,51 @@
+{
+  "id": "Y2-01",
+  "framework": "1.0-rc2",
+  "source_commit": "39ac239d8bb62b882922bce626f33db1f3961f84",
+  "run_id": "46478898605",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "structural": {
+    "pptx_slides": 11,
+    "pdf_pages": 11,
+    "native_shapes": 261,
+    "sha256": {
+      "pptx": "161e4c7b202d89f1c22a820840e165b19b584471ca5e5a3314014bc228ff5a80",
+      "pdf": "7c8994701fe3e43bd6e09d0f80c8c024e277ea6d2d4c1774a028fe3be4725bf9"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "example_log": "C++17 representative encapsulation, virtual dispatch, templates and exception tests passed; 11 slides",
+  "visual_review": "pending",
+  "text_parity_method": "per-slide Unicode NFKC non-whitespace character multisets (order-independent; not semantic equivalence)",
+  "text_parity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "files_sha256": {
+    "02-Second-Year/Object-Oriented-Programming/Object-Oriented-Programming.pptx": "161e4c7b202d89f1c22a820840e165b19b584471ca5e5a3314014bc228ff5a80",
+    "02-Second-Year/Object-Oriented-Programming/Object-Oriented-Programming.pdf": "7c8994701fe3e43bd6e09d0f80c8c024e277ea6d2d4c1774a028fe3be4725bf9",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-01.png": "26fd261481008e42bd7c043e5a5020fbe883055dd32cb6d38ffa4233eb9f9027",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-02.png": "1f748756a8af2cbb8e9cdf890f6dc45058b1f31c148ed173e5c7c8a218a60d7d",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-03.png": "bcc62a31a3d1bcc1a95e8cd085c27e15446bb0a4471b8bf2299ce487b8caa828",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-04.png": "48bbc846c5ed74177dd82da5295d9d63a9693c8528edde22fe6105aeedf0234f",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-05.png": "dacb3dfdc6f3a79332d094b7b5b0256b6904d601e16a3fb1daaa91d87d737f5d",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-06.png": "2d3334447794a16fbd1e566dec6dc35535b82ac574812ee5bf7a0f498ddfda0a",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-07.png": "5dce7de7a818a6b25d5fa20dcae16e7143d318cdd30006627eefa23e4c0c0389",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-08.png": "c49c370ab7979c78d367796dcb0c0dee9a291d6067ef65186a6830e50c9203d7",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-09.png": "7ebe8c12fe27716e4234bcb0eeecc486e9c724f7f9e56abb41ab7a3d26c12a94",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-10.png": "eb59d02376cbd4acd32096170079d730a80d9f5365a5781e7ebfbcd41eb986ba",
+    "02-Second-Year/Object-Oriented-Programming/Review/page-11.png": "4ef118df15692bc53780b5c5df648905992efa73721638ca14b31a27f13fd016"
+  }
+}
