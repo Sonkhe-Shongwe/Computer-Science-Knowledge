@@ -20,3 +20,5 @@ Build #2 (run 46457096697) published the RC1 cloud rebuild PPTX/PDF and overview
 
 ## Current benchmark candidate: RC2
 [PDF](Design-Patterns-RC2.pdf) | [PowerPoint](Design-Patterns-RC2.pptx). Run 46461929443 succeeded; publication commit fe28c531014f78dbf8993ed6821aa476858ad569. 15 slides, 23 GoF patterns, 571 editable native shapes, zero structural errors. All 15 pilot pages inspected individually; design review passed with minor local spacing refinements documented in ../../Design-System/Quality-Assurance/rc2-visual-review.json. Owner approval pending. RC1 preserved as historical evidence.
+
+Owner explicitly approved RC2 on 2026-11-30 (D13). This is the approved benchmark; historical RC1 status above does not govern production.
