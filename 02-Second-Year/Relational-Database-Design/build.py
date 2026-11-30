@@ -15,7 +15,7 @@ def table(s,headers,rows,xs,ws,step=.78,size=18):
     for x,w,h in zip(xs,ws,headers):txt(s,x,2.24,w-.12,.32,h,15,"blue",True)
     for i,row in enumerate(rows):
         y=2.86+i*step
-        line(s,M,y-.15,W-M,y-.15)
+        line(s,xs[0],y-.15,min(W-M,xs[-1]+ws[-1]),y-.15)
         for j,(x,w,v) in enumerate(zip(xs,ws,row)):
             txt(s,x,y,w-.12,step-.16,v,size,"ink" if j<len(row)-1 else "teal",j==0)
 def entity(s,x,y,w,title,fields):
@@ -35,7 +35,7 @@ def box(s,x,y,w,h,label,ac="blue",size=18):
 def code(s,body,size=16):
     rect(s,M,2.25,6.24,3.70,"ink",None,1)
     txt(s,M+.23,2.44,5.78,.28,"SQL / SQLITE",13,"93C5FD",True)
-    txt(s,M+.23,2.90,5.78,2.82,body,size,"white",font=F["code"])
+    txt(s,M+.23,2.83,5.78,2.98,body,size,"white",font=F["code"])
 
 s=page("Concept anatomy","Design around the grain","A relation describes facts at a defined level of detail.")
 table(s,["ORDER_ID","PRODUCT_ID","QUANTITY"],[
@@ -129,7 +129,7 @@ table(s,["CHECK","QUESTION","WHY IT MATTERS"],[
 cue(s,"Prefer a sound logical schema before tuning for a particular workload.")
 
 s=page("Code and implementation","Translate rules into constraints","Declare identity, references and permitted values in the schema.")
-code(s,'CREATE TABLE OrderLine (\n  order_id INTEGER NOT NULL,\n  product_id INTEGER NOT NULL,\n  quantity INTEGER NOT NULL\n    CHECK (quantity > 0),\n  PRIMARY KEY (order_id, product_id),\n  FOREIGN KEY (order_id) REFERENCES Orders(id),\n  FOREIGN KEY (product_id) REFERENCES Product(id)\n);',14)
+code(s,'CREATE TABLE OrderLine (\n  order_id INTEGER NOT NULL,\n  product_id INTEGER NOT NULL,\n  quantity INTEGER NOT NULL\n    CHECK (quantity > 0),\n  PRIMARY KEY (order_id, product_id),\n  FOREIGN KEY (order_id)\n    REFERENCES Orders(id),\n  FOREIGN KEY (product_id)\n    REFERENCES Product(id)\n) STRICT;',14)
 side(s,[("NOT NULL","Disallows missing values where required."),("CHECK","Rejects invalid quantity; NOT NULL covers unknown values."),("Foreign keys","Enable enforcement in SQLite; choose delete policy deliberately.")])
 cue(s,"Constraints protect every writer; application validation improves feedback.")
 
@@ -155,13 +155,13 @@ def self_test():
       PRIMARY KEY(order_id,product_id),
       FOREIGN KEY(order_id) REFERENCES Orders(id),
       FOREIGN KEY(product_id) REFERENCES Product(id)
-    );
+    ) STRICT;
     INSERT INTO Customer VALUES(1,'A');
     INSERT INTO Orders VALUES(101,1,'2026-01-01'),(102,1,'2026-01-02');
     INSERT INTO Product VALUES(1,'P1'),(2,'P2');
     INSERT INTO OrderLine VALUES(101,1,2),(101,2,1),(102,1,4);
     """)
-    for q in ["INSERT INTO OrderLine VALUES(101,1,9)","INSERT INTO OrderLine VALUES(999,1,1)","INSERT INTO OrderLine VALUES(102,999,1)","INSERT INTO OrderLine VALUES(102,2,0)","INSERT INTO OrderLine VALUES(102,2,NULL)","DELETE FROM Orders WHERE id=101"]:
+    for q in ["INSERT INTO OrderLine VALUES(101,1,9)","INSERT INTO OrderLine VALUES(999,1,1)","INSERT INTO OrderLine VALUES(102,999,1)","INSERT INTO OrderLine VALUES(102,2,0)","INSERT INTO OrderLine VALUES(102,2,NULL)","INSERT INTO OrderLine VALUES(102,2,1.5)","DELETE FROM Orders WHERE id=101"]:
         try:db.execute(q)
         except sqlite3.IntegrityError:pass
         else:raise AssertionError("Expected constraint rejection: "+q)
