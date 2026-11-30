@@ -1,6 +1,7 @@
 {
   "id": "Y1-02",
   "path": "01-First-Year/Computational-Thinking",
-  "stem": "Computational-Thinking",
-  "slides": 9
+  "stem": "Computational-Thinking-v2",
+  "slides": 9,
+  "revision": "v2"
 }
