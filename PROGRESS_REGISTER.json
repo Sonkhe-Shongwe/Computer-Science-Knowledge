@@ -595,15 +595,15 @@
     {
       "id": "Y3-02",
       "title": "Software Architecture and System Design",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Software-Architecture-and-System-Design/",
       "framework": "1.0-rc2",
       "expected_slides": 15,
-      "production_detail": "V1 published and independently verified; revision required; V2 source prepared",
-      "qa_accepted": false,
+      "production_detail": "V2 QA accepted; V1 preserved",
+      "qa_accepted": true,
       "revision": "v2",
       "v1": {
         "publication_commit": "ab00940c3d7c4bfb1ce94b7430acbaf93aed0f54",
@@ -616,15 +616,27 @@
         "visual_review": "03-Third-Year/Software-Architecture-and-System-Design/visual-review.json",
         "status": "revision required"
       },
-      "publication_commit": "ab00940c3d7c4bfb1ce94b7430acbaf93aed0f54",
-      "run_id": "46510753080",
+      "publication_commit": "014b2fe9da017c1d0281cecc0216e16183c64384",
+      "run_id": "46511468705",
       "slides": 15,
       "sha256": {
-        "pptx": "a60a62f6702b7e67a40fa713ebee68478226036dea97c6319c37bc094f77130f",
-        "pdf": "71f0518c98d589c431cce7a4edddc421d68e8be5492f5cab10b5de7163e6a7e7"
+        "pptx": "4a541c8e8565bea69359b0bbf6425ca56aa7d7ab993f1ec56446ce9307b5e03f",
+        "pdf": "df8c81c7de0eeff0e13eac82aef002964083c550e9da204ef001f8afba440456"
       },
-      "build_evidence": "03-Third-Year/Software-Architecture-and-System-Design/build-evidence.json",
-      "evidence": "03-Third-Year/Software-Architecture-and-System-Design/visual-review.json"
+      "build_evidence": "03-Third-Year/Software-Architecture-and-System-Design/build-evidence-v2.json",
+      "evidence": "03-Third-Year/Software-Architecture-and-System-Design/visual-review-v2.json",
+      "publication_verification": "17/17 independent asset hashes matched; 4 changed renders directly inspected; 11 hash-identical V1 reviews reused",
+      "v2": {
+        "publication_commit": "014b2fe9da017c1d0281cecc0216e16183c64384",
+        "run_id": "46511468705",
+        "slides": 15,
+        "sha256": {
+          "pptx": "4a541c8e8565bea69359b0bbf6425ca56aa7d7ab993f1ec56446ce9307b5e03f",
+          "pdf": "df8c81c7de0eeff0e13eac82aef002964083c550e9da204ef001f8afba440456"
+        },
+        "visual_review": "03-Third-Year/Software-Architecture-and-System-Design/visual-review-v2.json",
+        "status": "QA accepted"
+      }
     },
     {
       "id": "Y3-03",
@@ -700,8 +712,8 @@
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 18,
-  "accepted_slides": 227,
+  "qa_accepted": 19,
+  "accepted_slides": 242,
   "locked_years": [
     {
       "decision": "D15",

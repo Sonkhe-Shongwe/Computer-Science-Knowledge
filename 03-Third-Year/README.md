@@ -1,7 +1,7 @@
 # 03 Third Year
 
 - Y3-01 | [Design Patterns](Design-Patterns/README.md) (V3 QA accepted, 19 slides; historical RC2 benchmark owner approved)
-- Y3-02 | [Software Architecture and System Design](Software-Architecture-and-System-Design/README.md) (V1 published; V2 correction in production)
+- Y3-02 | [Software Architecture and System Design](Software-Architecture-and-System-Design/README.md) (V2 QA accepted, 15 slides)
 - Y3-03 | Advanced Databases and Distributed Data (planned)
 - Y3-04 | Concurrent and Distributed Computing (planned)
 - Y3-05 | Testing and Software Quality (planned)
