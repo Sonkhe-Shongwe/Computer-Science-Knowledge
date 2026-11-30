@@ -71,7 +71,7 @@
   },
   "production_readiness": {
     "curriculum_area_mapping": "17/17 planned homes; not exhaustive CS2023/UNISA mapping",
-    "continuity_docs": "published; read-back pending",
+    "continuity_docs": "published and read-back verified; register and state cross-checked",
     "portable_rebuild": "passed 18/18 PDF pages pixel-identical at 72 dpi, exact extracted text parity, structural errors zero",
     "archive": "CS-Knowledge-Production-Assets.zip",
     "manifest": "Design-System/Quality-Assurance/publication-manifest.json",
