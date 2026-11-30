@@ -117,18 +117,27 @@
     {
       "id": "Y1-06",
       "title": "Mathematics and Statistics",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
       "published": true,
       "owner_approved": false,
       "path": "01-First-Year/Mathematics-and-Statistics/",
-      "qa_accepted": false,
+      "qa_accepted": true,
       "revision": "v2",
       "v1": {
         "publication_commit": "66d081859f5ea29474c6c496e38b92fccad27a5d",
         "run_id": "46474977125",
         "visual_review": "01-First-Year/Mathematics-and-Statistics/visual-review.json",
         "status": "revision required"
+      },
+      "slides": 13,
+      "framework": "1.0-rc2",
+      "publication_commit": "9fafc685fdeb7804d29a333ecd3d2221e4439030",
+      "run_id": "46476092114",
+      "evidence": "01-First-Year/Mathematics-and-Statistics/visual-review-v2.json",
+      "sha256": {
+        "pptx": "561bbfe633f2ca93c92624ca5977f1f48a8bf123d38bcd2945491ece3c9afd17",
+        "pdf": "9b2a2be8cd0cd4d281f1008e4893be4f2e830cdab94931823a06a6df8a803ae3"
       }
     },
     {
@@ -347,5 +356,5 @@
     }
   ],
   "status_scope": "Distinct reference families; QA acceptance under D14 separate from individual owner approval; local verification separate from cloud.",
-  "qa_accepted": 6
+  "qa_accepted": 7
 }
