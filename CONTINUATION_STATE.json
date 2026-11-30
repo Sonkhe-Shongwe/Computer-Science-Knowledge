@@ -8,7 +8,7 @@
     "P04": "RC2 benchmark verified and explicitly approved",
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
-    "P07": "active: Y3-01 through Y3-03 QA accepted; 8 third-year references remain",
+    "P07": "active: Y3-01 through Y3-03 accepted; Y3-04 source prepared",
     "P08": "pending",
     "P04.1": "complete; owner approval D13"
   },
@@ -82,8 +82,18 @@
   "qa_accepted_decks": 20,
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 256,
-  "active_reference": null,
-  "next_action": "Prepare Y3-04 Concurrent and Distributed Computing using approved RC2; publish source and state before triggering production request; preserve D15.",
+  "active_reference": {
+    "id": "Y3-04",
+    "title": "Concurrent and Distributed Computing",
+    "path": "03-Third-Year/Concurrent-and-Distributed-Computing/",
+    "source": "03-Third-Year/Concurrent-and-Distributed-Computing/build.py",
+    "expected_slides": 14,
+    "status": "source prepared; cloud generation and QA pending",
+    "evidence": "03-Third-Year/Concurrent-and-Distributed-Computing/build-evidence.json",
+    "workflow": ".github/workflows/build-reference.yml",
+    "request": "Design-System/Quality-Assurance/production-request.json"
+  },
+  "next_action": "Trigger Y3-04 Concurrent-and-Distributed-Computing, 14 slides; verify run, 16 asset hashes and all 14 renders before acceptance. No concurrent main writes.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
