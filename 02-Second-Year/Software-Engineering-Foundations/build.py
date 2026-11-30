@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"Design-System/Generator"))
 from framework_rc2 import *
-D=Deck("Y2-07 / SOFTWARE ENGINEERING","CS KNOWLEDGE / YEAR 02")
+D=Deck("Y2-07 / SOFTWARE ENG.","CS KNOWLEDGE / YEAR 02")
 def page(layout,title,subtitle):return D.page(layout,title,subtitle)
 def cue(s,body):banner(s,"Principle",body)
 def box(s,x,y,w,h,label,ac="blue",size=18):
@@ -63,7 +63,7 @@ for i,(a,b) in enumerate([("Planning","Goal and plan"),("Daily Scrum","Adapt dai
     txt(s,x,4.10,2.65,.67,b,17,"ink",False,"center")
     if i<3:line(s,x+2.65,3.48,x+2.95,3.48,"muted",True)
 txt(s,M+.24,5.22,11.55,.34,"Daily Scrum repeats during the Sprint; release is not tied to the review.",16,"muted")
-cue(s,"The Sprint Review inspects product outcomes; the retrospective improves teamwork.")
+cue(s,"Review product outcomes; use the retrospective to improve team practices.")
 table("Scrum artefacts and commitments","Each artefact has a commitment that supports transparency and focus.",
 ["ARTEFACT","PURPOSE","COMMITMENT"],[
 ("Product Backlog","Evolving ordered work for the product","Product Goal"),
@@ -110,7 +110,7 @@ table("Manage technical debt","A design compromise may speed delivery now but in
 ("Tangled changes","Refactor behind stable contracts","Reduce future change risk"),
 ("Deliberate shortcut","Record reason, impact and review date","Balance urgency and cost"),
 ("Unused complexity","Remove dead or speculative features","Reduce maintenance burden")],
-"Prioritise debt by impact and likelihood; not every imperfection needs immediate repair.")
+"Prioritise debt by impact and likelihood, not cosmetic perfection.")
 def self_test():
     class RecordingNotifier:
         def __init__(self):self.sent=[]
