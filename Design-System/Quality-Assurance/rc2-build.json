@@ -1,0 +1,169 @@
+{
+  "version": "1.0-rc2",
+  "source_commit": "3c4a0008979242b259acab801d9cda7cb2cac791",
+  "run_id": "46461929443",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "libreoffice": "LibreOffice 24.2.7.2 420(Build:2)",
+  "font": "Liberation Sans",
+  "visual_review": "pending",
+  "owner_approved": false,
+  "decks": {
+    "preview": {
+      "pptx_slides": 6,
+      "pdf_pages": 6,
+      "native_shapes": 215,
+      "sha256": {
+        "pptx": "ef2ed9db9d8763330d930a12dc684ba32e142b47244a2ca23ace6d386b502b15",
+        "pdf": "b02c6bf387510a713bf8300dd98c1f1ebf7e08bf95a597ff6ca2d2d183887fb9"
+      },
+      "errors": [],
+      "pass": true
+    },
+    "pilot": {
+      "pptx_slides": 15,
+      "pdf_pages": 15,
+      "native_shapes": 571,
+      "sha256": {
+        "pptx": "d56e9afaa7a61a3c44ec0225db8567c602746e8cb2b12ac5dc24398d7d7aa54e",
+        "pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
+      },
+      "errors": [],
+      "pass": true,
+      "classic_pattern_names_present": 23
+    }
+  },
+  "files_sha256": {
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/preview-01.png": "a684320be4eaa843f41ed1e024abf3b2f7750055d8aa4c4a7345fd9f01931005",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/preview-02.png": "a747ae64ef374185adbaf44f88a4638f34a42c775a0e639d989abe3169c9f573",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/preview-03.png": "73902277209be5fe20926d2495dc365c2f5f1a76957ff1f016a05b9c7ca3bafb",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/preview-04.png": "991aa0d18157f881612db266d00bba678c75eb6d6c088d81843badb6e990592c",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/preview-05.png": "2114552196f2cced1a955683797c5b49b2cd03c256a39e1ea43e7bf039db3e9a",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/preview-06.png": "48522509fba90aed3d375c452a3624ee2469cec952809bf6a6821fc7f9783a4d",
+    "Design-System/Templates/CS-Design-System-Preview-RC2.pptx": "ef2ed9db9d8763330d930a12dc684ba32e142b47244a2ca23ace6d386b502b15",
+    "Design-System/Templates/CS-Design-System-Preview-RC2.pdf": "b02c6bf387510a713bf8300dd98c1f1ebf7e08bf95a597ff6ca2d2d183887fb9",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-01.png": "02edb99318ac74a522fd92e0d495e80e27c7d7de8f66de18edc91d5c1547e664",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-02.png": "adebe0386f23858a9cad790f4d24f3f6ab630df371cc7992718c33f637e6ae14",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-03.png": "16c6b04552dd4302a7daad845fc1e40e102c8ff25c42f1e965c2490a65873dc3",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-04.png": "9e468ca3b03ece92751baead686fbc9df4839f850f01ba6be77f241ea1ea186d",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-05.png": "c7a3191a643fa53f374a19b56472577116025463f74deb46bb7b9c9f6f5286c7",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-06.png": "b7e785a8c992e093c2eb9e253c7af89480850a3eaa7f1ff0d3e80f69fd470273",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-07.png": "e15643b6dd5772d95a674e1b0119c23a65daa662ac61b1759ef97051a89035d9",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-08.png": "0defe78ee91c3d13f76d7e3e132879e4a6d4884872914a562f9d6d1cc7b0777a",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-09.png": "1d47f249f0fc8cb6c25e819acc93d7d4519b98f3daf454c9bf6e0b1285414499",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-10.png": "3ccd727b786f596e5c61824cef9a52887b2b243cbb529ba686808aa3a5ee4845",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-11.png": "1d5464c2287a773afb011b4c1ad5388a7534f39ab953b1ddfe6ff2cfdfae71ab",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-12.png": "2d3f35d39af99ff192633ccffb6af28de4f78bea85dee1fca6f79b83b71ed1ad",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-13.png": "c633963ddb27589e3e59a6482c8ea22eb0aafa203155c866e242a0b0b384630b",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-14.png": "bfb6cfdfd9083dc377f795e2ae67268ae8979f2838132f5e08961c2a0a46efc7",
+    "Design-System/Quality-Assurance/Cloud-Review-RC2/pilot-15.png": "2b714b9b835278eaa3fe33968e0dc1c8a06be0b42ea549cedd591b45459a8ab6",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC2.pptx": "d56e9afaa7a61a3c44ec0225db8567c602746e8cb2b12ac5dc24398d7d7aa54e",
+    "03-Third-Year/Design-Patterns/Design-Patterns-RC2.pdf": "50fbdcb31bd0cd54a4814c9fef8c05f17d681d1f8b1f56bb65b95ee28201d0d2"
+  },
+  "review_pages": {
+    "preview-01.png": {
+      "sha256": "a684320be4eaa843f41ed1e024abf3b2f7750055d8aa4c4a7345fd9f01931005",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-02.png": {
+      "sha256": "a747ae64ef374185adbaf44f88a4638f34a42c775a0e639d989abe3169c9f573",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-03.png": {
+      "sha256": "73902277209be5fe20926d2495dc365c2f5f1a76957ff1f016a05b9c7ca3bafb",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-04.png": {
+      "sha256": "991aa0d18157f881612db266d00bba678c75eb6d6c088d81843badb6e990592c",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-05.png": {
+      "sha256": "2114552196f2cced1a955683797c5b49b2cd03c256a39e1ea43e7bf039db3e9a",
+      "width": 1601,
+      "height": 900
+    },
+    "preview-06.png": {
+      "sha256": "48522509fba90aed3d375c452a3624ee2469cec952809bf6a6821fc7f9783a4d",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-01.png": {
+      "sha256": "02edb99318ac74a522fd92e0d495e80e27c7d7de8f66de18edc91d5c1547e664",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-02.png": {
+      "sha256": "adebe0386f23858a9cad790f4d24f3f6ab630df371cc7992718c33f637e6ae14",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-03.png": {
+      "sha256": "16c6b04552dd4302a7daad845fc1e40e102c8ff25c42f1e965c2490a65873dc3",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-04.png": {
+      "sha256": "9e468ca3b03ece92751baead686fbc9df4839f850f01ba6be77f241ea1ea186d",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-05.png": {
+      "sha256": "c7a3191a643fa53f374a19b56472577116025463f74deb46bb7b9c9f6f5286c7",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-06.png": {
+      "sha256": "b7e785a8c992e093c2eb9e253c7af89480850a3eaa7f1ff0d3e80f69fd470273",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-07.png": {
+      "sha256": "e15643b6dd5772d95a674e1b0119c23a65daa662ac61b1759ef97051a89035d9",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-08.png": {
+      "sha256": "0defe78ee91c3d13f76d7e3e132879e4a6d4884872914a562f9d6d1cc7b0777a",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-09.png": {
+      "sha256": "1d47f249f0fc8cb6c25e819acc93d7d4519b98f3daf454c9bf6e0b1285414499",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-10.png": {
+      "sha256": "3ccd727b786f596e5c61824cef9a52887b2b243cbb529ba686808aa3a5ee4845",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-11.png": {
+      "sha256": "1d5464c2287a773afb011b4c1ad5388a7534f39ab953b1ddfe6ff2cfdfae71ab",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-12.png": {
+      "sha256": "2d3f35d39af99ff192633ccffb6af28de4f78bea85dee1fca6f79b83b71ed1ad",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-13.png": {
+      "sha256": "c633963ddb27589e3e59a6482c8ea22eb0aafa203155c866e242a0b0b384630b",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-14.png": {
+      "sha256": "bfb6cfdfd9083dc377f795e2ae67268ae8979f2838132f5e08961c2a0a46efc7",
+      "width": 1601,
+      "height": 900
+    },
+    "pilot-15.png": {
+      "sha256": "2b714b9b835278eaa3fe33968e0dc1c8a06be0b42ea549cedd591b45459a8ab6",
+      "width": 1601,
+      "height": 900
+    }
+  }
+}
