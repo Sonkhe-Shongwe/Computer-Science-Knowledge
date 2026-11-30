@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 2,
+  "published": 3,
   "owner_approved": 1,
   "references": [
     {
@@ -29,9 +29,17 @@
       "title": "Computational Thinking",
       "status": "in production",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
-      "path": "01-First-Year/Computational-Thinking/"
+      "path": "01-First-Year/Computational-Thinking/",
+      "qa_accepted": false,
+      "revision": "v2",
+      "v1": {
+        "publication_commit": "6c3f2657fd447e281edc564c20a4406bd80ddb1d",
+        "run_id": "46465389698",
+        "visual_review": "01-First-Year/Computational-Thinking/visual-review.json",
+        "status": "revision required"
+      }
     },
     {
       "id": "Y1-03",
