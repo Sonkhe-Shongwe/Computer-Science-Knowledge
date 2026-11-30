@@ -4,15 +4,15 @@
   "phase": {
     "P01": "published and read-back verified",
     "P02": "28 proposed reference families published and read-back verified",
-    "P03": "RC1 preview published and fully visually reviewed; corrections required; RC2 source prepared",
-    "P04": "RC1 benchmark published and all 12 pages reviewed; D12 visual acceptance failed; RC2 correction source prepared",
+    "P03": "RC2 framework preview published, hash verified and 6/6 pages visually reviewed",
+    "P04": "RC2 benchmark published, hash verified and 15/15 pages visually reviewed; explicit owner approval pending",
     "P05": "blocked pending pilot approval",
     "P06": "blocked pending pilot approval",
     "P07": "blocked pending pilot approval",
     "P08": "pending",
-    "P04.1": "Cloud publishing and full-page rendering proven; RC2 build/visual review and explicit approval pending"
+    "P04.1": "RC2 cloud build and full-page design review complete; documented minor refinements; owner approval pending"
   },
-  "next_action": "Inspect RC2 workflow execution and evidence. Verify candidate binaries and all 21 full-page renders against the build manifest; inspect normal-size images for spacing and accuracy; record and correct residual failures. Obtain explicit owner approval of the corrected benchmark before Y1-01. Preserve RC1. Avoid main writes while publishing workflow runs.",
+  "next_action": "Obtain explicit owner approval of the published Design Patterns RC2 benchmark and RC2 visual framework. Once approved, record decision, extend the proven cloud workflow for Y1-01 Programming Fundamentals, and proceed. Apply documented RC2 spacing and technical refinements to production. No further general preparation recommended.",
   "pilot": {
     "id": "Y3-01",
     "path": "03-Third-Year/Design-Patterns/",
@@ -90,8 +90,7 @@
     "asset_publication_verified": true,
     "benchmark_owner_approved": false,
     "remaining": [
-      "verify RC2 cloud build, hashes and all 21 full-page renders; correct residual visual failures",
-      "explicit approval of corrected benchmark"
+      "explicit owner approval of RC2 aesthetic benchmark"
     ],
     "next_reference": "Y1-01",
     "source_publication_verified": true,
@@ -132,8 +131,14 @@
       "evidence": "Design-System/Quality-Assurance/rc2-build.json",
       "expected_preview_pages": 6,
       "expected_pilot_pages": 15,
-      "status": "corrected source published; cloud workflow execution unverified",
-      "owner_approved": false
+      "status": "published; structural and visual design review complete; owner approval pending",
+      "owner_approved": false,
+      "publication_commit": "fe28c531014f78dbf8993ed6821aa476858ad569",
+      "run_id": "46461929443",
+      "sha256_verified": "25/25",
+      "visual_review": "Design-System/Quality-Assurance/rc2-visual-review.json",
+      "preview_pages_reviewed": 6,
+      "pilot_pages_reviewed": 15
     }
   }
 }
