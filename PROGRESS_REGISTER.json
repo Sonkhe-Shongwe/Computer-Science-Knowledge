@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reference_families": 28,
   "locally_verified": 1,
-  "published": 27,
+  "published": 28,
   "owner_approved": 1,
   "references": [
     {
@@ -855,15 +855,15 @@
     {
       "id": "Y3-11",
       "title": "Professional Engineering and Ethics",
-      "status": "in production",
+      "status": "QA accepted",
       "local_verified": false,
-      "published": false,
+      "published": true,
       "owner_approved": false,
       "path": "03-Third-Year/Professional-Engineering-and-Ethics/",
       "framework": "1.0-rc2",
       "expected_slides": 15,
-      "production_detail": "V1 header clearance failure diagnosed; V2 shortened label prepared",
-      "qa_accepted": false,
+      "production_detail": "V2 QA accepted; failed V1 source/evidence preserved",
+      "qa_accepted": true,
       "revision": "v2",
       "failed_attempt": {
         "id": "Y3-11",
@@ -884,12 +884,22 @@
         },
         "correction": "Shorten metadata to Y3-11 / ETHICS in build_v2.py; retain original source and all QA gates; no other content changes.",
         "limitations": "Unpublished V1 temporary files not available for independent hash or visual checks; no acceptance credit."
-      }
+      },
+      "publication_commit": "0dda1975d6ef8a4e4fca2b4e4d9012471dee578d",
+      "run_id": "46525892818",
+      "slides": 15,
+      "sha256": {
+        "pptx": "fdaa57dc8dc7c357329f14b5794ecbc2c46b61423eeec9f34325b4d80b4698f9",
+        "pdf": "d4c12e2a93a23cd7565206fb13bbe31de59c1846ca2abdb9f69a87021e4a5bce"
+      },
+      "build_evidence": "03-Third-Year/Professional-Engineering-and-Ethics/build-evidence-v2.json",
+      "evidence": "03-Third-Year/Professional-Engineering-and-Ethics/visual-review-v2.json",
+      "publication_verification": "17/17 independent SHA-256 matches; 15 full-page renders directly inspected"
     }
   ],
   "status_scope": "Distinct families, not versions. Published means assets present; QA accepted requires independent hashes and technical/visual acceptance. Explicit owner approval and historical local verification are separate. Owner-approved family count includes historical RC2 approval; current accepted V3 is not explicitly owner-approved.",
-  "qa_accepted": 27,
-  "accepted_slides": 350,
+  "qa_accepted": 28,
+  "accepted_slides": 365,
   "locked_years": [
     {
       "decision": "D15",

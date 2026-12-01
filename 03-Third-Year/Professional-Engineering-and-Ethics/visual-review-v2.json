@@ -1,0 +1,84 @@
+{
+  "id": "Y3-11",
+  "revision": "v2",
+  "publication_commit": "0dda1975d6ef8a4e4fca2b4e4d9012471dee578d",
+  "source_commit": "a086d6ff77197c1d9eef69f17d3d6ba93edb8c79",
+  "run_id": "46525892818",
+  "run_conclusion": "success",
+  "reviewed_pages": 15,
+  "inspection_method": "All 15 published full-page renders directly inspected.",
+  "readback_sha256": "17/17 independently matched to manifest; SHA-256 abc known-answer test passed",
+  "files_sha256": {
+    "03-Third-Year/Professional-Engineering-and-Ethics/Professional-Engineering-and-Ethics-v2.pptx": "fdaa57dc8dc7c357329f14b5794ecbc2c46b61423eeec9f34325b4d80b4698f9",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Professional-Engineering-and-Ethics-v2.pdf": "d4c12e2a93a23cd7565206fb13bbe31de59c1846ca2abdb9f69a87021e4a5bce",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-01.png": "814f10aae78c47d9ce81d8f3cf5fc4f3662ce87d8fda3f25186ab112a503be9c",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-02.png": "d45626b6017efc517ce976fdeac97e3e7aeb53c4a311518000e6c98743a22caa",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-03.png": "6303d401f065221a533db3921dc1f9c9ac504eb6e13ef0a9be0dd77bbe3a400f",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-04.png": "9ea6ebf3072c272480131b3cd4d6d63ec117f66df1b49a3b8dfc2634c2dc36d5",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-05.png": "671fef7784378519a996af8bd43e7e1a6dab4f7022ba3895ed4a6909197234fd",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-06.png": "436f26f778d8aeacadd9c56b5cee5d794bc050d5d8eb6100b55f28368a9b6b4a",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-07.png": "f06804544010747a966136de0f10076e88f7a00740e952e2358365a81f50ed37",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-08.png": "be2f41de909a0ad2caa3df22c857d3c7a11e75268c4691dcc4c380bdc3ad67fa",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-09.png": "b87ec0e2dad5e228d868a04902ab63c3c97d75c364380b5c98146158dcf3fdfa",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-10.png": "09b32d684cee46dd8703b47711b640e67b0ddda475d5070df1f6d632933fac28",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-11.png": "4d4880891ec433032da9dd374c68c65e984268084f0f4c2d65fda91850300b86",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-12.png": "3d86051bc085bb6178de19c49ce98dab766f215ceec064983e8255ba4929d94f",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-13.png": "a756bd5bfb891c0e283257d0439f428fcbd965237ab1d33ad63220c20e5f91ca",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-14.png": "9a9fb43630dfa5efb3811511eec3ece6b4f38e2758bc7d6a756d88e2b2c7ef91",
+    "03-Third-Year/Professional-Engineering-and-Ethics/Review-v2/page-15.png": "515ebabf9b44ea33dba1620c866f306eb3a2f843b0e55b727c18b4275f71bda1"
+  },
+  "structural": {
+    "pptx_slides": 15,
+    "pdf_pages": 15,
+    "native_shapes": 422,
+    "sha256": {
+      "pptx": "fdaa57dc8dc7c357329f14b5794ecbc2c46b61423eeec9f34325b4d80b4698f9",
+      "pdf": "d4c12e2a93a23cd7565206fb13bbe31de59c1846ca2abdb9f69a87021e4a5bce"
+    },
+    "errors": [],
+    "pass": true
+  },
+  "text_parity": "15/15 CI character multiset checks; not semantic equivalence",
+  "example_tests": "Illustrative three-point PERT arithmetic passed; estimates and risk ratings are synthetic.\n/tmp/cs-reference-iunkd9pt/Professional-Engineering-and-Ethics-v2.pptx 15 422",
+  "findings": [
+    "Shortened header clears divider on all 15 slides; mandatory CI gate passed. No blocking collisions or clipping.",
+    "All master-index topics present, including HCI, accessibility, licensing, sustainability and societal impact. PERT weighted estimate is correctly calculated as 5 person-days; example is synthetic.",
+    "Slides 9, 11, 12 and 13 have some two-line definitions with modest but adequate separation from following headings. PERT and WCAG acronyms are not expanded; PERT means Programme Evaluation and Review Technique, WCAG means Web Content Accessibility Guidelines.",
+    "Licence examples are introductory and subject to actual licence terms and law; no conformance, legal or sustainability audit claimed."
+  ],
+  "rubric": {
+    "accuracy": {
+      "score": 29,
+      "max": 30,
+      "reason": "Sound professional guidance and illustrative estimate; licensing summaries necessarily simplified."
+    },
+    "coverage": {
+      "score": 25,
+      "max": 25,
+      "reason": "All planned scope present."
+    },
+    "visual": {
+      "score": 19,
+      "max": 20,
+      "reason": "Clear consistent layouts; modest local spacing on some definitions."
+    },
+    "readability": {
+      "score": 14,
+      "max": 15,
+      "reason": "All legible; two acronyms not expanded."
+    },
+    "workplace_interview": {
+      "score": 10,
+      "max": 10,
+      "reason": "Practical decision and communication cues."
+    }
+  },
+  "total": 97,
+  "status": "QA accepted",
+  "owner_approved": false,
+  "limitations": [
+    "Native Windows PowerPoint rendering untested.",
+    "CI structural and arithmetic checks not independently rerun; published bytes independently verified.",
+    "No legal, accessibility or sustainability certification."
+  ]
+}
