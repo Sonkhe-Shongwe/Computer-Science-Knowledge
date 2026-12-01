@@ -9,7 +9,7 @@
     "P05": "complete and frozen under D15: 7/7 QA accepted",
     "P06": "complete: all 10 second-year references QA accepted; not frozen",
     "P07": "complete: all 11 third-year references QA accepted; 28/28 across project",
-    "P08": "active: final repository-wide reconciliation and documentation audit pending",
+    "P08": "complete: repository-wide technical acceptance and documentation audit; 28/28 references, 365 slides, 421 accepted asset blob identities and 28 successful runs reconciled",
     "P04.1": "complete; owner approval D13"
   },
   "constraints": {
@@ -83,7 +83,7 @@
   "explicit_owner_approved_decks": 1,
   "accepted_slides": 365,
   "active_reference": null,
-  "next_action": "Execute P08 repository-wide acceptance and documentation audit; reconcile accepted artifacts, evidence, versions, index links and approval boundaries at live HEAD. Preserve D15; no regeneration.",
+  "next_action": "No unfinished authorised production task. Project technically complete. Await owner-directed maintenance or new scope; do not regenerate accepted references or unlock first year without explicit authority.",
   "documentation_audit": "DOCUMENTATION_AUDIT.md",
   "first_year_content_audit": {
     "audited_head": "3d8f80d02fd630a735a17564802245cdabcc6410",
@@ -108,5 +108,16 @@
     "accepted_reference_families": 28,
     "accepted_slides": 365,
     "explicit_owner_approval_scope": "Historical Y3-01 RC2 benchmark only"
+  },
+  "final_acceptance_audit": {
+    "date": "2026-12-01",
+    "audited_commit": "b8d864f53e0e35ed3369b8604ace058bd0ffa665",
+    "report": "FINAL_ACCEPTANCE_AUDIT.md",
+    "machine_readable": "FINAL_ACCEPTANCE_AUDIT.json",
+    "accepted_families": 28,
+    "accepted_slides": 365,
+    "accepted_assets": 421,
+    "successful_runs": 28,
+    "status": "technical acceptance complete; no explicit final owner approval inferred"
   }
 }

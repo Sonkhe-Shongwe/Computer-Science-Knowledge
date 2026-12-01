@@ -11,3 +11,5 @@
 - Y3-09 | [Data Engineering](Data-Engineering/README.md) (V1 QA accepted, 12 slides)
 - Y3-10 | [Artificial Intelligence and Machine Learning](Artificial-Intelligence-and-Machine-Learning/README.md) (V2 QA accepted, 17 slides)
 - Y3-11 | [Professional Engineering and Ethics](Professional-Engineering-and-Ethics/README.md) (V2 QA accepted, 15 slides)
+
+All eleven Third Year references are QA accepted (157 slides). See [final acceptance audit](../FINAL_ACCEPTANCE_AUDIT.md). No Third Year freeze has been authorised.

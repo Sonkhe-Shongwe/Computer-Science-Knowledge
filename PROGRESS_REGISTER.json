@@ -912,5 +912,13 @@
       "accepted_slides": 78,
       "unlock": "Explicit owner authorisation required; no edits, additions, regeneration, renaming or deletion under the frozen path."
     }
-  ]
+  ],
+  "final_acceptance_audit": {
+    "audited_commit": "b8d864f53e0e35ed3369b8604ace058bd0ffa665",
+    "report": "FINAL_ACCEPTANCE_AUDIT.md",
+    "machine_readable": "FINAL_ACCEPTANCE_AUDIT.json",
+    "status": "complete",
+    "accepted_assets": 421,
+    "successful_runs": 28
+  }
 }

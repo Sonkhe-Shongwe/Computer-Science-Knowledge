@@ -12,3 +12,6 @@ Date: 2026-11-30. Baseline: 0f21192213d469ef2bea835b175355fa1397a52f.
 
 ## Resume
 Use the unchanged reusable prompt in START_HERE.md; complete Y2-01 acceptance before Y2-02. No further routine owner approval. Do not touch first year unless explicitly unlocked.
+
+## Final closure update | 2026-12-01
+The original first-year checkpoint above is historical. P08 is technically complete: 28/28 families and 365 slides accepted. See [Final acceptance audit](FINAL_ACCEPTANCE_AUDIT.md) and [machine-readable evidence](FINAL_ACCEPTANCE_AUDIT.json). The D15 first-year tree remains unchanged; no new owner approval inferred.
